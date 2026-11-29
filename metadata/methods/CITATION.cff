@@ -1,11 +1,11 @@
 cff-version: 1.2.0
-message: Please cite the relevant manuscript, V10.3 spectral and external-field review. This preprint revision has no assigned DOI. CC BY
+message: Please cite the relevant manuscript, V10.4 nonlinear branch and joint registration review. This preprint revision has no assigned DOI. CC BY
   4.0 applies to authored material; cited publications retain their own rights.
 title: 'Conservative Discrete Source-to-Readout Maps in Four Dimensions: Accountability Conditions, Median-Dual
   Geometry, Convex-Hull Cellular Readouts, Singular-Orbit Topology, and Boundary Completion, with a TCGS–SEQUENTION
   Application'
 type: software
-version: 10.0.3-predeposit
+version: 10.0.4-predeposit
 date-released: '2026-11-29'
 authors:
 - family-names: Arellano-Peña
@@ -24,7 +24,7 @@ abstract: 'Conservative four-dimensional source-to-readout maps are developed th
   source registration, singular topology, full reciprocal boundary and junction compatibility, source-selected
   boundary data, total traction, coupled source equilibrium and held-out physical transfer remain open. The
   accepted two-dimensional numerical results and arithmetic mathematics are retained. Exact source-selected
-  arithmetic identification remains open. V10.2 adds matched Newtonian and exterior controls, amplitude and shape decomposition, finite-selector response analysis, and a fixed-scale template-monotonicity result. It records beta=0.45 and fixed source normalization as prospective model choices. Nonuniform feedback, the physical external-field quadrupole and empirical joint fitting remain open; unreliable low-viscosity readouts are rejected. V10.3 derives the two linear critical selectors, their domain-dependent mode ordering, the external-field tangent, and the affine translation and phase law. Manufactured spectral and kernel controls verify these statements. The prospective physical choice uses a localized source with a nonzero external field and a source-derived acceleration scale; its reference measure and physical calibration remain unclosed, and physical execution is blocked until those requirements are supplied.'
+  arithmetic identification remains open. V10.2 adds matched Newtonian and exterior controls, amplitude and shape decomposition, finite-selector response analysis, and a fixed-scale template-monotonicity result. It records beta=0.45 and fixed source normalization as prospective model choices. Nonuniform feedback, the physical external-field quadrupole and empirical joint fitting remain open; unreliable low-viscosity readouts are rejected. V10.3 derives the two linear critical selectors, their domain-dependent mode ordering, the external-field tangent, and the affine translation and phase law. Manufactured spectral and kernel controls verify these statements. The prospective physical choice uses a localized source with a nonzero external field and a source-derived acceleration scale; its reference measure and physical calibration remain unclosed, and physical execution is blocked until those requirements are supplied. V10.4 establishes analytic local nonuniform stripe and square branches of the registered periodic scalar feedback problem, including quadratic slaving and supercritical cubic coefficients, and numerically continues those branches. Linear orbital stability is stated only for the specified numerical Picard iteration. A joint Gate-0 provenance record fixes coefficient identification before target curvature and joins density typing, physical mass, acceleration and potential normalizations, environment and shared inputs. The isolated physical density-feedback model, physical calibration, quadrupole and observational joint test remain open.'
 keywords:
 - TCGS-SEQUENTION
 - 4D-Counterduction
@@ -70,8 +70,8 @@ preferred-citation:
     email: harellano@unal.edu.co
   year: 2026
   month: 11
-  version: V10.3 spectral and external-field review
-  notes: V10.3 spectral and external-field review, 29 November 2026; package 10.0.3-predeposit. No DOI assigned to this revision. The new
+  version: V10.4 nonlinear branch and joint registration review
+  notes: V10.4 nonlinear branch and joint registration review, 29 November 2026; package 10.0.4-predeposit. No DOI assigned to this revision. The new
     exact-form and prescribed-source three-dimensional computations have their own numerical records; earlier
     V9-B and arithmetic records retain their original scope. Full bibliography and public publication links
     accompany the manuscript.

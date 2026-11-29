@@ -1,0 +1,58 @@
+{
+  "version": "V10.4",
+  "status": "Illustrative numerical protocol fixed before cubic coefficient inspection; not an observational preregistration.",
+  "model": "F(u,lambda) = -div(mu(|p_e+grad(u)|/a_star)*(p_e+grad(u)))/(4*pi*G) - (rho_shadow[u;lambda,nu]-1)/V = 0, with mean(u)=0.",
+  "readout": "Phi0=-u/U_star; C=2*nu*log(exp(nu*lambda*Delta)*exp(Phi0/(2*nu))); rho_shadow=det(I+lambda*Hess(C)). The background enters the constitutive flux and is explicitly subtracted from the readout assignment.",
+  "boundary": "Periodic cubic torus of side 2*pi, with fixed reference mass 1 and density 1/V; no isolated-boundary or physical-source identification.",
+  "constants": {
+    "beta": 0.45,
+    "delta": 0.0001,
+    "a_star": 0.13270503772713213,
+    "U_star": 0.1706249626380529,
+    "G": 1.0,
+    "L_expression": "2*pi",
+    "V_expression": "(2*pi)^3",
+    "y_external": 1.8,
+    "p_external_expression": "(0,0,-1.8*a_star)",
+    "nu": 0.05
+  },
+  "viscosity_selection": "nu=0.05 is frozen before cubic coefficient inspection. At the lower transverse fundamental crossing lambda_c=4.0808719404423455, the next transverse q=2 gain is 0.8154268202312237 and the longitudinal q=1 gain is 0.8950211350728517. Thus the four real transverse fundamental modes are isolated from the remaining linear spectrum. The choice is illustrative and does not tune the cubic signs.",
+  "amplitude_convention": "u=A*cos(x)+B*cos(y)+w, where A,B are literal real cosine coefficients in potential units; w has zero mean and zero projections on both critical cosines. Independent sine phases are fixed by reflection symmetry during branch solves.",
+  "symmetry_restriction": "All computed steady branches are independent of z, an exact invariant subspace of the full registered 3D model. Stripe: B=0 and no y dependence. Square: A=B and invariance under x-y exchange. No nonzero z harmonic is omitted from the underlying model definition.",
+  "normal_form": "The physical residual cosine projection is F_x=A*(alpha*(lambda-lambda_c)+g_s*A^2+g_c*B^2+...), with the same exchanged equation for F_y. Quadratic complement slaving is retained. Coefficients will be checked against centered amplitude sequences and independent grids.",
+  "illustrative_amplitudes": [
+    0.0005,
+    0.001,
+    0.002,
+    0.004,
+    0.006
+  ],
+  "amplitude_rule": "Stop and report inadmissibility if a screen fails; do not lower viscosity or change the constitutive constants to obtain a desired bifurcation sign. A smaller-amplitude refinement is allowed only to resolve a demonstrated truncation or roundoff balance.",
+  "discretization_plan": "Odd Fourier grids, symmetry-adapted real cosine branch basis, independent truncation/grid refinements, and independent embedding into the unchanged 3D V10 engine. Small-amplitude continuation is a Galerkin numerical calculation, not a computer-assisted continuum existence proof.",
+  "readout_screens": {
+    "heat_floor_relative_to_peak": "64*machine_epsilon",
+    "minimum_hessian_eigenvalue": ">0",
+    "absolute_raw_mass_defect": "<=1e-10",
+    "density_renormalization": false,
+    "heat_clipping": false,
+    "density_clipping": false
+  },
+  "stability_convention": "Primary numerical stability is local linear stability of the explicit source/readout Picard iteration P(u)=A^{-1}((4*pi*G/V)*(rho[u]-1)), where A(u)=-div(mu(|p_e+grad(u)|/a_star)*(p_e+grad(u))) with mean(u)=0. At a steady branch, DP=J_A(u)^{-1}*(4*pi*G/V)*D rho[u], evaluated as a Fourier Galerkin generalized eigenproblem. Unit phase eigenvalues are neutral translations. A separately stated auxiliary flow du/dtau=-(4*pi*G)*L_e^{-1}F may interpret leading normal-form signs; tau is algorithmic and not physical time. Distinguish restricted perturbations, finite Fourier tests, and continuum claims.",
+  "prohibited_inferences": [
+    "Physical temporal instability or physical pattern selection",
+    "Isolated-source, galaxy, or Cassini solution",
+    "Unique selector at feedback",
+    "Continuum existence theorem from numerical residuals",
+    "Universality of the signs across viscosity, field, or constitutive parameter families"
+  ],
+  "stability_protocol_note": "Primary Picard stability convention fixed before any branch or stability computation, on review of the parent formulation; no constitutive parameter or viscosity was changed.",
+  "pre_coefficient_registration_sha256": "47729c0dd38c9a0c7aa51d5c249609bc2a2dd32c3888f55bba9a868bd343846f",
+  "post_execution_refinement_record": {
+    "status": "Numerical error control after the initial execution; these refinements are not retrospectively described as preregistration.",
+    "unchanged_model": "The viscosity nu=0.05, external field, constitutive constants, reference mass, amplitude convention, equation, and Picard map remain fixed.",
+    "branch_resolution": "The initial M=10 calculation gave a largest full collocation residual of about 3.4e-8 at A=0.006. Final branch comparisons therefore use M=10,N=41 versus M=14,N=65, retaining the original residual acceptance threshold.",
+    "coefficient_amplitude": "A=0.00025 was added to the centered coefficient sequence because the coarsest square amplitude A=0.004 had significant higher-order contamination. All original amplitudes remain recorded; convergence order is assessed in the asymptotic end of the sequence.",
+    "stability_resolution": "Cutoff 4 produced a projected translation-vector residual of about 3.3e-5 and failed the original 2e-7 screen. It is retained as a coarse diagnostic. Cutoffs 6 and 8 are the accepted refinement pair and must both satisfy the unchanged threshold; phase eigenvalue accuracy and phase-vector truncation error are reported separately.",
+    "reconstruct_initial_registration": "Remove pre_coefficient_registration_sha256 and post_execution_refinement_record; serialize the remaining ordered object with json.dumps(indent=2) plus one newline, UTF-8. Its hash equals pre_coefficient_registration_sha256."
+  }
+}

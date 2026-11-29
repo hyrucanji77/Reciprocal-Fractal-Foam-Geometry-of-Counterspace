@@ -8,7 +8,7 @@
 NUEVO ESTANDAR BIOTROPICAL NEBIOT, Colombia  
 [harellano@unal.edu.co](mailto:harellano@unal.edu.co)
 
-**Version:** `10.0.3-predeposit` · **Main manuscripts:** V10.3, 29 November 2026 · **Arithmetic supplement:** V10 revised, retained unchanged · **License:** [CC BY 4.0](LICENSE.txt)
+**Version:** `10.0.4-predeposit` · **Main manuscripts:** V10.4, 29 November 2026 · **Arithmetic supplement:** V10 revised, retained unchanged · **License:** [CC BY 4.0](LICENSE.txt)
 
 This repository accompanies two papers on reciprocal-foam geometry, conservative four-dimensional discretization, and conditional convex scalar readouts, together with a separate arithmetic supplement. It contains the compiled PDFs, Python programs, numerical records, figures, bibliographies, and the claim-status ledger. **LaTeX source documents are not included.**
 
@@ -22,7 +22,42 @@ This repository accompanies two papers on reciprocal-foam geometry, conservative
 
 The preceding **V9-B revised / 9.0.2-predeposit** release fixed the sign of the gravitational candidate to $s_U=-1$, supplied its local sign checks, and made the arithmetic supplement self-contained. No numerical program or physical experiment was rerun for that release. **V10 adds separately executed cochain and three-dimensional scalar calculations**, while preserving the V9-B numerical files and the arithmetic mathematics. The established paper filenames are retained for compatibility; the PDFs and citation metadata identify their respective revisions.
 
-## V10.3 spectral thresholds and external-field registration
+## V10.4 local nonlinear branches and joint source registration
+
+The methods paper is now **120 pages with 47 numbered references** and the companion **44 pages with 54 numbered references**. This revision establishes analytic local stripe and square branches of the registered positive-floor, external-field periodic feedback equation and independently continues their nonlinear solutions. The proof restricts the critical eigenspace to the relevant symmetry spaces, verifies the simple-eigenvalue and transversality conditions, and includes quadratic complement slaving in the cubic reduction. Prior manuscript lines, numbered equations, labels, external links, and reference order are preserved; three supporting references are appended. The arithmetic material, earlier numerical engines, and earlier numerical results remain unchanged.
+
+Run the new numerical control suite from the repository root:
+
+```sh
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python tcgs_nonlinear_feedback_bifurcation.py --engine tcgs_v10_complete_geometry_verification.py --output-dir .
+```
+
+All **12 verification checks pass**. The new program solves amplitude-constrained stripe and square branches, including the complementary harmonics and selector, and checks independent grids, truncations, derivative differences, and the unchanged three-dimensional engine. Its `complete=true` flag means completion of this numerical control suite only. **Physical Gate-0 registration remains incomplete.**
+
+| Registered calculation | Result and scope |
+|---|---|
+| Frozen parameters | $\nu=0.05$, $\beta=0.45$, $\delta=10^{-4}$, $p_e=-1.8a_*e_z$; the field value is a code-unit convention. |
+| Lower transverse crossing | $\lambda_c=4.0808719404423455$. |
+| Normalized amplitudes $h=u/U_*$ | $C_s=18.59464807269032$, $C_x=9.608829135591634$. |
+| Literal potential amplitudes | $g_s=15.09109142857138$, $g_c=7.79835780918621$ for the source-density residual in registered code units; no physical calibration is implied. |
+| Actual stripe at $A_u=0.006$ | $\lambda=4.11643924214218$. |
+| Actual square at $A_u=0.006$ | $\lambda=4.138892765537059$. |
+| Refined full nonlinear residual | At most $2.33\times10^{-11}$ relative on the evaluated branch points. |
+| Independent nonlinear Picard return | Relative error at most $1.45\times10^{-11}$. |
+| Readout screens | Minimum Hessian eigenvalue $0.88536$ and heat-to-peak ratio $0.31737$; raw mass is conserved without renormalization. |
+| Actual Picard-map transverse spectrum | At $A_u=0.006$, stripes have two growing multipliers $1.0032245365$; the square's largest nonphase modulus is $0.9938794118$. Translation phases are neutral. |
+
+Both branches are supercritical. The local stability statement concerns the explicitly defined nonlinear field-inverse Picard iteration: stripes are transversely unstable and squares are linearly orbitally stable modulo translations in the local theorem's scope. The finite numerical stability checks restore both transverse phases and evaluate longitudinal sectors $k_z=0,1,2$; they do not independently certify every continuum perturbation at the largest computed amplitude. A rejected coarse translation-vector test remains recorded separately, and accepted refinements retain the original threshold. The viscosity and model constants were not tuned to the resulting cubic signs.
+
+The precise status is **local periodic feedback branches proved and solved**. The periodic wavelength remains a box scale, and no physical time is assigned to the iteration. **Physical isolated feedback, the source-derived physical acceleration calibration, the global Solar-System quadrupole, and the observational joint test remain open.** Historical statements below retain the scope of their respective releases.
+
+The new joint Gate-0 record connects source geometry, curvature conventions and averaging, the reference measure and physical mass, $a_*$ and $U_*$, the external field, boundaries, units, and shared-input dependencies. The required order is to freeze the complete rule and inputs, resolve coefficients independently, evaluate target curvature and output, assess compatibility, solve the physical model, and then compare with target data. Encoding a target acceleration-to-curvature ratio in advance does not establish an independent coefficient. A uniform probability reference, a finite physical mass, and an infinite cosmic mass-density background require distinct registrations. Shared cosmological inputs may enter multiple outputs with their correlations propagated and their likelihood used once; they do not by themselves derive the source rule.
+
+The source-geometry acceleration route, fixed primary $\beta=0.45$, and independence of $U_*$ from the selector and feedback iterates remain in force. No free acceleration fit or invented prior is added. The physical values and provenance needed to execute the isolated model remain incomplete. The 126 earlier ledger rows are retained as a byte prefix, with 20 new scoped rows.
+
+Read the [nonlinear numerical summary](NONLINEAR_FEEDBACK_BIFURCATION_SUMMARY.md), [results](tcgs_nonlinear_feedback_bifurcation_results.json), [numerical protocol](tcgs_nonlinear_feedback_bifurcation_protocol.json), [standalone figure](tcgs_nonlinear_feedback_bifurcation.pdf), [joint registration policy](JOINT_GATE0_PROVENANCE_POLICY_V10_4.md), [machine-readable joint record](joint_gate0_provenance_registration_v10_4.json), and [revision review](GEOMETRY_NONLINEAR_BRANCH_REVIEW_V10_4.md). The [source inventory](reference_papers/reference_inventory.json) includes the three added scholarly sources. Final build and preservation records are embedded in [manifest.json](manifest.json); manuscript source documents, diffs, archives, and third-party publication PDFs remain excluded.
+
+## Historical V10.3 spectral thresholds and external-field registration
 
 The methods paper is now **113 pages with 44 numbered references** and the companion **41 pages with 51 numbered references**. The revision adds both Lambert-W unit-gain selectors, the tangency and mode-degeneracy qualifications, the anisotropic external-field tangent, and an exact affine Hopf–Cole translation identity. All prior manuscript lines, equation numbers, labels, section order, external links and reference order are preserved. The arithmetic material and established numerical engines remain unchanged.
 

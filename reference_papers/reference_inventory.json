@@ -21,11 +21,36 @@
     },
     {
       "bib_key": "V9Vergassola1994",
-      "title": "Burgers’ equation, Devil’s staircases and the mass distribution for large-scale structures",
+      "title": "Burgers\u2019 equation, Devil\u2019s staircases and the mass distribution for large-scale structures",
       "doi_url": null,
       "public_source_url": "https://adsabs.harvard.edu/pdf/1994A%26A...289..325V",
       "consulted_copy_sha256": "dfa85f017d61b9c3a0d9d27d92e122f51cfecd13dbbc78ce1287c6c2810e91bd",
       "consulted_copy_bytes": 1115959,
+      "included_in_package": false
+    },
+    {
+      "bib_key": "V10FourGolubitsky1988",
+      "title": "Singularities and Groups in Bifurcation Theory, Volume II",
+      "doi_url": "https://doi.org/10.1007/978-1-4612-4574-2",
+      "public_source_url": "https://link.springer.com/book/10.1007/978-1-4612-4574-2",
+      "verification_scope": "Publisher bibliographic record and symmetry-breaking chapter; author-hosted exposition consulted for axial fixed spaces and branching lemma.",
+      "supporting_author_url": "https://www.asc.ohio-state.edu/golubitsky.4/reprintweb-0.5/output/papers/DO_ch1_golubitsky.pdf",
+      "included_in_package": false
+    },
+    {
+      "bib_key": "V10FourCrandall1971",
+      "title": "Bifurcation from Simple Eigenvalues",
+      "doi_url": "https://doi.org/10.1016/0022-1236(71)90015-2",
+      "public_source_url": "https://jxshix.people.wm.edu/2013-taiwan/crandall-rabinowitz-1971-JFA.pdf",
+      "verification_scope": "Original paper, Theorem 1.7, printed page 325; kernel, cokernel and mixed-derivative transversality conditions.",
+      "included_in_package": false
+    },
+    {
+      "bib_key": "V10FourHogg1999",
+      "title": "Distance Measures in Cosmology",
+      "doi_url": "https://doi.org/10.48550/arXiv.astro-ph/9905116",
+      "public_source_url": "https://arxiv.org/abs/astro-ph/9905116v4",
+      "verification_scope": "Equation (5), printed page 2, density-parameter definition only; no numerical cosmology values adopted.",
       "included_in_package": false
     }
   ]
