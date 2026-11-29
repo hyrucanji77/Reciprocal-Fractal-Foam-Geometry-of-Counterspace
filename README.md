@@ -8,7 +8,7 @@
 NUEVO ESTANDAR BIOTROPICAL NEBIOT, Colombia  
 [harellano@unal.edu.co](mailto:harellano@unal.edu.co)
 
-**Version:** `10.0.1-predeposit` · **Main manuscripts:** V10.1 reviewed, 29 November 2026 · **Arithmetic supplement:** V10 revised, retained unchanged · **License:** [CC BY 4.0](LICENSE.txt)
+**Version:** `10.0.2-predeposit` · **Main manuscripts:** V10.2, 29 November 2026 · **Arithmetic supplement:** V10 revised, retained unchanged · **License:** [CC BY 4.0](LICENSE.txt)
 
 This repository accompanies two papers on reciprocal-foam geometry, conservative four-dimensional discretization, and conditional convex scalar readouts, together with a separate arithmetic supplement. It contains the compiled PDFs, Python programs, numerical records, figures, bibliographies, and the claim-status ledger. **LaTeX source documents are not included.**
 
@@ -21,6 +21,34 @@ This repository accompanies two papers on reciprocal-foam geometry, conservative
 | [Arithmetic supplement — PDF](papers/reciprocal_fractal_foam_arithmetic_supplement.pdf) | **Reciprocal Fractal-Foam Geometry of Counterspace: Supplementary Material: Primitive-Scale and Spectral Readouts.** Standalone context in Sections S1–S3 and arithmetic material in Appendix SA. Finite algebraic checks are distinguished from open source-selected continuum constructions. |
 
 The preceding **V9-B revised / 9.0.2-predeposit** release fixed the sign of the gravitational candidate to $s_U=-1$, supplied its local sign checks, and made the arithmetic supplement self-contained. No numerical program or physical experiment was rerun for that release. **V10 adds separately executed cochain and three-dimensional scalar calculations**, while preserving the V9-B numerical files and the arithmetic mathematics. The established paper filenames are retained for compatibility; the PDFs and citation metadata identify their respective revisions.
+
+## V10.2 constitutive controls and feedback registration
+
+The full methods and companion papers now include matched Newtonian controls, exterior-sensitive field/readout diagnostics, amplitude and profile decomposition, a finite-selector feedback linearization, and a proof of the exponential family's fixed-scale template ordering. The methods paper is 108 pages with 44 references; the companion is 39 pages with 51 references. All pre-existing manuscript lines, equation numbers, labels, section order, external links and reference order are preserved. The arithmetic supplement is unchanged.
+
+The established V10 engine and its outputs remain byte-identical. Run the added supplement from the repository root:
+
+```sh
+python tcgs_constitutive_control_comparison.py --output-dir .
+```
+
+It imports the unchanged engine, freezes both original scales, and writes separately named supplemental outputs. Its 15 verification checks pass. The protocol openly describes the numerical screening conventions and does not claim independent preregistration or continuum convergence.
+
+| Control at fixed source and normalization | Result and scope |
+|---|---|
+| Matched $33^3$ AQUAL / Newtonian feedback discrepancy | 0.9774666393 / 0.9774663587; nearly equal and core-dominated. |
+| Matched $65^3$ minimum readout density | 0.9085565369 / 0.9766185867; detects the constitutive response. |
+| Exterior relative gradient difference, $65^3$ | 0.16620211 for minimum-image radius $r\ge0.8$. |
+| Outer-shell periodic speed-like ratio, $65^3$ | 1.24550692 for $2.8\le r<\pi$; not an isolated-orbit prediction. |
+| Actual nonlinear / Newtonian low-field volume, $65^3$ | 68.4457% / 76.3954%; the definitions are recorded separately. |
+| Small-selector Newtonian amplitude scale | $\lambda_*=3.3680017644$; finite-selector gain also contains heat attenuation. |
+| Low-viscosity controls | $\nu=0.05$ remains unresolved under the stated density-refinement screen; $\nu=0.02$ is rejected for numerical reliability. Neither establishes collapse or a global feedback no-go. |
+
+The prospective primary law is fixed at **beta=0.45**, with no fitted beta or new softening parameter. The six beta cases are descriptive sensitivity comparisons. The source normalization **U_star remains independent of lambda, nu and feedback iterates**. Coupled source constraints select an admissible selector subset; no unique universal lambda is inferred. The exact uniform self-source branch exists for every positive selector.
+
+The template-ordering theorem applies at a common fixed acceleration scale. It does not order physical Solar-System quadrupoles or catalogue likelihoods with separately fitted normalization and nuisance parameters. Nonuniform coupled closure, physical calibration, the global external-field quadrupole and the joint observational fit remain open. The versioned design record lists the pre-fit decisions still needed.
+
+Read the [numerical summary](NUMERICAL_CONTROL_SUMMARY.md), [results JSON](tcgs_constitutive_control_comparison_results.json), [numerical protocol](tcgs_constitutive_control_comparison_protocol.json), [family and feedback policy](CONSTITUTIVE_FEEDBACK_POLICY_V10_2.md), [machine-readable design record](constitutive_feedback_registration_v10_2.json), and [revision review](GEOMETRY_CONTROLS_REVIEW_V10_2.md). The [comparison figure](tcgs_constitutive_control_comparison.pdf) shows the exterior response and template-distance scan.
 
 ## V10 results and reproduction
 

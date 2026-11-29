@@ -1,11 +1,11 @@
 cff-version: 1.2.0
-message: Please cite the relevant manuscript, V10.1 reviewed. This preprint revision has no assigned DOI.
-  CC BY 4.0 applies to authored material; cited publications retain their own rights.
+message: Please cite the relevant manuscript, V10.2 reviewed controls. This preprint revision has no assigned DOI. CC BY
+  4.0 applies to authored material; cited publications retain their own rights.
 title: 'Conservative Discrete Source-to-Readout Maps in Four Dimensions: Accountability Conditions, Median-Dual
   Geometry, Convex-Hull Cellular Readouts, Singular-Orbit Topology, and Boundary Completion, with a TCGS–SEQUENTION
   Application'
 type: software
-version: 10.0.1-predeposit
+version: 10.0.2-predeposit
 date-released: '2026-11-29'
 authors:
 - family-names: Arellano-Peña
@@ -15,17 +15,16 @@ license: CC-BY-4.0
 abstract: 'Conservative four-dimensional source-to-readout maps are developed through median-dual geometry,
   compatible cochains, boundary completion and selector-indexed registration. The conditional convex sector
   has exact reference-mass and comparison identities. The V10 extension adds exact-form cochain and boundary-restriction
-  verification on regular and affine-skew four-ball fixtures, a conditional common surface-functional
-  variation, and a prescribed-source three-dimensional periodic nonlinear AQUAL-to-convex calculation.
-  The gravitational candidate retains the required sign s_U=-1. The new scalar computation is sequential:
-  its determinant density does not feed back into the gravitational source. The declared interpolation
-  family is assessed through analytic RAR-template comparisons, without claiming a SPARC-catalogue likelihood
-  or Cassini acceptance from an algebraic quadrupole proxy. AeST is an external covariant comparison class,
-  not a derived source completion. Production source registration, singular topology, full reciprocal
-  boundary and junction compatibility, source-selected boundary data, total traction, coupled source equilibrium
-  and held-out physical transfer remain open. The accepted two-dimensional numerical results and arithmetic
-  mathematics are retained. Exact source-selected arithmetic identification remains open. The repository
-  distributes compiled manuscripts, code, data, figures and references; manuscript LaTeX sources are excluded. V10.1 independently reproduces the established numerical records, clarifies the executed scope, and adds the 2026 Cassini comparison measurement. The numerical implementation and arithmetic supplement are unchanged; no observational likelihood is executed.'
+  verification on regular and affine-skew four-ball fixtures, a conditional common surface-functional variation,
+  and a prescribed-source three-dimensional periodic nonlinear AQUAL-to-convex calculation. The gravitational
+  candidate retains the required sign s_U=-1. The new scalar computation is sequential: its determinant density
+  does not feed back into the gravitational source. The declared interpolation family is assessed through analytic
+  RAR-template comparisons, without claiming a SPARC-catalogue likelihood or Cassini acceptance from an algebraic
+  quadrupole proxy. AeST is an external covariant comparison class, not a derived source completion. Production
+  source registration, singular topology, full reciprocal boundary and junction compatibility, source-selected
+  boundary data, total traction, coupled source equilibrium and held-out physical transfer remain open. The
+  accepted two-dimensional numerical results and arithmetic mathematics are retained. Exact source-selected
+  arithmetic identification remains open. V10.2 adds matched Newtonian and exterior controls, amplitude and shape decomposition, finite-selector response analysis, and a fixed-scale template-monotonicity result. It records beta=0.45 and fixed source normalization as prospective model choices. Nonuniform feedback, the physical external-field quadrupole and empirical joint fitting remain open; unreliable low-viscosity readouts are rejected.'
 keywords:
 - TCGS-SEQUENTION
 - 4D-Counterduction
@@ -62,20 +61,19 @@ keywords:
 preferred-citation:
   type: article
   status: preprint
-  title: 'Conservative Discrete Source-to-Readout Maps in Four Dimensions: Accountability Conditions,
-    Median-Dual Geometry, Convex-Hull Cellular Readouts, Singular-Orbit Topology, and Boundary Completion,
-    with a TCGS–SEQUENTION Application'
+  title: 'Conservative Discrete Source-to-Readout Maps in Four Dimensions: Accountability Conditions, Median-Dual
+    Geometry, Convex-Hull Cellular Readouts, Singular-Orbit Topology, and Boundary Completion, with a TCGS–SEQUENTION
+    Application'
   authors:
   - family-names: Arellano-Peña
     given-names: Henry
     email: harellano@unal.edu.co
   year: 2026
   month: 11
-  version: V10.1 reviewed
-  notes: V10.1 reviewed, 29 November 2026; package 10.0.1-predeposit. No DOI assigned to this revision. The
-    new exact-form and prescribed-source three-dimensional computations have their own numerical records;
-    earlier V9-B and arithmetic records retain their original scope. Full bibliography and public publication
-    links accompany the manuscript.
-  url: https://github.com/hyrucanji77/Reciprocal-Fractal-Foam-Geometry-of-Counterspace/blob/main/papers/TCGS_conservative_discrete_source_to_readout_FINAL_AMENDED_V9B.pdf
+  version: V10.2 reviewed controls
+  notes: V10.2 reviewed controls, 29 November 2026; package 10.0.2-predeposit. No DOI assigned to this revision. The new
+    exact-form and prescribed-source three-dimensional computations have their own numerical records; earlier
+    V9-B and arithmetic records retain their original scope. Full bibliography and public publication links
+    accompany the manuscript.
 repository-code: https://github.com/hyrucanji77/Reciprocal-Fractal-Foam-Geometry-of-Counterspace
 url: https://github.com/hyrucanji77/Reciprocal-Fractal-Foam-Geometry-of-Counterspace

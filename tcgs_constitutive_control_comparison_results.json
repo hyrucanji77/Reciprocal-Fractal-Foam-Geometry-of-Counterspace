@@ -1,0 +1,1469 @@
+{
+  "protocol": {
+    "protocol": "V10.2 supplemental frozen-parameter constitutive controls",
+    "engine_filename": "tcgs_v10_complete_geometry_verification.py",
+    "engine_sha256": "93c19e7555d1765218efa49982c48073160d9547db3af5c2fc3b2f94c81e964e",
+    "source": "The same mean-zero sigma_b=0.4 Gaussian in the 2*pi periodic cube on odd grids.",
+    "N_values": [
+      33,
+      65
+    ],
+    "G": 1.0,
+    "length": 6.283185307179586,
+    "volume": 248.05021344239853,
+    "source_sigma_b": 0.4,
+    "a_star_frozen": 0.13270503772713213,
+    "U_star_frozen": 0.1706249626380529,
+    "freeze_provenance": "Recorded V10.1 N=33 AQUAL run before these controls; neither value is refitted to control or refinement runs.",
+    "beta": 0.45,
+    "delta": 0.0001,
+    "lambda": 0.08,
+    "nu": 0.45,
+    "lambda_star_constant_mu1_small_lambda_linearization": 3.3680017643764684,
+    "shell_edges": [
+      0.8,
+      1.2,
+      1.6,
+      2.0,
+      2.4,
+      2.8,
+      3.141592653589793
+    ],
+    "exterior_r_lower": 0.8,
+    "heat_margin_eps_multiplier": 64.0,
+    "mass_defect_screen": 0.0001,
+    "two_grid_relative_density_l2_screen": 0.02,
+    "screen_scope": "Finite numerical screens only; no proof of continuum convergence or convexity between samples.",
+    "screen_registration_status": "Explicit conservative numerical screening conventions; preliminary runs were inspected, and these screens were not independently preregistered.",
+    "selector_points": [
+      {
+        "id": "baseline",
+        "lambda": 0.08,
+        "nu": 0.45
+      },
+      {
+        "id": "matched_amplitude_high_viscosity",
+        "lambda": 3.3680017643764684,
+        "nu": 0.45
+      },
+      {
+        "id": "matched_amplitude_intermediate_viscosity",
+        "lambda": 3.3680017643764684,
+        "nu": 0.05
+      },
+      {
+        "id": "matched_amplitude_low_viscosity",
+        "lambda": 3.3680017643764684,
+        "nu": 0.02
+      }
+    ],
+    "no_parameter_search": true,
+    "no_observational_fit": true,
+    "no_viscosity_removal_claim": true,
+    "no_fixed_point_impossibility_claim": true
+  },
+  "scope": "Supplemental tests of the scalar-to-readout pipeline. The prescribed source is not solved self-consistently. No physical boundary realization or observational gate is closed.",
+  "constitutive_controls": [
+    {
+      "N": 33,
+      "dx": 0.19039955476301776,
+      "source_mean": 9.885949519438186e-20,
+      "raw_source_integral": 0.9999999999999882,
+      "newtonian_solver": {
+        "converged": true,
+        "updates": 0,
+        "target_relative_residual": 1e-10,
+        "final_relative_residual": 2.2317991080182708e-14,
+        "absolute_residual_rms": 1.0485460877720824e-14,
+        "rhs_mean": 7.908759615550548e-18,
+        "mu_min": 1.0,
+        "mu_max": 1.0,
+        "global_divergence_mean": 4.7452557693303294e-18,
+        "solution_mean": 0.0,
+        "history": [
+          {
+            "updates": 0,
+            "relative_residual": 2.2317991080182708e-14
+          }
+        ],
+        "residual_evaluated_at_returned_iterate": true
+      },
+      "aqual_solver": {
+        "converged": true,
+        "updates": 33,
+        "target_relative_residual": 1e-07,
+        "final_relative_residual": 8.521398885571479e-08,
+        "absolute_residual_rms": 4.003532142167255e-08,
+        "rhs_mean": 7.908759615550548e-18,
+        "mu_min": 0.00010000000000176441,
+        "mu_max": 1.0,
+        "global_divergence_mean": -3.1635038462202195e-18,
+        "solution_mean": 0.0,
+        "history": [
+          {
+            "updates": 0,
+            "relative_residual": 0.08354405388456128
+          },
+          {
+            "updates": 33,
+            "relative_residual": 8.521398885571479e-08
+          }
+        ],
+        "residual_evaluated_at_returned_iterate": true
+      },
+      "aqual_readout": {
+        "lambda": 0.08,
+        "nu": 0.45,
+        "U_star_frozen": 0.1706249626380529,
+        "input_exponent_min": -11.33329382948706,
+        "input_exponential_underflow_count": 0,
+        "heat_finite": true,
+        "heat_strictly_positive": true,
+        "heat_min": 0.00033344223962394307,
+        "heat_max_abs": 0.9419083914458379,
+        "heat_min_to_max_abs": 0.00035400708036171776,
+        "heat_roundoff_screen_threshold": 1.338532330586642e-14,
+        "heat_roundoff_screen_passed": true,
+        "heat_floor_applied": false,
+        "density_renormalized": false,
+        "hessian_eigenvalue_min": 0.7680207030722939,
+        "sampled_hessian_positive": true,
+        "density_mean_unrenormalized": 0.9999996031876321,
+        "mass_defect_unrenormalized": 3.96812367853272e-07,
+        "mass_screen_passed": true,
+        "single_grid_screens_passed": true,
+        "accepted_metrics": {
+          "density_min": 0.9086190327743029,
+          "density_max_sampled": 12.71931534047085,
+          "center_density_from_potential_fourier_interpolant": 19.800032149791214,
+          "feedback_error_projected": 0.977466639315654,
+          "feedback_error_unprojected": 0.9774666393156551,
+          "readout_to_source_l2_amplitude": 0.025856127581301687,
+          "source_readout_correlation": 0.8745994197361733,
+          "best_nonnegative_rescaling": 33.825615107525046,
+          "best_rescaled_shape_residual": 0.4848462178847531,
+          "feedback_decomposition_identity_error": 1.1102230246251565e-16,
+          "shape_decomposition_identity_error": 4.440892098500626e-16,
+          "rescaling_applied_to_model": false,
+          "mean_projection_applied_to_density": false
+        },
+        "rejection_reasons": [],
+        "two_grid_density_screen_passed": true,
+        "numerical_status": "passes_declared_two_grid_numerical_screens"
+      },
+      "newtonian_readout": {
+        "id": "baseline",
+        "N": 33,
+        "lambda": 0.08,
+        "nu": 0.45,
+        "U_star_frozen": 0.1706249626380529,
+        "input_exponent_min": -10.522886295267119,
+        "input_exponential_underflow_count": 0,
+        "heat_finite": true,
+        "heat_strictly_positive": true,
+        "heat_min": 0.000749841979843693,
+        "heat_max_abs": 0.9882400273622589,
+        "heat_min_to_max_abs": 0.0007587650359044034,
+        "heat_roundoff_screen_threshold": 1.4043735452592314e-14,
+        "heat_roundoff_screen_passed": true,
+        "heat_floor_applied": false,
+        "density_renormalized": false,
+        "hessian_eigenvalue_min": 0.7687371256606629,
+        "sampled_hessian_positive": true,
+        "density_mean_unrenormalized": 0.9999996025636008,
+        "mass_defect_unrenormalized": 3.9743639923539575e-07,
+        "mass_screen_passed": true,
+        "single_grid_screens_passed": true,
+        "accepted_metrics": {
+          "density_min": 0.9766185866668134,
+          "density_max_sampled": 12.719522578023641,
+          "center_density_from_potential_fourier_interpolant": 19.801769238297695,
+          "feedback_error_projected": 0.9774663586677036,
+          "feedback_error_unprojected": 0.9774663586677046,
+          "readout_to_source_l2_amplitude": 0.025771011671413376,
+          "source_readout_correlation": 0.8774134149656462,
+          "best_nonnegative_rescaling": 34.046525846671415,
+          "best_rescaled_shape_residual": 0.4797350302389049,
+          "feedback_decomposition_identity_error": 2.220446049250313e-16,
+          "shape_decomposition_identity_error": 2.7755575615628914e-16,
+          "rescaling_applied_to_model": false,
+          "mean_projection_applied_to_density": false
+        },
+        "rejection_reasons": [],
+        "two_grid_density_screen_passed": true,
+        "numerical_status": "passes_declared_two_grid_numerical_screens"
+      },
+      "constitutive_sensitivity": {
+        "scope": "Periodic cube diagnostics; gradient magnitude and sqrt(r times shell-mean gradient magnitude) are not isolated spherical orbital predictions.",
+        "exterior_definition": "minimum-image radius r >= 2 sigma_b = 0.8",
+        "core_source_l2_fraction_r_lt_2sigma": 0.9470974805857141,
+        "exterior_source_l2_fraction_r_ge_2sigma": 0.052902519414286135,
+        "low_y_volume_fraction_aqual": 0.6914600550964187,
+        "low_y_source_l2_fraction_aqual": 0.008039753511533342,
+        "low_y_volume_fraction_newtonian": 0.7631410523972507,
+        "source_l2_fraction_y_ge_1_aqual": 0.9919602464884669,
+        "feedback_error_squared_fraction_core_aqual": 0.9465939935172726,
+        "exterior_volume_fraction": 0.9915407518713304,
+        "relative_vector_gradient_difference_all": 0.14251905848729585,
+        "relative_vector_gradient_difference_exterior": 0.1662680411470982,
+        "relative_vector_gradient_difference_spherical_exterior": 0.10120580895322205,
+        "density_min_aqual": 0.9086190327743029,
+        "density_min_newtonian": 0.9766185866668134,
+        "density_min_aqual_minus_newtonian": -0.06799955389251056,
+        "exterior_density_difference_rms": 0.017216364714336217,
+        "exterior_density_difference_max_abs": 0.06799955389251056,
+        "exterior_density_min_aqual": 0.9086190327743029,
+        "exterior_density_min_newtonian": 0.9766185866668134,
+        "shells": [
+          {
+            "r_lower": 0.8,
+            "r_upper": 1.2,
+            "sample_count": 760,
+            "r_sample_mean": 1.0276006705966847,
+            "gradient_magnitude_aqual_mean": 0.8543138843532642,
+            "gradient_magnitude_newtonian_mean": 0.8542844492156503,
+            "gradient_magnitude_mean_ratio": 1.0000344558977292,
+            "periodic_equivalent_speed_aqual": 0.9369597218992249,
+            "periodic_equivalent_speed_newtonian": 0.9369435804221734,
+            "periodic_equivalent_speed_ratio": 1.000017227800466,
+            "density_aqual_mean": 1.2091565507835351,
+            "density_newtonian_mean": 1.208701565251345
+          },
+          {
+            "r_lower": 1.2,
+            "r_upper": 1.6,
+            "sample_count": 1376,
+            "r_sample_mean": 1.4154246581915026,
+            "gradient_magnitude_aqual_mean": 0.47971644856774026,
+            "gradient_magnitude_newtonian_mean": 0.47969253132228673,
+            "gradient_magnitude_mean_ratio": 1.0000498595327045,
+            "periodic_equivalent_speed_aqual": 0.8240160740196973,
+            "periodic_equivalent_speed_newtonian": 0.8239955322596503,
+            "periodic_equivalent_speed_ratio": 1.0000249294556134,
+            "density_aqual_mean": 1.040425567233316,
+            "density_newtonian_mean": 1.0364809877137036
+          },
+          {
+            "r_lower": 1.6,
+            "r_upper": 2.0,
+            "sample_count": 2336,
+            "r_sample_mean": 1.804281782373802,
+            "gradient_magnitude_aqual_mean": 0.2819354485239144,
+            "gradient_magnitude_newtonian_mean": 0.280477927691673,
+            "gradient_magnitude_mean_ratio": 1.0051965616126615,
+            "periodic_equivalent_speed_aqual": 0.7132257662038617,
+            "periodic_equivalent_speed_newtonian": 0.711379796797774,
+            "periodic_equivalent_speed_ratio": 1.002594914016953,
+            "density_aqual_mean": 1.00763652892237,
+            "density_newtonian_mean": 0.9938233710652079
+          },
+          {
+            "r_lower": 2.0,
+            "r_upper": 2.4,
+            "sample_count": 3704,
+            "r_sample_mean": 2.2124208281703153,
+            "gradient_magnitude_aqual_mean": 0.18368289022036294,
+            "gradient_magnitude_newtonian_mean": 0.16888993579547434,
+            "gradient_magnitude_mean_ratio": 1.087589318778609,
+            "periodic_equivalent_speed_aqual": 0.6374824327791727,
+            "periodic_equivalent_speed_newtonian": 0.6112737616013424,
+            "periodic_equivalent_speed_ratio": 1.0428755049278935,
+            "density_aqual_mean": 1.0046300952449922,
+            "density_newtonian_mean": 0.9821993786443746
+          },
+          {
+            "r_lower": 2.4,
+            "r_upper": 2.8,
+            "sample_count": 4784,
+            "r_sample_mean": 2.611895075498694,
+            "gradient_magnitude_aqual_mean": 0.13413374448287055,
+            "gradient_magnitude_newtonian_mean": 0.10380542413161972,
+            "gradient_magnitude_mean_ratio": 1.2921650829420641,
+            "periodic_equivalent_speed_aqual": 0.5918980205010063,
+            "periodic_equivalent_speed_newtonian": 0.5207003707502338,
+            "periodic_equivalent_speed_ratio": 1.1367343941933243,
+            "density_aqual_mean": 0.9973488903735064,
+            "density_newtonian_mean": 0.9788196294210193
+          },
+          {
+            "r_lower": 2.8,
+            "r_upper": 3.141592653589793,
+            "sample_count": 5392,
+            "r_sample_mean": 2.9707464858023704,
+            "gradient_magnitude_aqual_mean": 0.1030630877168842,
+            "gradient_magnitude_newtonian_mean": 0.06660719713542311,
+            "gradient_magnitude_mean_ratio": 1.5473265975648312,
+            "periodic_equivalent_speed_aqual": 0.5533301958603698,
+            "periodic_equivalent_speed_newtonian": 0.4448292895248737,
+            "periodic_equivalent_speed_ratio": 1.2439158321867405,
+            "density_aqual_mean": 0.9843653809829416,
+            "density_newtonian_mean": 0.9777273387775107
+          }
+        ]
+      }
+    },
+    {
+      "N": 65,
+      "dx": 0.0966643893412244,
+      "source_mean": 4.139711887905909e-19,
+      "raw_source_integral": 0.9999999999999967,
+      "newtonian_solver": {
+        "converged": true,
+        "updates": 0,
+        "target_relative_residual": 1e-10,
+        "final_relative_residual": 8.623981061872214e-14,
+        "absolute_residual_rms": 4.051727402775094e-14,
+        "rhs_mean": 4.967654265487091e-18,
+        "mu_min": 1.0,
+        "mu_max": 1.0,
+        "global_divergence_mean": -1.6558847551623637e-18,
+        "solution_mean": 3.3117695103247273e-18,
+        "history": [
+          {
+            "updates": 0,
+            "relative_residual": 8.623981061872214e-14
+          }
+        ],
+        "residual_evaluated_at_returned_iterate": true
+      },
+      "aqual_solver": {
+        "converged": true,
+        "updates": 42,
+        "target_relative_residual": 1e-07,
+        "final_relative_residual": 8.408410155663314e-08,
+        "absolute_residual_rms": 3.950447664141479e-08,
+        "rhs_mean": 4.967654265487091e-18,
+        "mu_min": 0.00010000000000493045,
+        "mu_max": 1.0,
+        "global_divergence_mean": -8.279423775811818e-18,
+        "solution_mean": 0.0,
+        "history": [
+          {
+            "updates": 0,
+            "relative_residual": 0.0835461838111458
+          },
+          {
+            "updates": 42,
+            "relative_residual": 8.408410155663314e-08
+          }
+        ],
+        "residual_evaluated_at_returned_iterate": true
+      },
+      "aqual_readout": {
+        "lambda": 0.08,
+        "nu": 0.45,
+        "U_star_frozen": 0.1706249626380529,
+        "input_exponent_min": -11.598784420890297,
+        "input_exponential_underflow_count": 0,
+        "heat_finite": true,
+        "heat_strictly_positive": true,
+        "heat_min": 0.00026649174643797766,
+        "heat_max_abs": 0.9399470602655146,
+        "heat_min_to_max_abs": 0.0002835178253152891,
+        "heat_roundoff_screen_threshold": 1.335745111341445e-14,
+        "heat_roundoff_screen_passed": true,
+        "heat_floor_applied": false,
+        "density_renormalized": false,
+        "hessian_eigenvalue_min": 0.7655899872113864,
+        "sampled_hessian_positive": true,
+        "density_mean_unrenormalized": 0.9999999999534178,
+        "mass_defect_unrenormalized": 4.6582182555710006e-11,
+        "mass_screen_passed": true,
+        "single_grid_screens_passed": true,
+        "accepted_metrics": {
+          "density_min": 0.9085565368686053,
+          "density_max_sampled": 18.256706019739614,
+          "center_density_from_potential_fourier_interpolant": 21.230113284797845,
+          "feedback_error_projected": 0.9774656104578482,
+          "feedback_error_unprojected": 0.9774656104578481,
+          "readout_to_source_l2_amplitude": 0.025960767640339253,
+          "source_readout_correlation": 0.8712173394759978,
+          "best_nonnegative_rescaling": 33.55899762078887,
+          "best_rescaled_shape_residual": 0.4908974917397359,
+          "feedback_decomposition_identity_error": 0.0,
+          "shape_decomposition_identity_error": 0.0,
+          "rescaling_applied_to_model": false,
+          "mean_projection_applied_to_density": false
+        },
+        "rejection_reasons": [],
+        "two_grid_density_screen_passed": true,
+        "numerical_status": "passes_declared_two_grid_numerical_screens"
+      },
+      "newtonian_readout": {
+        "id": "baseline",
+        "N": 65,
+        "lambda": 0.08,
+        "nu": 0.45,
+        "U_star_frozen": 0.1706249626380529,
+        "input_exponent_min": -10.786271730965515,
+        "input_exponential_underflow_count": 0,
+        "heat_finite": true,
+        "heat_strictly_positive": true,
+        "heat_min": 0.000600553254581244,
+        "heat_max_abs": 0.9882400273622591,
+        "heat_min_to_max_abs": 0.00060769978745366,
+        "heat_roundoff_screen_threshold": 1.4043735452592317e-14,
+        "heat_roundoff_screen_passed": true,
+        "heat_floor_applied": false,
+        "density_renormalized": false,
+        "hessian_eigenvalue_min": 0.7671271630980677,
+        "sampled_hessian_positive": true,
+        "density_mean_unrenormalized": 0.9999999999535025,
+        "mass_defect_unrenormalized": 4.6497472538931106e-11,
+        "mass_screen_passed": true,
+        "single_grid_screens_passed": true,
+        "accepted_metrics": {
+          "density_min": 0.9766185866667906,
+          "density_max_sampled": 18.25671943633743,
+          "center_density_from_potential_fourier_interpolant": 21.230110726130675,
+          "feedback_error_projected": 0.9774653279161484,
+          "feedback_error_unprojected": 0.9774653279161484,
+          "readout_to_source_l2_amplitude": 0.02587589159685559,
+          "source_readout_correlation": 0.8740006951722773,
+          "best_nonnegative_rescaling": 33.77664077393511,
+          "best_rescaled_shape_residual": 0.4859246699215591,
+          "feedback_decomposition_identity_error": 2.220446049250313e-16,
+          "shape_decomposition_identity_error": 1.3877787807814457e-16,
+          "rescaling_applied_to_model": false,
+          "mean_projection_applied_to_density": false
+        },
+        "rejection_reasons": [],
+        "two_grid_density_screen_passed": true,
+        "numerical_status": "passes_declared_two_grid_numerical_screens"
+      },
+      "constitutive_sensitivity": {
+        "scope": "Periodic cube diagnostics; gradient magnitude and sqrt(r times shell-mean gradient magnitude) are not isolated spherical orbital predictions.",
+        "exterior_definition": "minimum-image radius r >= 2 sigma_b = 0.8",
+        "core_source_l2_fraction_r_lt_2sigma": 0.9457304781349861,
+        "exterior_source_l2_fraction_r_ge_2sigma": 0.0542695218650138,
+        "low_y_volume_fraction_aqual": 0.6844569868001821,
+        "low_y_source_l2_fraction_aqual": 0.007958327762523079,
+        "low_y_volume_fraction_newtonian": 0.763954483386436,
+        "source_l2_fraction_y_ge_1_aqual": 0.9920416722374769,
+        "feedback_error_squared_fraction_core_aqual": 0.9451984241110668,
+        "exterior_volume_fraction": 0.9915521165225307,
+        "relative_vector_gradient_difference_all": 0.14254493433614118,
+        "relative_vector_gradient_difference_exterior": 0.16620210585545864,
+        "relative_vector_gradient_difference_spherical_exterior": 0.1017052348795821,
+        "density_min_aqual": 0.9085565368686053,
+        "density_min_newtonian": 0.9766185866667906,
+        "density_min_aqual_minus_newtonian": -0.06806204979818531,
+        "exterior_density_difference_rms": 0.01722106630687757,
+        "exterior_density_difference_max_abs": 0.06806204979818531,
+        "exterior_density_min_aqual": 0.9085565368686053,
+        "exterior_density_min_newtonian": 0.9766185866667906,
+        "shells": [
+          {
+            "r_lower": 0.8,
+            "r_upper": 1.2,
+            "sample_count": 5704,
+            "r_sample_mean": 1.024484105123683,
+            "gradient_magnitude_aqual_mean": 0.858043420261109,
+            "gradient_magnitude_newtonian_mean": 0.8580319233555108,
+            "gradient_magnitude_mean_ratio": 1.0000133991583358,
+            "periodic_equivalent_speed_aqual": 0.9375776477516231,
+            "periodic_equivalent_speed_newtonian": 0.937571366439069,
+            "periodic_equivalent_speed_ratio": 1.0000066995567258,
+            "density_aqual_mean": 1.2119947648440872,
+            "density_newtonian_mean": 1.2115252489880346
+          },
+          {
+            "r_lower": 1.2,
+            "r_upper": 1.6,
+            "sample_count": 11040,
+            "r_sample_mean": 1.4203123377582227,
+            "gradient_magnitude_aqual_mean": 0.4771856520194683,
+            "gradient_magnitude_newtonian_mean": 0.4771576119561978,
+            "gradient_magnitude_mean_ratio": 1.00005876478247,
+            "periodic_equivalent_speed_aqual": 0.8232573528152984,
+            "periodic_equivalent_speed_newtonian": 0.8232331646117267,
+            "periodic_equivalent_speed_ratio": 1.0000293819595851,
+            "density_aqual_mean": 1.0400762765310052,
+            "density_newtonian_mean": 1.0360098864543676
+          },
+          {
+            "r_lower": 1.6,
+            "r_upper": 2.0,
+            "sample_count": 17992,
+            "r_sample_mean": 1.8151360892775423,
+            "gradient_magnitude_aqual_mean": 0.27800940857308565,
+            "gradient_magnitude_newtonian_mean": 0.27648812522899424,
+            "gradient_magnitude_mean_ratio": 1.00550216521173,
+            "periodic_equivalent_speed_aqual": 0.7103695592152813,
+            "periodic_equivalent_speed_newtonian": 0.7084233016776311,
+            "periodic_equivalent_speed_ratio": 1.0027473087531724,
+            "density_aqual_mean": 1.0075393545274003,
+            "density_newtonian_mean": 0.9932968566391495
+          },
+          {
+            "r_lower": 2.0,
+            "r_upper": 2.4,
+            "sample_count": 26968,
+            "r_sample_mean": 2.2111317140794537,
+            "gradient_magnitude_aqual_mean": 0.18376560782676957,
+            "gradient_magnitude_newtonian_mean": 0.16899547920119345,
+            "gradient_magnitude_mean_ratio": 1.0873995487653956,
+            "periodic_equivalent_speed_aqual": 0.637440164582416,
+            "periodic_equivalent_speed_newtonian": 0.6112865642215716,
+            "periodic_equivalent_speed_ratio": 1.0427845169378933,
+            "density_aqual_mean": 1.0046308792456597,
+            "density_newtonian_mean": 0.9821877874460427
+          },
+          {
+            "r_lower": 2.4,
+            "r_upper": 2.8,
+            "sample_count": 37800,
+            "r_sample_mean": 2.6098390511312974,
+            "gradient_magnitude_aqual_mean": 0.13454762806263798,
+            "gradient_magnitude_newtonian_mean": 0.10425214450887219,
+            "gradient_magnitude_mean_ratio": 1.2905981809437748,
+            "periodic_equivalent_speed_aqual": 0.5925771291190387,
+            "periodic_equivalent_speed_newtonian": 0.5216141465714268,
+            "periodic_equivalent_speed_ratio": 1.1360449731167226,
+            "density_aqual_mean": 0.997367061254043,
+            "density_newtonian_mean": 0.978829717568263
+          },
+          {
+            "r_lower": 2.8,
+            "r_upper": 3.141592653589793,
+            "sample_count": 41824,
+            "r_sample_mean": 2.976844293977483,
+            "gradient_magnitude_aqual_mean": 0.1020616053777294,
+            "gradient_magnitude_newtonian_mean": 0.06579154811386496,
+            "gradient_magnitude_mean_ratio": 1.5512874875826315,
+            "periodic_equivalent_speed_aqual": 0.5512000613233595,
+            "periodic_equivalent_speed_newtonian": 0.44255078193886854,
+            "periodic_equivalent_speed_ratio": 1.2455069199256308,
+            "density_aqual_mean": 0.9840596260775878,
+            "density_newtonian_mean": 0.9777280255875872
+          }
+        ]
+      }
+    }
+  ],
+  "newtonian_selector_controls": [
+    {
+      "id": "baseline",
+      "N": 33,
+      "lambda": 0.08,
+      "nu": 0.45,
+      "U_star_frozen": 0.1706249626380529,
+      "input_exponent_min": -10.522886295267119,
+      "input_exponential_underflow_count": 0,
+      "heat_finite": true,
+      "heat_strictly_positive": true,
+      "heat_min": 0.000749841979843693,
+      "heat_max_abs": 0.9882400273622589,
+      "heat_min_to_max_abs": 0.0007587650359044034,
+      "heat_roundoff_screen_threshold": 1.4043735452592314e-14,
+      "heat_roundoff_screen_passed": true,
+      "heat_floor_applied": false,
+      "density_renormalized": false,
+      "hessian_eigenvalue_min": 0.7687371256606629,
+      "sampled_hessian_positive": true,
+      "density_mean_unrenormalized": 0.9999996025636008,
+      "mass_defect_unrenormalized": 3.9743639923539575e-07,
+      "mass_screen_passed": true,
+      "single_grid_screens_passed": true,
+      "accepted_metrics": {
+        "density_min": 0.9766185866668134,
+        "density_max_sampled": 12.719522578023641,
+        "center_density_from_potential_fourier_interpolant": 19.801769238297695,
+        "feedback_error_projected": 0.9774663586677036,
+        "feedback_error_unprojected": 0.9774663586677046,
+        "readout_to_source_l2_amplitude": 0.025771011671413376,
+        "source_readout_correlation": 0.8774134149656462,
+        "best_nonnegative_rescaling": 34.046525846671415,
+        "best_rescaled_shape_residual": 0.4797350302389049,
+        "feedback_decomposition_identity_error": 2.220446049250313e-16,
+        "shape_decomposition_identity_error": 2.7755575615628914e-16,
+        "rescaling_applied_to_model": false,
+        "mean_projection_applied_to_density": false
+      },
+      "rejection_reasons": [],
+      "two_grid_density_screen_passed": true,
+      "numerical_status": "passes_declared_two_grid_numerical_screens"
+    },
+    {
+      "id": "matched_amplitude_high_viscosity",
+      "N": 33,
+      "lambda": 3.3680017643764684,
+      "nu": 0.45,
+      "U_star_frozen": 0.1706249626380529,
+      "input_exponent_min": -10.522886295267119,
+      "input_exponential_underflow_count": 0,
+      "heat_finite": true,
+      "heat_strictly_positive": true,
+      "heat_min": 0.42712609316500066,
+      "heat_max_abs": 0.6790745319625177,
+      "heat_min_to_max_abs": 0.6289826419062001,
+      "heat_roundoff_screen_threshold": 9.650229514513138e-15,
+      "heat_roundoff_screen_passed": true,
+      "heat_floor_applied": false,
+      "density_renormalized": false,
+      "hessian_eigenvalue_min": 0.7252367019101924,
+      "sampled_hessian_positive": true,
+      "density_mean_unrenormalized": 1.0,
+      "mass_defect_unrenormalized": 0.0,
+      "mass_screen_passed": true,
+      "single_grid_screens_passed": true,
+      "accepted_metrics": {
+        "density_min": 0.5788309361105634,
+        "density_max_sampled": 2.3590784649176046,
+        "center_density_from_potential_fourier_interpolant": 2.3723142920030664,
+        "feedback_error_projected": 0.9868947142428834,
+        "feedback_error_unprojected": 0.9868947142428834,
+        "readout_to_source_l2_amplitude": 0.03367092540121073,
+        "source_readout_correlation": 0.4035017436119306,
+        "best_nonnegative_rescaling": 11.983684404391855,
+        "best_rescaled_shape_residual": 0.9149788756589585,
+        "feedback_decomposition_identity_error": 2.220446049250313e-16,
+        "shape_decomposition_identity_error": 1.1102230246251565e-16,
+        "rescaling_applied_to_model": false,
+        "mean_projection_applied_to_density": false
+      },
+      "rejection_reasons": [],
+      "two_grid_density_screen_passed": true,
+      "numerical_status": "passes_declared_two_grid_numerical_screens"
+    },
+    {
+      "id": "matched_amplitude_intermediate_viscosity",
+      "N": 33,
+      "lambda": 3.3680017643764684,
+      "nu": 0.05,
+      "U_star_frozen": 0.1706249626380529,
+      "input_exponent_min": -94.70597665740407,
+      "input_exponential_underflow_count": 0,
+      "heat_finite": true,
+      "heat_strictly_positive": true,
+      "heat_min": 1.2406775638153893e-06,
+      "heat_max_abs": 0.6498586981023848,
+      "heat_min_to_max_abs": 1.9091497389174306e-06,
+      "heat_roundoff_screen_threshold": 9.235047544143311e-15,
+      "heat_roundoff_screen_passed": true,
+      "heat_floor_applied": false,
+      "density_renormalized": false,
+      "hessian_eigenvalue_min": 0.35017325611579486,
+      "sampled_hessian_positive": true,
+      "density_mean_unrenormalized": 0.9999981804964344,
+      "mass_defect_unrenormalized": 1.8195035655921288e-06,
+      "mass_screen_passed": true,
+      "single_grid_screens_passed": true,
+      "rejection_reasons": [],
+      "two_grid_density_screen_passed": false,
+      "numerical_status": "unresolved_or_rejected; no reliable continuum readout claim",
+      "single_grid_metrics_only": {
+        "density_min": 0.42366768426510754,
+        "density_max_sampled": 188.24483493361325,
+        "center_density_from_potential_fourier_interpolant": 284.0815663530458,
+        "feedback_error_projected": 0.6845339433861488,
+        "feedback_error_unprojected": 0.6845339433861769,
+        "readout_to_source_l2_amplitude": 0.4108213639822713,
+        "source_readout_correlation": 0.8521799677957826,
+        "best_nonnegative_rescaling": 2.0743321611496275,
+        "best_rescaled_shape_residual": 0.5232487959733678,
+        "feedback_decomposition_identity_error": 2.220446049250313e-16,
+        "shape_decomposition_identity_error": 2.7755575615628914e-16,
+        "rescaling_applied_to_model": false,
+        "mean_projection_applied_to_density": false
+      },
+      "accepted_metrics": null
+    },
+    {
+      "id": "matched_amplitude_low_viscosity",
+      "N": 33,
+      "lambda": 3.3680017643764684,
+      "nu": 0.02,
+      "U_star_frozen": 0.1706249626380529,
+      "input_exponent_min": -236.76494164351016,
+      "input_exponential_underflow_count": 0,
+      "heat_finite": true,
+      "heat_strictly_positive": true,
+      "heat_min": 1.4523365047771314e-16,
+      "heat_max_abs": 0.6495723672082543,
+      "heat_min_to_max_abs": 2.2358348016234337e-16,
+      "heat_roundoff_screen_threshold": 9.230978537406348e-15,
+      "heat_roundoff_screen_passed": false,
+      "heat_floor_applied": false,
+      "density_renormalized": false,
+      "hessian_eigenvalue_min": 0.3158927453731566,
+      "sampled_hessian_positive": true,
+      "density_mean_unrenormalized": 0.9999739307674598,
+      "mass_defect_unrenormalized": 2.606923254022675e-05,
+      "mass_screen_passed": true,
+      "single_grid_screens_passed": false,
+      "accepted_metrics": null,
+      "rejection_reasons": [
+        "positive heat minimum is too close to floating-point roundoff"
+      ],
+      "two_grid_density_screen_passed": false,
+      "numerical_status": "unresolved_or_rejected; no reliable continuum readout claim"
+    },
+    {
+      "id": "baseline",
+      "N": 65,
+      "lambda": 0.08,
+      "nu": 0.45,
+      "U_star_frozen": 0.1706249626380529,
+      "input_exponent_min": -10.786271730965515,
+      "input_exponential_underflow_count": 0,
+      "heat_finite": true,
+      "heat_strictly_positive": true,
+      "heat_min": 0.000600553254581244,
+      "heat_max_abs": 0.9882400273622591,
+      "heat_min_to_max_abs": 0.00060769978745366,
+      "heat_roundoff_screen_threshold": 1.4043735452592317e-14,
+      "heat_roundoff_screen_passed": true,
+      "heat_floor_applied": false,
+      "density_renormalized": false,
+      "hessian_eigenvalue_min": 0.7671271630980677,
+      "sampled_hessian_positive": true,
+      "density_mean_unrenormalized": 0.9999999999535025,
+      "mass_defect_unrenormalized": 4.6497472538931106e-11,
+      "mass_screen_passed": true,
+      "single_grid_screens_passed": true,
+      "accepted_metrics": {
+        "density_min": 0.9766185866667906,
+        "density_max_sampled": 18.25671943633743,
+        "center_density_from_potential_fourier_interpolant": 21.230110726130675,
+        "feedback_error_projected": 0.9774653279161484,
+        "feedback_error_unprojected": 0.9774653279161484,
+        "readout_to_source_l2_amplitude": 0.02587589159685559,
+        "source_readout_correlation": 0.8740006951722773,
+        "best_nonnegative_rescaling": 33.77664077393511,
+        "best_rescaled_shape_residual": 0.4859246699215591,
+        "feedback_decomposition_identity_error": 2.220446049250313e-16,
+        "shape_decomposition_identity_error": 1.3877787807814457e-16,
+        "rescaling_applied_to_model": false,
+        "mean_projection_applied_to_density": false
+      },
+      "rejection_reasons": [],
+      "two_grid_density_screen_passed": true,
+      "numerical_status": "passes_declared_two_grid_numerical_screens"
+    },
+    {
+      "id": "matched_amplitude_high_viscosity",
+      "N": 65,
+      "lambda": 3.3680017643764684,
+      "nu": 0.45,
+      "U_star_frozen": 0.1706249626380529,
+      "input_exponent_min": -10.786271730965515,
+      "input_exponential_underflow_count": 0,
+      "heat_finite": true,
+      "heat_strictly_positive": true,
+      "heat_min": 0.42665292423757184,
+      "heat_max_abs": 0.6790745319625164,
+      "heat_min_to_max_abs": 0.6282858569361311,
+      "heat_roundoff_screen_threshold": 9.65022951451312e-15,
+      "heat_roundoff_screen_passed": true,
+      "heat_floor_applied": false,
+      "density_renormalized": false,
+      "hessian_eigenvalue_min": 0.7249872055033846,
+      "sampled_hessian_positive": true,
+      "density_mean_unrenormalized": 1.0,
+      "mass_defect_unrenormalized": 0.0,
+      "mass_screen_passed": true,
+      "single_grid_screens_passed": true,
+      "accepted_metrics": {
+        "density_min": 0.5788309361103461,
+        "density_max_sampled": 2.368890090174358,
+        "center_density_from_potential_fourier_interpolant": 2.372314292005017,
+        "feedback_error_projected": 0.9868947142428834,
+        "feedback_error_unprojected": 0.9868947142428834,
+        "readout_to_source_l2_amplitude": 0.03367092540121083,
+        "source_readout_correlation": 0.40350174361193064,
+        "best_nonnegative_rescaling": 11.98368440439182,
+        "best_rescaled_shape_residual": 0.9149788756589584,
+        "feedback_decomposition_identity_error": 3.3306690738754696e-16,
+        "shape_decomposition_identity_error": 1.1102230246251565e-16,
+        "rescaling_applied_to_model": false,
+        "mean_projection_applied_to_density": false
+      },
+      "rejection_reasons": [],
+      "two_grid_density_screen_passed": true,
+      "numerical_status": "passes_declared_two_grid_numerical_screens"
+    },
+    {
+      "id": "matched_amplitude_intermediate_viscosity",
+      "N": 65,
+      "lambda": 3.3680017643764684,
+      "nu": 0.05,
+      "U_star_frozen": 0.1706249626380529,
+      "input_exponent_min": -97.07644557868963,
+      "input_exponential_underflow_count": 0,
+      "heat_finite": true,
+      "heat_strictly_positive": true,
+      "heat_min": 1.057598044062798e-06,
+      "heat_max_abs": 0.6498586981023846,
+      "heat_min_to_max_abs": 1.6274276964377483e-06,
+      "heat_roundoff_screen_threshold": 9.235047544143308e-15,
+      "heat_roundoff_screen_passed": true,
+      "heat_floor_applied": false,
+      "density_renormalized": false,
+      "hessian_eigenvalue_min": 0.347468388862166,
+      "sampled_hessian_positive": true,
+      "density_mean_unrenormalized": 0.9999999999649821,
+      "mass_defect_unrenormalized": 3.501787748660945e-11,
+      "mass_screen_passed": true,
+      "single_grid_screens_passed": true,
+      "rejection_reasons": [],
+      "two_grid_density_screen_passed": false,
+      "numerical_status": "unresolved_or_rejected; no reliable continuum readout claim",
+      "single_grid_metrics_only": {
+        "density_min": 0.4236676842510556,
+        "density_max_sampled": 260.856075296514,
+        "center_density_from_potential_fourier_interpolant": 295.3285220256224,
+        "feedback_error_projected": 0.6849821196218918,
+        "feedback_error_unprojected": 0.6849821196218917,
+        "readout_to_source_l2_amplitude": 0.4116348448358936,
+        "source_readout_correlation": 0.8505630051320562,
+        "best_nonnegative_rescaling": 2.0663046770764755,
+        "best_rescaled_shape_residual": 0.5258731541928393,
+        "feedback_decomposition_identity_error": 2.7755575615628914e-16,
+        "shape_decomposition_identity_error": 5.551115123125783e-17,
+        "rescaling_applied_to_model": false,
+        "mean_projection_applied_to_density": false
+      },
+      "accepted_metrics": null
+    },
+    {
+      "id": "matched_amplitude_low_viscosity",
+      "N": 65,
+      "lambda": 3.3680017643764684,
+      "nu": 0.02,
+      "U_star_frozen": 0.1706249626380529,
+      "input_exponent_min": -242.69111394672407,
+      "input_exponential_underflow_count": 0,
+      "heat_finite": true,
+      "heat_strictly_positive": true,
+      "heat_min": 4.9888426955244776e-17,
+      "heat_max_abs": 0.649572367208257,
+      "heat_min_to_max_abs": 7.68019538294957e-17,
+      "heat_roundoff_screen_threshold": 9.230978537406386e-15,
+      "heat_roundoff_screen_passed": false,
+      "heat_floor_applied": false,
+      "density_renormalized": false,
+      "hessian_eigenvalue_min": -0.3383915212367626,
+      "sampled_hessian_positive": false,
+      "density_mean_unrenormalized": 0.9998635926715691,
+      "mass_defect_unrenormalized": 0.00013640732843089864,
+      "mass_screen_passed": false,
+      "single_grid_screens_passed": false,
+      "accepted_metrics": null,
+      "rejection_reasons": [
+        "positive heat minimum is too close to floating-point roundoff",
+        "sampled Hessian is not positive definite",
+        "unrenormalized mass defect exceeds the declared screen"
+      ],
+      "two_grid_density_screen_passed": false,
+      "numerical_status": "unresolved_or_rejected; no reliable continuum readout claim"
+    }
+  ],
+  "refinement_diagnostics": [
+    {
+      "id": "aqual",
+      "N_coarse": 33,
+      "N_fine": 65,
+      "comparison": "Fourier interpolate the coarse unrenormalized density to the fine grid; divide the L2 difference by the fine density L2 norm.",
+      "relative_density_l2_difference": 0.01047057831902604,
+      "both_grid_screens_passed": true,
+      "two_grid_density_screen_passed": true,
+      "fine_minus_coarse_feedback_error": -1.0288578058403886e-06,
+      "center_density_relative_change": 0.0673609752252553,
+      "status": "passes_declared_two_grid_numerical_screens"
+    },
+    {
+      "id": "baseline",
+      "N_coarse": 33,
+      "N_fine": 65,
+      "comparison": "Fourier interpolate the coarse unrenormalized density to the fine grid; divide the L2 difference by the fine density L2 norm.",
+      "relative_density_l2_difference": 0.010467814690104356,
+      "both_grid_screens_passed": true,
+      "two_grid_density_screen_passed": true,
+      "fine_minus_coarse_feedback_error": -1.030751555219922e-06,
+      "center_density_relative_change": 0.06727904089896874,
+      "status": "passes_declared_two_grid_numerical_screens"
+    },
+    {
+      "id": "matched_amplitude_high_viscosity",
+      "N_coarse": 33,
+      "N_fine": 65,
+      "comparison": "Fourier interpolate the coarse unrenormalized density to the fine grid; divide the L2 difference by the fine density L2 norm.",
+      "relative_density_l2_difference": 5.917265958343455e-13,
+      "both_grid_screens_passed": true,
+      "two_grid_density_screen_passed": true,
+      "fine_minus_coarse_feedback_error": 0.0,
+      "center_density_relative_change": 8.221201497349284e-13,
+      "status": "passes_declared_two_grid_numerical_screens"
+    },
+    {
+      "id": "matched_amplitude_intermediate_viscosity",
+      "N_coarse": 33,
+      "N_fine": 65,
+      "comparison": "Fourier interpolate the coarse unrenormalized density to the fine grid; divide the L2 difference by the fine density L2 norm.",
+      "relative_density_l2_difference": 0.027945665831254404,
+      "both_grid_screens_passed": true,
+      "two_grid_density_screen_passed": false,
+      "fine_minus_coarse_feedback_error": 0.000448176235743003,
+      "center_density_relative_change": 0.038082863095765807,
+      "status": "unresolved_or_rejected; no reliable continuum readout claim"
+    },
+    {
+      "id": "matched_amplitude_low_viscosity",
+      "N_coarse": 33,
+      "N_fine": 65,
+      "comparison": "Fourier interpolate the coarse unrenormalized density to the fine grid; divide the L2 difference by the fine density L2 norm.",
+      "relative_density_l2_difference": null,
+      "both_grid_screens_passed": false,
+      "two_grid_density_screen_passed": false,
+      "status": "unresolved_or_rejected; no reliable continuum readout claim"
+    }
+  ],
+  "beta_template_scan": {
+    "scope": "Analytic unregularized curves only; equal log-grid weights, fixed acceleration scale, no observed RAR data, fitted nuisance parameters, likelihood, Cassini calculation, or legacy Q2 proxy.",
+    "x_range": [
+      0.01,
+      100.0
+    ],
+    "x_count": 200,
+    "weighting": "equal weights on a logarithmic grid",
+    "delta_regularization_included": false,
+    "reference": "nu_RAR(x)=1/[1-exp(-sqrt(x))]",
+    "candidate": "mu_beta(y)=1-exp(-y-beta*y^3); solve y mu_beta(y)=x",
+    "requested_rows": [
+      {
+        "beta": 0.0,
+        "rar_template_rms_dex": 0.03998959726012952,
+        "rar_template_max_abs_dex": 0.07262688015485218
+      },
+      {
+        "beta": 0.05,
+        "rar_template_rms_dex": 0.0456828163449809,
+        "rar_template_max_abs_dex": 0.08928419416247141
+      },
+      {
+        "beta": 0.1,
+        "rar_template_rms_dex": 0.049384591686923225,
+        "rar_template_max_abs_dex": 0.1001163321379281
+      },
+      {
+        "beta": 0.2,
+        "rar_template_rms_dex": 0.05471277446934861,
+        "rar_template_max_abs_dex": 0.11438629837008106
+      },
+      {
+        "beta": 0.45,
+        "rar_template_rms_dex": 0.06336333974526082,
+        "rar_template_max_abs_dex": 0.13518176536971666
+      },
+      {
+        "beta": 1.0,
+        "rar_template_rms_dex": 0.07468622997753326,
+        "rar_template_max_abs_dex": 0.15958912293693248
+      }
+    ],
+    "simple_mu_rms_dex": 0.010793132738354253,
+    "check_beta_range": [
+      0.0,
+      1.0
+    ],
+    "check_beta_count": 101,
+    "minimum_adjacent_rms_increase": 0.0001605450100405359,
+    "all_sampled_rms_increases_positive": true,
+    "max_nu_increase_with_beta_roundoff_check": 0.0,
+    "max_log_nu_over_reference": -1.9717386562014238e-05,
+    "maximum_absolute_difference_from_engine_six_rows": 3.552713678800501e-15,
+    "monotonicity_proof": "Let t=sqrt(x)>0. y_R=t^2/(1-exp(-t))>t, so mu_0(y_R)>1-exp(-t)=x/y_R. Strict increase of y mu_0(y) implies y_0<y_R. Moreover d y_beta/d beta=-y_beta^4 exp(-y_beta-beta*y_beta^3)/(mu_beta+y_beta mu_beta_prime)<0. Thus log10(nu_beta/nu_R)<0 strictly decreases with beta>=0, and every positive-weight fixed-scale RMS distance strictly increases. Beta=0 is the exact best member for this fixed analytic template. This theorem does not order physical external-field Q2 predictions.",
+    "dense_check": [
+      {
+        "beta": 0.0,
+        "rar_template_rms_dex": 0.03998959726012952
+      },
+      {
+        "beta": 0.01,
+        "rar_template_rms_dex": 0.041476296411434896
+      },
+      {
+        "beta": 0.02,
+        "rar_template_rms_dex": 0.042714148377283455
+      },
+      {
+        "beta": 0.03,
+        "rar_template_rms_dex": 0.04380203334705747
+      },
+      {
+        "beta": 0.04,
+        "rar_template_rms_dex": 0.044783288761202945
+      },
+      {
+        "beta": 0.05,
+        "rar_template_rms_dex": 0.0456828163449809
+      },
+      {
+        "beta": 0.06,
+        "rar_template_rms_dex": 0.046516795232412735
+      },
+      {
+        "beta": 0.07,
+        "rar_template_rms_dex": 0.04729654830507575
+      },
+      {
+        "beta": 0.08,
+        "rar_template_rms_dex": 0.04803041212387329
+      },
+      {
+        "beta": 0.09,
+        "rar_template_rms_dex": 0.04872475697217798
+      },
+      {
+        "beta": 0.1,
+        "rar_template_rms_dex": 0.049384591686923225
+      },
+      {
+        "beta": 0.11,
+        "rar_template_rms_dex": 0.05001394515433608
+      },
+      {
+        "beta": 0.12,
+        "rar_template_rms_dex": 0.050616118742231556
+      },
+      {
+        "beta": 0.13,
+        "rar_template_rms_dex": 0.05119385986074079
+      },
+      {
+        "beta": 0.14,
+        "rar_template_rms_dex": 0.05174948510911858
+      },
+      {
+        "beta": 0.15,
+        "rar_template_rms_dex": 0.052284969983832114
+      },
+      {
+        "beta": 0.16,
+        "rar_template_rms_dex": 0.05280201570767535
+      },
+      {
+        "beta": 0.17,
+        "rar_template_rms_dex": 0.05330209998497899
+      },
+      {
+        "beta": 0.18,
+        "rar_template_rms_dex": 0.053786516202753834
+      },
+      {
+        "beta": 0.19,
+        "rar_template_rms_dex": 0.05425640415924959
+      },
+      {
+        "beta": 0.2,
+        "rar_template_rms_dex": 0.05471277446934861
+      },
+      {
+        "beta": 0.21,
+        "rar_template_rms_dex": 0.055156528176623344
+      },
+      {
+        "beta": 0.22,
+        "rar_template_rms_dex": 0.055588472680614516
+      },
+      {
+        "beta": 0.23,
+        "rar_template_rms_dex": 0.05600933479564089
+      },
+      {
+        "beta": 0.24,
+        "rar_template_rms_dex": 0.056419771551023845
+      },
+      {
+        "beta": 0.25,
+        "rar_template_rms_dex": 0.0568203791944075
+      },
+      {
+        "beta": 0.26,
+        "rar_template_rms_dex": 0.05721170075187204
+      },
+      {
+        "beta": 0.27,
+        "rar_template_rms_dex": 0.05759423241879318
+      },
+      {
+        "beta": 0.28,
+        "rar_template_rms_dex": 0.05796842899577824
+      },
+      {
+        "beta": 0.29,
+        "rar_template_rms_dex": 0.058334708538924945
+      },
+      {
+        "beta": 0.3,
+        "rar_template_rms_dex": 0.058693456359197975
+      },
+      {
+        "beta": 0.31,
+        "rar_template_rms_dex": 0.05904502847913793
+      },
+      {
+        "beta": 0.32,
+        "rar_template_rms_dex": 0.05938975463442317
+      },
+      {
+        "beta": 0.33,
+        "rar_template_rms_dex": 0.05972794089155887
+      },
+      {
+        "beta": 0.34,
+        "rar_template_rms_dex": 0.060059871940113696
+      },
+      {
+        "beta": 0.35000000000000003,
+        "rar_template_rms_dex": 0.060385813107678446
+      },
+      {
+        "beta": 0.36,
+        "rar_template_rms_dex": 0.06070601213749975
+      },
+      {
+        "beta": 0.37,
+        "rar_template_rms_dex": 0.06102070076210023
+      },
+      {
+        "beta": 0.38,
+        "rar_template_rms_dex": 0.06133009610080046
+      },
+      {
+        "beta": 0.39,
+        "rar_template_rms_dex": 0.06163440190464753
+      },
+      {
+        "beta": 0.4,
+        "rar_template_rms_dex": 0.06193380966863033
+      },
+      {
+        "beta": 0.41000000000000003,
+        "rar_template_rms_dex": 0.06222849962806915
+      },
+      {
+        "beta": 0.42,
+        "rar_template_rms_dex": 0.06251864165358208
+      },
+      {
+        "beta": 0.43,
+        "rar_template_rms_dex": 0.06280439605695996
+      },
+      {
+        "beta": 0.44,
+        "rar_template_rms_dex": 0.06308591431854632
+      },
+      {
+        "beta": 0.45,
+        "rar_template_rms_dex": 0.06336333974526082
+      },
+      {
+        "beta": 0.46,
+        "rar_template_rms_dex": 0.0636368080671721
+      },
+      {
+        "beta": 0.47000000000000003,
+        "rar_template_rms_dex": 0.0639064479794831
+      },
+      {
+        "beta": 0.48,
+        "rar_template_rms_dex": 0.06417238163590332
+      },
+      {
+        "beta": 0.49,
+        "rar_template_rms_dex": 0.0644347250986252
+      },
+      {
+        "beta": 0.5,
+        "rar_template_rms_dex": 0.06469358874947267
+      },
+      {
+        "beta": 0.51,
+        "rar_template_rms_dex": 0.06494907766623241
+      },
+      {
+        "beta": 0.52,
+        "rar_template_rms_dex": 0.06520129196769787
+      },
+      {
+        "beta": 0.53,
+        "rar_template_rms_dex": 0.06545032713054146
+      },
+      {
+        "beta": 0.54,
+        "rar_template_rms_dex": 0.0656962742807695
+      },
+      {
+        "beta": 0.55,
+        "rar_template_rms_dex": 0.06593922046220295
+      },
+      {
+        "beta": 0.56,
+        "rar_template_rms_dex": 0.0661792488841536
+      },
+      {
+        "beta": 0.5700000000000001,
+        "rar_template_rms_dex": 0.06641643915022802
+      },
+      {
+        "beta": 0.58,
+        "rar_template_rms_dex": 0.06665086746998299
+      },
+      {
+        "beta": 0.59,
+        "rar_template_rms_dex": 0.06688260685497312
+      },
+      {
+        "beta": 0.6,
+        "rar_template_rms_dex": 0.06711172730057097
+      },
+      {
+        "beta": 0.61,
+        "rar_template_rms_dex": 0.06733829595479779
+      },
+      {
+        "beta": 0.62,
+        "rar_template_rms_dex": 0.06756237727527796
+      },
+      {
+        "beta": 0.63,
+        "rar_template_rms_dex": 0.06778403317531932
+      },
+      {
+        "beta": 0.64,
+        "rar_template_rms_dex": 0.06800332316002343
+      },
+      {
+        "beta": 0.65,
+        "rar_template_rms_dex": 0.068220304453242
+      },
+      {
+        "beta": 0.66,
+        "rar_template_rms_dex": 0.06843503211611864
+      },
+      {
+        "beta": 0.67,
+        "rar_template_rms_dex": 0.06864755915788509
+      },
+      {
+        "beta": 0.68,
+        "rar_template_rms_dex": 0.06885793663951972
+      },
+      {
+        "beta": 0.6900000000000001,
+        "rar_template_rms_dex": 0.06906621377081994
+      },
+      {
+        "beta": 0.7000000000000001,
+        "rar_template_rms_dex": 0.06927243800139139
+      },
+      {
+        "beta": 0.71,
+        "rar_template_rms_dex": 0.06947665510601157
+      },
+      {
+        "beta": 0.72,
+        "rar_template_rms_dex": 0.06967890926478533
+      },
+      {
+        "beta": 0.73,
+        "rar_template_rms_dex": 0.06987924313847436
+      },
+      {
+        "beta": 0.74,
+        "rar_template_rms_dex": 0.07007769793934927
+      },
+      {
+        "beta": 0.75,
+        "rar_template_rms_dex": 0.07027431349788427
+      },
+      {
+        "beta": 0.76,
+        "rar_template_rms_dex": 0.07046912832558734
+      },
+      {
+        "beta": 0.77,
+        "rar_template_rms_dex": 0.07066217967423516
+      },
+      {
+        "beta": 0.78,
+        "rar_template_rms_dex": 0.0708535035917597
+      },
+      {
+        "beta": 0.79,
+        "rar_template_rms_dex": 0.07104313497501433
+      },
+      {
+        "beta": 0.8,
+        "rar_template_rms_dex": 0.07123110761962852
+      },
+      {
+        "beta": 0.81,
+        "rar_template_rms_dex": 0.07141745426714441
+      },
+      {
+        "beta": 0.8200000000000001,
+        "rar_template_rms_dex": 0.07160220664961325
+      },
+      {
+        "beta": 0.8300000000000001,
+        "rar_template_rms_dex": 0.07178539553181658
+      },
+      {
+        "beta": 0.84,
+        "rar_template_rms_dex": 0.07196705075126372
+      },
+      {
+        "beta": 0.85,
+        "rar_template_rms_dex": 0.07214720125610695
+      },
+      {
+        "beta": 0.86,
+        "rar_template_rms_dex": 0.07232587514110442
+      },
+      {
+        "beta": 0.87,
+        "rar_template_rms_dex": 0.07250309968175161
+      },
+      {
+        "beta": 0.88,
+        "rar_template_rms_dex": 0.07267890136669389
+      },
+      {
+        "beta": 0.89,
+        "rar_template_rms_dex": 0.07285330592852372
+      },
+      {
+        "beta": 0.9,
+        "rar_template_rms_dex": 0.07302633837305998
+      },
+      {
+        "beta": 0.91,
+        "rar_template_rms_dex": 0.07319802300719884
+      },
+      {
+        "beta": 0.92,
+        "rar_template_rms_dex": 0.07336838346542036
+      },
+      {
+        "beta": 0.93,
+        "rar_template_rms_dex": 0.07353744273502878
+      },
+      {
+        "beta": 0.9400000000000001,
+        "rar_template_rms_dex": 0.07370522318019908
+      },
+      {
+        "beta": 0.9500000000000001,
+        "rar_template_rms_dex": 0.0738717465648983
+      },
+      {
+        "beta": 0.96,
+        "rar_template_rms_dex": 0.07403703407474417
+      },
+      {
+        "beta": 0.97,
+        "rar_template_rms_dex": 0.07420110633786109
+      },
+      {
+        "beta": 0.98,
+        "rar_template_rms_dex": 0.0743639834447884
+      },
+      {
+        "beta": 0.99,
+        "rar_template_rms_dex": 0.07452568496749272
+      },
+      {
+        "beta": 1.0,
+        "rar_template_rms_dex": 0.07468622997753326
+      }
+    ]
+  },
+  "verification": {
+    "all_checks_passed": true,
+    "checks": [
+      {
+        "name": "frozen_a_star_reproduces_original_rule",
+        "absolute_error": 0.0,
+        "passed": true
+      },
+      {
+        "name": "frozen_U_star_reproduces_original_rule",
+        "absolute_error": 0.0,
+        "passed": true
+      },
+      {
+        "name": "guarded_wrapper_matches_engine_N33",
+        "maximum_absolute_density_difference": 0.0,
+        "passed": true
+      },
+      {
+        "name": "guarded_wrapper_matches_engine_N65",
+        "maximum_absolute_density_difference": 0.0,
+        "passed": true
+      },
+      {
+        "name": "feedback_identity_aqual_readout_N33",
+        "absolute_error": 1.1102230246251565e-16,
+        "passed": true
+      },
+      {
+        "name": "shape_identity_aqual_readout_N33",
+        "absolute_error": 4.440892098500626e-16,
+        "passed": true
+      },
+      {
+        "name": "feedback_identity_newtonian_readout_N33",
+        "absolute_error": 2.220446049250313e-16,
+        "passed": true
+      },
+      {
+        "name": "shape_identity_newtonian_readout_N33",
+        "absolute_error": 2.7755575615628914e-16,
+        "passed": true
+      },
+      {
+        "name": "feedback_identity_aqual_readout_N65",
+        "absolute_error": 0.0,
+        "passed": true
+      },
+      {
+        "name": "shape_identity_aqual_readout_N65",
+        "absolute_error": 0.0,
+        "passed": true
+      },
+      {
+        "name": "feedback_identity_newtonian_readout_N65",
+        "absolute_error": 2.220446049250313e-16,
+        "passed": true
+      },
+      {
+        "name": "shape_identity_newtonian_readout_N65",
+        "absolute_error": 1.3877787807814457e-16,
+        "passed": true
+      },
+      {
+        "name": "template_scan_matches_original_engine",
+        "passed": true
+      },
+      {
+        "name": "analytic_template_monotonicity_numeric_check",
+        "passed": true
+      },
+      {
+        "name": "engine_unchanged_after_execution",
+        "passed": true
+      }
+    ]
+  },
+  "environment": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "numpy": "2.3.5",
+    "matplotlib": "3.10.8",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "elapsed_seconds": 5.773356098000022,
+    "supplement_script_sha256": "6aeba17f646441baa150393639b0cbaaa35f2369ec8d9ca82deaef345b3a5cbc"
+  }
+}

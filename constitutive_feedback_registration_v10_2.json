@@ -1,0 +1,177 @@
+{
+  "record_id": "tcgs-constitutive-feedback-v10.2",
+  "schema_version": "1.0",
+  "model_revision": "V10.2",
+  "record_kind": "prospective_design_record",
+  "recorded_at_utc": "2026-11-29T13:59:44Z",
+  "timestamp_provenance": "session clock; not independent timestamping",
+  "governing_framework": "TCGS-SEQUENTION_core19.pdf",
+  "independently_timestamped_preregistration": false,
+  "complete_prefit_protocol": false,
+  "joint_gate_f2_executed": false,
+  "recorded_after_template_diagnostic_inspection": true,
+  "scientific_status_vocabulary": {
+    "MAP": "Cartographic proposal",
+    "MD": "Mathematical derivation",
+    "NR": "Numerical report",
+    "OQ": "Open question",
+    "REJ": "Rejected inference"
+  },
+  "constitutive_family": {
+    "status": "MAP",
+    "unregularized_law": "mu_beta(y) = 1 - exp(-y - beta*y^3)",
+    "mathematical_domain": {
+      "y": "y >= 0",
+      "beta": "beta >= 0"
+    },
+    "primary_candidate": {
+      "beta": 0.45,
+      "beta_support": [0.45],
+      "beta_prior": {
+        "type": "point_mass",
+        "location": 0.45,
+        "probability": 1.0
+      },
+      "fit_beta": false,
+      "additional_softening_parameter": false,
+      "selection_basis": "Retain the existing illustrative candidate as the fixed primary candidate for a future joint test; accept its fixed-scale template discrepancy.",
+      "source_derivation_claimed": false,
+      "empirical_preference_claimed": false
+    },
+    "sensitivity_grid": {
+      "beta_values": [0.0, 0.05, 0.1, 0.2, 0.45, 1.0],
+      "role": "descriptive sensitivity only",
+      "fits_beta": false,
+      "selects_primary_candidate_from_later_outcomes": false,
+      "contributes_model_selection_weights": false
+    },
+    "numerical_regularization": {
+      "law": "mu_beta_delta(y) = delta + (1-delta)*mu_beta(y)",
+      "retained_fixture_delta": 0.0001,
+      "fixture_status": "NR",
+      "physical_regularization_and_limit_treatment": "OQ; must be specified in the complete protocol"
+    }
+  },
+  "feedback_convention": {
+    "status": "MAP",
+    "U_star": {
+      "positive": true,
+      "independent_of_lambda": true,
+      "independent_of_nu": true,
+      "fixed_across_feedback_iterates": true,
+      "recompute_from_each_iterate": false,
+      "reference_rule": "Choose the source/reference normalization independently of lambda and nu before selector comparison and closure evaluation, then hold it fixed across separately declared nu controls and every feedback iterate.",
+      "retained_fixture_value": 0.1706249626380529,
+      "retained_fixture_value_status": "NR",
+      "retained_fixture_provenance": "std(U) on the V10 primary nonlinear fixture, then frozen; tcgs_v10_geometry_closure_results.json",
+      "physical_source_normalization": "OQ; the code-unit fixture value is not a physical calibration"
+    },
+    "admissible_selector_subset": {
+      "symbol": "Lambda_fb(D; nu, U_star, G, a_star, beta, delta)",
+      "definition": "The subset of predeclared admissible lambda values for which at least one admissible fixed point satisfies the coupled field/readout equations and all declared data D, including domain, total mass, boundary conditions and source constraints.",
+      "possible_cardinality": "empty, singleton, multiple or continuous",
+      "unique_universal_lambda_claimed": false,
+      "nonuniform_solution_existence": "OQ",
+      "nonuniform_solution_uniqueness": "OQ",
+      "uniform_branch": "For periodic unit-mass self-source closure, U=0 with rho_b=1/|Omega| and rho_sh=1 is a solution at every admissible lambda unless independent nonuniform/source constraints exclude it.",
+      "selector_relabeling": "Under a=h(lambda), the admissible subset is h(Lambda_fb); formulas in the a coordinate use lambda=h^{-1}(a)."
+    },
+    "semigroup_comparison": {
+      "nu_fixed_within_each_comparison": true,
+      "requires_same_initial_potential": true,
+      "requires_same_normalization": true,
+      "different_coupled_solutions_automatically_comparable": false,
+      "condition": "The existing heat-semigroup theorem compares one fixed input Phi_0. Comparing distinct coupled solutions U_lambda requires a separately established transported source identification or another appropriate comparison theorem."
+    },
+    "linear_scale_scope": {
+      "status": "MD",
+      "constant_permeability_small_selector_scale": "lambda_star = mu_c*U_star*|Omega|/(4*pi*G)",
+      "interpretation": "A local response scale in the stated constant-permeability, unit-mass, small-selector comparison; not an exact closure equation or universal selected lambda.",
+      "finite_selector_linear_mode_gain": "(lambda/lambda_star)*exp(-nu*lambda*|k|^2)",
+      "mode_gain_scope": "First order in source amplitude for a constant-permeability reference; finite lambda retains heat attenuation.",
+      "regularized_homogeneous_tangent": "For the retained regularized law, mu_beta_delta(0)=delta; replace mu_c by delta in the homogeneous tangent, not by a high-acceleration value."
+    }
+  },
+  "fixed_scale_template_theorem": {
+    "status": "MD",
+    "uses_unregularized_law": true,
+    "definitions": {
+      "x": "g_bar/a_star > 0, with the same fixed acceleration normalization for candidate and template",
+      "implicit_candidate": "x = y_beta*mu_beta(y_beta); nu_beta(x)=y_beta/x",
+      "template": "nu_RAR(x)=1/(1-exp(-sqrt(x)))"
+    },
+    "assumptions": [
+      "beta >= 0",
+      "common fixed acceleration scale",
+      "fixed nonempty set of x_i > 0",
+      "fixed positive weights w_i"
+    ],
+    "pointwise_ordering": "1 < nu_beta(x) <= nu_0(x) < nu_RAR(x)",
+    "parameter_monotonicity": "partial_beta nu_beta(x) < 0",
+    "distance": "E(beta) = sqrt(sum_i w_i*log10(nu_beta(x_i)/nu_RAR(x_i))^2 / sum_i w_i)",
+    "conclusion": "E(beta) is strictly increasing for beta >= 0, with unique global minimum beta=0.",
+    "excluded_inferences": [
+      "A lower bound after independently recalibrating the candidate acceleration scale relative to the template",
+      "A galaxy catalogue likelihood, likelihood ratio or empirical significance",
+      "A result for arbitrary galaxy geometry, environmental fields or fitted nuisance parameters",
+      "A monotone physical Q2(beta) prediction",
+      "Cassini acceptance or a completed observational joint test",
+      "A result for a newly softened or otherwise revised constitutive family"
+    ]
+  },
+  "open_before_observational_fitting": [
+    {
+      "item": "physical_acceleration_and_source_normalization",
+      "status": "OQ",
+      "requirement": "Declare the physical a_star, U_star/source-unit assignments, any allowed calibration parameters and priors, and their common use across galaxy and Solar-System calculations."
+    },
+    {
+      "item": "galaxy_data_and_sample",
+      "status": "OQ",
+      "requirement": "Freeze catalogue release and hashes, exclusions, immutable calibration/held-out lists, and deterministic split rule."
+    },
+    {
+      "item": "galaxy_likelihood_and_nuisance_priors",
+      "status": "OQ",
+      "requirement": "Declare baryonic geometry, distance and inclination treatment, disk/bulge mass-to-light priors with support and truncation, environmental fields, covariances and selection treatment."
+    },
+    {
+      "item": "physical_external_field_quadrupole",
+      "status": "OQ",
+      "requirement": "Solve the model-appropriate global Solar-System external-field problem with the same frozen constitutive law and normalization; declare physical versus Newtonian-reference field convention, boundary data and signed Q2 convention. The retained local proxy cannot replace this solve."
+    },
+    {
+      "item": "measurement_release_and_inference_rules",
+      "status": "OQ",
+      "requirement": "Choose the Q2 measurement release and likelihood, avoid multiplying overlapping analyses as independent factors, and freeze sampling/optimization, predictive scores, multiplicity treatment and rejection thresholds."
+    },
+    {
+      "item": "nonuniform_coupled_closure",
+      "status": "OQ",
+      "requirement": "Declare admissibility, independent nonuniform/source constraints, regularization treatment, convergence and resolution criteria; establish a nonuniform coupled solution if that is the intended physical branch. A coarse one-pass scan is neither an existence nor a no-go proof."
+    }
+  ],
+  "failure_and_amendment_rules": {
+    "candidate_failure_scope": "A valid failed joint test rejects the fixed beta=0.45 candidate under the declared assumptions; it does not by itself reject all beta>=0 or every admissible map.",
+    "retrospective_parameter_addition": false,
+    "family_revision": "A revised family or changed primary parameter choice requires independent justification and a separately versioned prospective protocol; preserve the original results and scope.",
+    "registration_completion": "This design record becomes part of a complete protocol only after the listed open choices are resolved and recorded before fitting or held-out assessment."
+  },
+  "context_sources": [
+    {
+      "bib_key": "V10McGaugh2016",
+      "doi": "10.1103/PhysRevLett.117.201101",
+      "role": "Analytic RAR-template source"
+    },
+    {
+      "bib_key": "V10Desmond2024",
+      "doi": "10.1093/mnras/stae955",
+      "role": "Joint galaxy/quadrupole context and global external-field calculation requirements"
+    },
+    {
+      "bib_key": "V10Park2026",
+      "doi": "10.1103/r7n8-kw38",
+      "role": "Updated Cassini measurement and distinction between high-acceleration recovery and external-field quadrupole"
+    }
+  ]
+}
