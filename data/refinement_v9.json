@@ -1,0 +1,201 @@
+{
+  "protocol": "All N sample the same N256 Fourier source. N128 is direct every-other-site sampling (underresolved source bandwidth85.3>64); N512 uses zero-padded Fourier interpolation, no re-normalization or RNG re-generation. Positive kernel values use periodized Gaussian quadrature and analytic kernel derivatives.",
+  "grids": {
+    "128": {
+      "micro": {
+        "fft": {
+          "error": "Nonpositive sampled heat field: min_psi=-8.637729070364904e-15"
+        },
+        "positive_kernel": {
+          "mean_rho": 0.9999691494438863,
+          "min_rho": 0.0005475918609934932,
+          "max_rho": 21.011888981545212,
+          "min_eig": 0.019373805503558352
+        }
+      },
+      "meso": {
+        "fft": {
+          "mean_rho": 1.000001758459664,
+          "min_rho": 0.00016223282915355658,
+          "max_rho": 22.5965681296889,
+          "min_eig": 0.007419838407577333,
+          "min_psi": 3.135372778396181e-12
+        },
+        "positive_kernel": {
+          "mean_rho": 1.0000043656163946,
+          "min_rho": 0.0001879062481872222,
+          "max_rho": 22.570434803349315,
+          "min_eig": 0.011846879703980418
+        },
+        "fft_vs_kernel": {
+          "max_abs": 0.5252661145672217,
+          "rms": 0.014863203623390183
+        }
+      },
+      "macro": {
+        "fft": {
+          "mean_rho": 1.0000000021005002,
+          "min_rho": 0.00023671405483472252,
+          "max_rho": 29.770558788626886,
+          "min_eig": 0.007981738811084712,
+          "min_psi": 1.1571931362047247e-10
+        },
+        "positive_kernel": {
+          "mean_rho": 0.9999999594704995,
+          "min_rho": 0.0002366609927235759,
+          "max_rho": 29.77242457369428,
+          "min_eig": 0.007976624733424375
+        },
+        "fft_vs_kernel": {
+          "max_abs": 0.005334998961053827,
+          "rms": 0.0002712687732693008
+        }
+      }
+    },
+    "256": {
+      "micro": {
+        "fft": {
+          "mean_rho": 1.0000001998749832,
+          "min_rho": 0.0021006617880313743,
+          "max_rho": 23.127218879225758,
+          "min_eig": 0.03729400403772684,
+          "min_psi": 1.0727184438937655e-14
+        },
+        "positive_kernel": {
+          "mean_rho": 1.0000000528681534,
+          "min_rho": 0.0020995041124010363,
+          "max_rho": 23.144175531752555,
+          "min_eig": 0.03735298435995491
+        },
+        "fft_vs_kernel": {
+          "max_abs": 0.37124661423708716,
+          "rms": 0.007267814389525888
+        },
+        "Nyquist_removed_diagnostic_only": {
+          "mean_rho": 1.0,
+          "rms_change": 0.002021705480913076,
+          "max_change": 0.020574069568153774
+        }
+      },
+      "meso": {
+        "fft": {
+          "mean_rho": 1.0000000000311273,
+          "min_rho": 0.0003901296551198907,
+          "max_rho": 22.663253933632696,
+          "min_eig": 0.016965406945042193,
+          "min_psi": 3.096191026583568e-12
+        },
+        "positive_kernel": {
+          "mean_rho": 0.9999999999420565,
+          "min_rho": 0.00039012967346612495,
+          "max_rho": 22.66324142333298,
+          "min_eig": 0.01696610191466203
+        },
+        "fft_vs_kernel": {
+          "max_abs": 0.0035804671620756068,
+          "rms": 7.164595284536523e-05
+        },
+        "Nyquist_removed_diagnostic_only": {
+          "mean_rho": 1.0,
+          "rms_change": 2.6227391003799147e-05,
+          "max_change": 0.0005204884476803784
+        }
+      },
+      "macro": {
+        "fft": {
+          "mean_rho": 1.0,
+          "min_rho": 0.0004339853400738618,
+          "max_rho": 30.98564027235537,
+          "min_eig": 0.011148977662865184,
+          "min_psi": 1.1653768105722667e-10
+        },
+        "positive_kernel": {
+          "mean_rho": 0.9999999999999988,
+          "min_rho": 0.0004339853764455268,
+          "max_rho": 30.98564035072325,
+          "min_eig": 0.011148972053749227
+        },
+        "fft_vs_kernel": {
+          "max_abs": 1.7702284003107138e-06,
+          "rms": 5.090137884114763e-08
+        },
+        "Nyquist_removed_diagnostic_only": {
+          "mean_rho": 1.0,
+          "rms_change": 5.8104243100067126e-08,
+          "max_change": 9.115256016656303e-07
+        }
+      }
+    },
+    "512": {
+      "micro": {
+        "fft": {
+          "mean_rho": 1.0000000000015161,
+          "min_rho": 0.0020888828224421,
+          "max_rho": 23.648339728427455,
+          "min_eig": 0.037271872218588936,
+          "min_psi": 9.919027815803044e-15
+        },
+        "positive_kernel": {
+          "mean_rho": 1.000000000010256,
+          "min_rho": 0.0020888817168848847,
+          "max_rho": 23.6483993165004,
+          "min_eig": 0.03727189202561475
+        },
+        "fft_vs_kernel": {
+          "max_abs": 0.01633024732678834,
+          "rms": 0.00019463686874467544
+        },
+        "kernel_vs_N256_same_points": {
+          "max_abs": 0.008214086133451204,
+          "rms": 0.00033611653255469497
+        }
+      },
+      "meso": {
+        "fft": {
+          "mean_rho": 1.0,
+          "min_rho": 0.0003885590837712493,
+          "max_rho": 23.19365650481909,
+          "min_eig": 0.01694276649957653,
+          "min_psi": 2.8960990379741183e-12
+        },
+        "positive_kernel": {
+          "mean_rho": 0.9999999999999996,
+          "min_rho": 0.00038855908545765134,
+          "max_rho": 23.19365650558481,
+          "min_eig": 0.016942767652282267
+        },
+        "fft_vs_kernel": {
+          "max_abs": 0.0001673620494102579,
+          "rms": 3.002898462636438e-06
+        },
+        "kernel_vs_N256_same_points": {
+          "max_abs": 0.004874412948831619,
+          "rms": 0.0003398134380585833
+        }
+      },
+      "macro": {
+        "fft": {
+          "mean_rho": 1.0,
+          "min_rho": 0.00043324193093367727,
+          "max_rho": 31.034411141994195,
+          "min_eig": 0.011145525934130426,
+          "min_psi": 1.0882353131977065e-10
+        },
+        "positive_kernel": {
+          "mean_rho": 1.0,
+          "min_rho": 0.00043324193055036686,
+          "max_rho": 31.034414089357345,
+          "min_eig": 0.011145525904058363
+        },
+        "fft_vs_kernel": {
+          "max_abs": 4.430514650266559e-06,
+          "rms": 1.3947190922194596e-07
+        },
+        "kernel_vs_N256_same_points": {
+          "max_abs": 0.013704484754729407,
+          "rms": 0.0005211601116816336
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,290 @@
+{
+  "repository": "https://github.com/hyrucanji77/Reciprocal-Fractal-Foam-Geometry-of-Counterspace",
+  "version": "9.0.2-predeposit",
+  "manuscript_revision": "V9-B revised, 28 November 2026",
+  "numerical_record_scope": "Previously executed V9-B records retained unchanged; no numerical experiment rerun for 9.0.2-predeposit.",
+  "excluded": "LaTeX source documents, source-bearing Overleaf archives, internal revision artifacts, and third-party publication PDFs.",
+  "integrity_note": "This manifest lists all publication files other than manifest.json and SHA256SUMS. SHA256SUMS also includes this manifest.",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 315,
+      "sha256": "56457817781c6cc7f7dc38e25c42727d1de201c568b24c9b035a131a042b89ff"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 3384,
+      "sha256": "89334adfa60d9cf427b40e6ea61071eaa92479a42beb65cc0213bed80b1c40c4"
+    },
+    {
+      "path": "CLAIM_STATUS_LEDGER.csv",
+      "bytes": 15445,
+      "sha256": "d16ff94bfe074627f3975177122454b23b7b5a665cb57665ecfc7f3412c47459"
+    },
+    {
+      "path": "CLAIM_STATUS_VOCABULARY.csv",
+      "bytes": 210,
+      "sha256": "198e5958dfb1476632249bf5e66fd13ab5a0cd6326a58a2f6f661e1c5750cea9"
+    },
+    {
+      "path": "GATE_M_LIQUID_LENS_PROTOCOL.md",
+      "bytes": 1415,
+      "sha256": "6fa6983eac50c0a0deec142b02db3ca5a2a723652e01906d60423fb8c570374b"
+    },
+    {
+      "path": "LICENSE.txt",
+      "bytes": 511,
+      "sha256": "cfc982d61f31bddfab5bba1648c21d91a61b4d09a473e765839cc68c79a829d6"
+    },
+    {
+      "path": "NUMERICAL_RESULTS_SUMMARY.json",
+      "bytes": 28442,
+      "sha256": "48bfc28815f97deabc67e6a1d8678fdb7643168c99fc2cd75ae60739818fa398"
+    },
+    {
+      "path": "README.md",
+      "bytes": 15192,
+      "sha256": "372375bb690df3f4bb84dc2d3042c3cd56c3c5351ce9e3806417c855748f58e1"
+    },
+    {
+      "path": "VERSION",
+      "bytes": 47,
+      "sha256": "c98057d4adf719702ec82362c8b74ef28372aac02f94e57f8d96c57a48b9276b"
+    },
+    {
+      "path": "code/consistency_recipe_audit.py",
+      "bytes": 13477,
+      "sha256": "ed34e2202de6d8187cfa61d2989e94521f4c2b2e08dd1e2b2ec9f70abfc4dde9"
+    },
+    {
+      "path": "code/manufactured_circle_curvature_test.py",
+      "bytes": 5791,
+      "sha256": "20bbf3f46148ae7357bb219d935de069d4c72e5cb012e28f0424e71ca3650453"
+    },
+    {
+      "path": "code/median_dual_gate_a_preflight.py",
+      "bytes": 8655,
+      "sha256": "d4dbbebc178dece16799dcbefd740edc89a2d168d52c4144b59b204a4338b38d"
+    },
+    {
+      "path": "code/primitive_spectral_audit.py",
+      "bytes": 10199,
+      "sha256": "c9a9e125cf6ba7b85adb4c738faa754a0a068fbe113e2e93b4ff786445bd9281"
+    },
+    {
+      "path": "code/reciprocal_foam_2d_prototype.py",
+      "bytes": 13349,
+      "sha256": "c9f1c15b2481b34e4b268ffbc4f6a274bf8a0635ccfadc2232390a7be57f1ba6"
+    },
+    {
+      "path": "code/refine_convex_hull_shadow_foam_v9.py",
+      "bytes": 3161,
+      "sha256": "ad7f074e08879196c05ea086326713a8e4a68aec63f6b72efa38a24b076c2348"
+    },
+    {
+      "path": "code/run_resolution_probe.py",
+      "bytes": 5525,
+      "sha256": "e8fcd25519e381bfb98de99bcbb201dbc8810a14cd45bda6345d7d035d72797d"
+    },
+    {
+      "path": "code/verify_convex_hull_shadow_foam_v9.py",
+      "bytes": 4530,
+      "sha256": "f9a85ad757d567ba0702b8500b4995b384edb4e32ba7af0551d6fa50a95d5ef5"
+    },
+    {
+      "path": "code/verify_z1_report.py",
+      "bytes": 5996,
+      "sha256": "c9538c1face0886cc108a7513d491e389445cbf8321e26360af0ca93db751957"
+    },
+    {
+      "path": "convex_hull_shadow_foam_v9.png",
+      "bytes": 1743348,
+      "sha256": "a68b8cf0944a627fe04936af502ddefc6004f31f01c1935bc17e1a92035ca13b"
+    },
+    {
+      "path": "convex_hull_shadow_foam_v9.py",
+      "bytes": 14321,
+      "sha256": "95a78039a0fb404c16af36557de2d2308d65e27570914db1ccaf9156593d9fd8"
+    },
+    {
+      "path": "convex_hull_shadow_foam_v9_fields.npz",
+      "bytes": 9953417,
+      "sha256": "7f64e43ec1b92b7586a7f841903f445fbdb52c00aa6b1e7bb05b8688f995305c"
+    },
+    {
+      "path": "convex_hull_shadow_foam_v9_figure.pdf",
+      "bytes": 245489,
+      "sha256": "55774f992404f6b48087066796df46fbc22251c85c8bf93393467be8e3573cec"
+    },
+    {
+      "path": "convex_hull_shadow_foam_v9_results.json",
+      "bytes": 21427,
+      "sha256": "31e2e1c754ede94510f70cbb62043ee5eddc29cfa3963b0a3c4586a3f093259e"
+    },
+    {
+      "path": "data/consistency_recipe_audit.json",
+      "bytes": 36943,
+      "sha256": "7c21c4c44d6e5ea58f7a049d7bffe64d1b6775a3fb7d2c5e8a88d209f751e702"
+    },
+    {
+      "path": "data/gate_m_observable_manifest.csv",
+      "bytes": 817,
+      "sha256": "ffe2e54b28003980d6b26648c2d66958ba898de6c157e2dd3d71bb21fd4845fe"
+    },
+    {
+      "path": "data/independent_verification.json",
+      "bytes": 4666,
+      "sha256": "32112781cbc3f711f02e8b3e6d2db460112ea0e4af1f71605371538a40559ec7"
+    },
+    {
+      "path": "data/manufactured_circle_curvature.csv",
+      "bytes": 2034,
+      "sha256": "6b4de15ce5e11238a49481fe2c583d46d146d7347b73427e3da7db73249460ef"
+    },
+    {
+      "path": "data/manufactured_circle_curvature.json",
+      "bytes": 4511,
+      "sha256": "4980c065302920246707de4d5e04c8e02c9cf076308ad33d3790c6c2cba0c3cb"
+    },
+    {
+      "path": "data/median_dual_gate_a_nodes.csv",
+      "bytes": 2113,
+      "sha256": "f154931b8e55288f893f1d55a2173fafa6e504b6b2cb79db808da16f63292331"
+    },
+    {
+      "path": "data/median_dual_gate_a_preflight.json",
+      "bytes": 1145,
+      "sha256": "d7900a9b4f543dc39bc20d287726265edf72e469a439988bd47395162cc1a19d"
+    },
+    {
+      "path": "data/phase_field_resolution_probe.csv",
+      "bytes": 747,
+      "sha256": "d26575c4a2938717e42067128c7a37a86a7d3709179f3136ccf6185dc39514fd"
+    },
+    {
+      "path": "data/primitive_spectral_audit.json",
+      "bytes": 7515,
+      "sha256": "c9e28e590f604c0b7b3dfdb429678d35608bb6619ee4b376e59791fe2bbf56a9"
+    },
+    {
+      "path": "data/prototype_fields.npz",
+      "bytes": 1988982,
+      "sha256": "72e1d16216468a97b7a35151872577e1e83d9d0c29ebf5e59578a9decf9928a6"
+    },
+    {
+      "path": "data/prototype_metrics.json",
+      "bytes": 904,
+      "sha256": "e50210153f85b865537a212570d118853ad85da9ea35b7ac236f7a50ff7a5c6b"
+    },
+    {
+      "path": "data/refinement_v9.json",
+      "bytes": 6359,
+      "sha256": "c3751648cbaea5b12acfbf58a0a61b0b65188a0c9c6f03b0a486410ffe56739b"
+    },
+    {
+      "path": "data/z1_fixture_summary.csv",
+      "bytes": 876,
+      "sha256": "68a66c90c128cb8dbd8ab4fbbdd027b4c870a8c531223e3d96bb140f332f03f1"
+    },
+    {
+      "path": "environment.yml",
+      "bytes": 150,
+      "sha256": "e6355945f8b99e6723dd64902c712fa5766cae9157e9913ed702af7363aba4fc"
+    },
+    {
+      "path": "figures/manufactured_circle_curvature.png",
+      "bytes": 96255,
+      "sha256": "3908b9ced337e008e4552610a3c97739260e1d92cff2ddbd7804fa2fc74513e8"
+    },
+    {
+      "path": "figures/prototype_diagnostics.png",
+      "bytes": 209325,
+      "sha256": "39dccde6a0abd43774afa28775c88075dc0522a07062bbada7774b0b94690f77"
+    },
+    {
+      "path": "figures/prototype_final_state.png",
+      "bytes": 750234,
+      "sha256": "4b3ed31554461a886d478781c1e46e54b44641a55f91c26fcb82f8b014fec91d"
+    },
+    {
+      "path": "figures/young_laplace_two_bubble.png",
+      "bytes": 549500,
+      "sha256": "ea7780e31b207fdbf89d5ccf4f0f009a45517a420556636db609f592b1ea48be"
+    },
+    {
+      "path": "metadata/methods/CITATION.cff",
+      "bytes": 3348,
+      "sha256": "d11f0cc45b8f5cb72828e41f340f9b8f6bceaacb444b13c1bd5bb9ae668c8d56"
+    },
+    {
+      "path": "metadata/methods/CLAIM_STATUS_LEDGER.csv",
+      "bytes": 15520,
+      "sha256": "c0fadd599b0d3fbc6ac0fb5da871bf0d4d1ebcc376a308f700ee3829af5c356f"
+    },
+    {
+      "path": "metadata/methods/NUMERICAL_RESULTS_SUMMARY.json",
+      "bytes": 32380,
+      "sha256": "b6286f1d12ce1c0beee0c51fb9e2410fa2a67fbc4ef9d494b1541b1b4f3c0d08"
+    },
+    {
+      "path": "metadata/methods/zenodo.json",
+      "bytes": 3026,
+      "sha256": "4c3babef1cc3ee97521701740e879134c81236566d1dc632401380bd3a80381c"
+    },
+    {
+      "path": "papers/TCGS_conservative_discrete_source_to_readout_FINAL_AMENDED_V9B.pdf",
+      "bytes": 2688046,
+      "sha256": "dff02df3291f1ae2b8a5c99019dcf448ce2ebc45635b5f8125ae1f3f0a6fb3bc"
+    },
+    {
+      "path": "papers/reciprocal_fractal_foam_arithmetic_supplement.pdf",
+      "bytes": 280598,
+      "sha256": "6fa20714d934e11e8453209a85a3dca836f128b5afbf4cc531a4ec7520a4bd06"
+    },
+    {
+      "path": "papers/reciprocal_fractal_foam_core_companion_FINAL_AMENDED_V9B.pdf",
+      "bytes": 3333785,
+      "sha256": "9b36d06dd200748c66570bf43dad58de95fa12923280c267b3bbba5f5b21b3bf"
+    },
+    {
+      "path": "reference_papers/README.txt",
+      "bytes": 530,
+      "sha256": "72aa596ecfc48f8a177d02ddd757439a3d42310214cba99ed28f946bb7ef5566"
+    },
+    {
+      "path": "reference_papers/reference_inventory.json",
+      "bytes": 1508,
+      "sha256": "bc12e62906db954a6bf52756ceefe44505dba12aaea5684591e19783edf2dd88"
+    },
+    {
+      "path": "references/README.md",
+      "bytes": 493,
+      "sha256": "16333fad451e4e1d486e134830f7e33b3a37f8cde39e96a97cd706b704b6cee5"
+    },
+    {
+      "path": "references/TCGS_conservative_discrete_source_to_readout_FINAL_AMENDED_V9B_references.bib",
+      "bytes": 17008,
+      "sha256": "937232641d8d8df8bf552a20449303ae5d9809148d1fcb9687ec30c251745b23"
+    },
+    {
+      "path": "references/reciprocal_fractal_foam_core_companion_FINAL_AMENDED_V9B_references.bib",
+      "bytes": 36979,
+      "sha256": "ae921b9760e9531c359acb63c49640bc8ee72283565cc05bc05e4ef75bf34372"
+    },
+    {
+      "path": "requirements-arithmetic.txt",
+      "bytes": 41,
+      "sha256": "4b9e8258d2945cac6b69a295c9871188b18adf1233b8920bc0677d86dfc5e723"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 46,
+      "sha256": "815360a00e0e1d7a128cade3de11b66d3fe997cbd6e2c69f8081eb9bc8b88197"
+    },
+    {
+      "path": "zenodo.json",
+      "bytes": 3117,
+      "sha256": "d89a9e27e0b732abe506e9865fdf9031d4e7e3bf882f90ba0a13e8f1ecd8c781"
+    }
+  ]
+}

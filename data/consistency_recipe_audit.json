@@ -1,0 +1,1289 @@
+{
+  "algebra": {
+    "coverage_example": {
+      "alpha": "1/10",
+      "false_exhaustion": "1/100",
+      "joint_coverage": "729/1000",
+      "minimum_coverage": "99/100"
+    },
+    "finite_network_delta": "-(864*z**3 - 5760*z**2 + 12235*z - 8357)/8357",
+    "norm_convention": "half of full tensor contraction"
+  },
+  "checks": {
+    "affine_skew_16_cell_absolute_row_bound": {
+      "error": 0.0,
+      "kind": "finite_precision",
+      "passed": true,
+      "tolerance": 2e-11
+    },
+    "affine_skew_16_cell_derivative_trace_bound": {
+      "error": 0.0,
+      "kind": "finite_precision",
+      "passed": true,
+      "tolerance": 1e-12
+    },
+    "affine_skew_16_cell_field_energy_partition": {
+      "error": 2.220446049250313e-16,
+      "kind": "finite_precision",
+      "passed": true,
+      "tolerance": 2e-11
+    },
+    "affine_skew_16_cell_gauge_determinant": {
+      "error": 2.550913384024074e-19,
+      "kind": "finite_precision",
+      "passed": true,
+      "tolerance": 2e-11
+    },
+    "affine_skew_16_cell_hermitian_holonomy": {
+      "error": 0.0,
+      "kind": "finite_precision",
+      "passed": true,
+      "tolerance": 2e-11
+    },
+    "affine_skew_16_cell_leakage_monotonicity": {
+      "error": 0.0,
+      "kind": "finite_precision",
+      "passed": true,
+      "tolerance": 2e-11
+    },
+    "affine_skew_16_cell_log_trace_bound": {
+      "error": 0.0,
+      "kind": "finite_precision",
+      "passed": true,
+      "tolerance": 1e-12
+    },
+    "affine_skew_16_cell_magnetic_energy_identity": {
+      "error": 9.930136612989092e-16,
+      "kind": "finite_precision",
+      "passed": true,
+      "tolerance": 2e-10
+    },
+    "affine_skew_16_cell_outgoing_energy_normalization": {
+      "error": 1.1102230246251565e-16,
+      "kind": "finite_precision",
+      "passed": true,
+      "tolerance": 2e-11
+    },
+    "affine_skew_16_cell_resolvent_factorization_0": {
+      "error": 2.6847753061376513e-15,
+      "kind": "finite_precision",
+      "passed": true,
+      "tolerance": 3e-10
+    },
+    "affine_skew_16_cell_resolvent_factorization_1": {
+      "error": 1.3877787807814457e-16,
+      "kind": "finite_precision",
+      "passed": true,
+      "tolerance": 3e-10
+    },
+    "affine_skew_16_cell_resolvent_trace_0": {
+      "error": 1.284895704387147e-18,
+      "kind": "finite_precision",
+      "passed": true,
+      "tolerance": 1e-10
+    },
+    "affine_skew_16_cell_resolvent_trace_1": {
+      "error": 4.85722573273506e-17,
+      "kind": "finite_precision",
+      "passed": true,
+      "tolerance": 1e-10
+    },
+    "affine_skew_16_cell_response_determinant_0": {
+      "error": 1.3090512024139948e-18,
+      "kind": "finite_precision",
+      "passed": true,
+      "tolerance": 3e-10
+    },
+    "affine_skew_16_cell_response_determinant_1": {
+      "error": 2.237726045655905e-16,
+      "kind": "finite_precision",
+      "passed": true,
+      "tolerance": 3e-10
+    },
+    "affine_skew_16_cell_volume_partition": {
+      "error": 0.0,
+      "kind": "finite_precision",
+      "passed": true,
+      "tolerance": 2e-11
+    },
+    "anisotropic_metric_variation_0_0": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "anisotropic_metric_variation_0_1": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "anisotropic_metric_variation_0_2": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "anisotropic_metric_variation_0_3": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "anisotropic_metric_variation_1_1": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "anisotropic_metric_variation_1_2": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "anisotropic_metric_variation_1_3": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "anisotropic_metric_variation_2_2": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "anisotropic_metric_variation_2_3": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "anisotropic_metric_variation_3_3": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "anisotropic_old_stress_negative_control": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "anisotropic_reciprocal_trace_zero": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "bonferroni_product_example": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "boundary_gradient_energy_equals_boundary_term": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "boundary_neumann_flux_compatibility": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "dropping_diagonal_factor_fails": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "euclidean_metric_variation_0_0": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "euclidean_metric_variation_0_1": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "euclidean_metric_variation_0_2": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "euclidean_metric_variation_0_3": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "euclidean_metric_variation_1_1": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "euclidean_metric_variation_1_2": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "euclidean_metric_variation_1_3": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "euclidean_metric_variation_2_2": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "euclidean_metric_variation_2_3": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "euclidean_metric_variation_3_3": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "euclidean_old_stress_negative_control": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "euclidean_reciprocal_trace_zero": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "intersection_union_false_exhaustion_bound": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "jacobi_log_derivative": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "marginals_do_not_give_simultaneous_coverage": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "minimum_bound_has_nominal_coverage": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "normal_channel_has_nonzero_gradient": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "normal_channel_not_forced_coclosed": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "normal_wedge_gradient_closed_0_1": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "normal_wedge_gradient_closed_0_2": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "normal_wedge_gradient_closed_1_2": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "regular_16_cell_absolute_row_bound": {
+      "error": 0.0,
+      "kind": "finite_precision",
+      "passed": true,
+      "tolerance": 2e-11
+    },
+    "regular_16_cell_derivative_trace_bound": {
+      "error": 0.0,
+      "kind": "finite_precision",
+      "passed": true,
+      "tolerance": 1e-12
+    },
+    "regular_16_cell_field_energy_partition": {
+      "error": 2.220446049250313e-16,
+      "kind": "finite_precision",
+      "passed": true,
+      "tolerance": 2e-11
+    },
+    "regular_16_cell_gauge_determinant": {
+      "error": 2.77405191148567e-18,
+      "kind": "finite_precision",
+      "passed": true,
+      "tolerance": 2e-11
+    },
+    "regular_16_cell_hermitian_holonomy": {
+      "error": 0.0,
+      "kind": "finite_precision",
+      "passed": true,
+      "tolerance": 2e-11
+    },
+    "regular_16_cell_leakage_monotonicity": {
+      "error": 0.0,
+      "kind": "finite_precision",
+      "passed": true,
+      "tolerance": 2e-11
+    },
+    "regular_16_cell_log_trace_bound": {
+      "error": 0.0,
+      "kind": "finite_precision",
+      "passed": true,
+      "tolerance": 1e-12
+    },
+    "regular_16_cell_magnetic_energy_identity": {
+      "error": 4.440892098500626e-16,
+      "kind": "finite_precision",
+      "passed": true,
+      "tolerance": 2e-10
+    },
+    "regular_16_cell_outgoing_energy_normalization": {
+      "error": 1.1102230246251565e-16,
+      "kind": "finite_precision",
+      "passed": true,
+      "tolerance": 2e-11
+    },
+    "regular_16_cell_resolvent_factorization_0": {
+      "error": 3.552935036271014e-15,
+      "kind": "finite_precision",
+      "passed": true,
+      "tolerance": 3e-10
+    },
+    "regular_16_cell_resolvent_factorization_1": {
+      "error": 2.2247786310271853e-16,
+      "kind": "finite_precision",
+      "passed": true,
+      "tolerance": 3e-10
+    },
+    "regular_16_cell_resolvent_trace_0": {
+      "error": 1.1102290162250865e-16,
+      "kind": "finite_precision",
+      "passed": true,
+      "tolerance": 1e-10
+    },
+    "regular_16_cell_resolvent_trace_1": {
+      "error": 2.2301825219878386e-16,
+      "kind": "finite_precision",
+      "passed": true,
+      "tolerance": 1e-10
+    },
+    "regular_16_cell_response_determinant_0": {
+      "error": 3.552713936138172e-15,
+      "kind": "finite_precision",
+      "passed": true,
+      "tolerance": 3e-10
+    },
+    "regular_16_cell_response_determinant_1": {
+      "error": 4.163336342344337e-17,
+      "kind": "finite_precision",
+      "passed": true,
+      "tolerance": 3e-10
+    },
+    "regular_16_cell_volume_partition": {
+      "error": 1.1102230246251565e-16,
+      "kind": "finite_precision",
+      "passed": true,
+      "tolerance": 2e-11
+    },
+    "resolvent_amplitudes_are_parameter_dependent": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "response_resolvent_trace": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "response_resolvent_transfer_factorization": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "tangential_coclosed_example": {
+      "kind": "exact_symbolic",
+      "passed": true
+    }
+  },
+  "environment": {
+    "numpy": "2.3.5",
+    "python": "3.13.5",
+    "sympy": "1.14.0"
+  },
+  "exact_count": 41,
+  "fixtures": {
+    "affine_skew_16_cell": {
+      "L_star": 1,
+      "Q": 20,
+      "barycentric_facets": 960,
+      "corridor_weight": 2,
+      "derivative_bound": 5.7478069299838845e-09,
+      "derivative_error": 8.63037419307489e-12,
+      "derivative_norm_infinity": 0.1830293416975441,
+      "edge_inputs": [
+        {
+          "allocated_volume": 0.031242397666666664,
+          "area": 0.17076586115552908,
+          "edge": [
+            0,
+            1
+          ],
+          "energy": 0.24887185532219575,
+          "length": 0.5046038049797088,
+          "phase_im": 0.0,
+          "phase_re": 1.0,
+          "reciprocal_energy": 0.07810599416666666
+        },
+        {
+          "allocated_volume": 0.031242397666666664,
+          "area": 0.17076586115552908,
+          "edge": [
+            0,
+            2
+          ],
+          "energy": 0.24887185532219575,
+          "length": 0.5046038049797088,
+          "phase_im": 0.0,
+          "phase_re": 1.0,
+          "reciprocal_energy": 0.07810599416666666
+        },
+        {
+          "allocated_volume": 0.031242397666666664,
+          "area": 0.18006332039489328,
+          "edge": [
+            0,
+            3
+          ],
+          "energy": 0.25816931456155995,
+          "length": 0.45119286341873804,
+          "phase_im": 0.0,
+          "phase_re": 1.0,
+          "reciprocal_energy": 0.07810599416666666
+        },
+        {
+          "allocated_volume": 0.031242397666666664,
+          "area": 0.18006332039489317,
+          "edge": [
+            0,
+            4
+          ],
+          "energy": 0.25816931456155984,
+          "length": 0.45119286341873804,
+          "phase_im": 0.0,
+          "phase_re": 1.0,
+          "reciprocal_energy": 0.07810599416666666
+        },
+        {
+          "allocated_volume": 0.031242397666666664,
+          "area": 0.16064505965704634,
+          "edge": [
+            0,
+            5
+          ],
+          "energy": 0.238751053823713,
+          "length": 0.5851922760939348,
+          "phase_im": 0.0,
+          "phase_re": 1.0,
+          "reciprocal_energy": 0.07810599416666666
+        },
+        {
+          "allocated_volume": 0.031242397666666664,
+          "area": 0.1606450596570464,
+          "edge": [
+            0,
+            6
+          ],
+          "energy": 0.23875105382371306,
+          "length": 0.5851922760939348,
+          "phase_im": 0.0,
+          "phase_re": 1.0,
+          "reciprocal_energy": 0.07810599416666666
+        },
+        {
+          "allocated_volume": 0.031242397666666664,
+          "area": 0.1753630862973592,
+          "edge": [
+            0,
+            7
+          ],
+          "energy": 0.25346908046402583,
+          "length": 0.4684549071148684,
+          "phase_im": 0.0,
+          "phase_re": 1.0,
+          "reciprocal_energy": 0.07810599416666666
+        },
+        {
+          "allocated_volume": 0.031242397666666664,
+          "area": 0.1753630862973592,
+          "edge": [
+            0,
+            8
+          ],
+          "energy": 0.25346908046402583,
+          "length": 0.4684549071148684,
+          "phase_im": 0.0,
+          "phase_re": 1.0,
+          "reciprocal_energy": 0.07810599416666666
+        },
+        {
+          "allocated_volume": 0.01562119883333333,
+          "area": 0.05444875228261276,
+          "edge": [
+            1,
+            3
+          ],
+          "energy": 0.09350174936594609,
+          "length": 0.5786622503671723,
+          "phase_im": 0.425848987770131,
+          "phase_re": 0.9047942526426407,
+          "reciprocal_energy": 0.039052997083333325
+        },
+        {
+          "allocated_volume": 0.01562119883333333,
+          "area": 0.041412507809919785,
+          "edge": [
+            1,
+            4
+          ],
+          "energy": 0.0804655048932531,
+          "length": 0.7625942564693233,
+          "phase_im": -0.425848987770131,
+          "phase_re": 0.9047942526426407,
+          "reciprocal_energy": 0.039052997083333325
+        },
+        {
+          "allocated_volume": 0.01562119883333333,
+          "area": 0.04234997737270815,
+          "edge": [
+            1,
+            5
+          ],
+          "energy": 0.08140297445604147,
+          "length": 0.7590948557327997,
+          "phase_im": 0.15724467954642563,
+          "phase_re": 0.9875596745282494,
+          "reciprocal_energy": 0.039052997083333325
+        },
+        {
+          "allocated_volume": 0.01562119883333333,
+          "area": 0.04211233396262901,
+          "edge": [
+            1,
+            6
+          ],
+          "energy": 0.08116533104596234,
+          "length": 0.7860820567854224,
+          "phase_im": -0.15724467954642563,
+          "phase_re": 0.9875596745282494,
+          "reciprocal_energy": 0.039052997083333325
+        },
+        {
+          "allocated_volume": 0.01562119883333333,
+          "area": 0.04711693690414188,
+          "edge": [
+            1,
+            7
+          ],
+          "energy": 0.0861699339874752,
+          "length": 0.6816707416341118,
+          "phase_im": 0.07682422963912178,
+          "phase_re": 0.9970446518287711,
+          "reciprocal_energy": 0.039052997083333325
+        },
+        {
+          "allocated_volume": 0.01562119883333333,
+          "area": 0.04652312452645937,
+          "edge": [
+            1,
+            8
+          ],
+          "energy": 0.0855761216097927,
+          "length": 0.6953236656406856,
+          "phase_im": -0.07682422963912178,
+          "phase_re": 0.9970446518287711,
+          "reciprocal_energy": 0.039052997083333325
+        },
+        {
+          "allocated_volume": 0.01562119883333333,
+          "area": 0.041412507809919785,
+          "edge": [
+            2,
+            3
+          ],
+          "energy": 0.0804655048932531,
+          "length": 0.7625942564693233,
+          "phase_im": -0.425848987770131,
+          "phase_re": 0.9047942526426407,
+          "reciprocal_energy": 0.039052997083333325
+        },
+        {
+          "allocated_volume": 0.01562119883333333,
+          "area": 0.05444875228261276,
+          "edge": [
+            2,
+            4
+          ],
+          "energy": 0.09350174936594609,
+          "length": 0.5786622503671723,
+          "phase_im": 0.425848987770131,
+          "phase_re": 0.9047942526426407,
+          "reciprocal_energy": 0.039052997083333325
+        },
+        {
+          "allocated_volume": 0.01562119883333333,
+          "area": 0.04211233396262903,
+          "edge": [
+            2,
+            5
+          ],
+          "energy": 0.08116533104596235,
+          "length": 0.7860820567854224,
+          "phase_im": -0.15724467954642563,
+          "phase_re": 0.9875596745282494,
+          "reciprocal_energy": 0.039052997083333325
+        },
+        {
+          "allocated_volume": 0.01562119883333333,
+          "area": 0.04234997737270815,
+          "edge": [
+            2,
+            6
+          ],
+          "energy": 0.08140297445604147,
+          "length": 0.7590948557327997,
+          "phase_im": 0.15724467954642563,
+          "phase_re": 0.9875596745282494,
+          "reciprocal_energy": 0.039052997083333325
+        },
+        {
+          "allocated_volume": 0.01562119883333333,
+          "area": 0.04652312452645938,
+          "edge": [
+            2,
+            7
+          ],
+          "energy": 0.08557612160979271,
+          "length": 0.6953236656406856,
+          "phase_im": -0.07682422963912178,
+          "phase_re": 0.9970446518287711,
+          "reciprocal_energy": 0.039052997083333325
+        },
+        {
+          "allocated_volume": 0.01562119883333333,
+          "area": 0.04711693690414187,
+          "edge": [
+            2,
+            8
+          ],
+          "energy": 0.08616993398747519,
+          "length": 0.6816707416341118,
+          "phase_im": 0.07682422963912178,
+          "phase_re": 0.9970446518287711,
+          "reciprocal_energy": 0.039052997083333325
+        },
+        {
+          "allocated_volume": 0.01562119883333333,
+          "area": 0.04730906005400373,
+          "edge": [
+            3,
+            5
+          ],
+          "energy": 0.08636205713733705,
+          "length": 0.702014957105616,
+          "phase_im": -0.04228738663400134,
+          "phase_re": 0.9991054883903233,
+          "reciprocal_energy": 0.039052997083333325
+        },
+        {
+          "allocated_volume": 0.01562119883333333,
+          "area": 0.043249407174845246,
+          "edge": [
+            3,
+            6
+          ],
+          "energy": 0.08230240425817857,
+          "length": 0.7740962472457801,
+          "phase_im": 0.04228738663400134,
+          "phase_re": 0.9991054883903233,
+          "reciprocal_energy": 0.039052997083333325
+        },
+        {
+          "allocated_volume": 0.01562119883333333,
+          "area": 0.04962569542317097,
+          "edge": [
+            3,
+            7
+          ],
+          "energy": 0.08867869250650429,
+          "length": 0.6427869009244044,
+          "phase_im": -0.07158871053141748,
+          "phase_re": 0.997434236691547,
+          "reciprocal_energy": 0.039052997083333325
+        },
+        {
+          "allocated_volume": 0.01562119883333333,
+          "area": 0.0496325129488725,
+          "edge": [
+            3,
+            8
+          ],
+          "energy": 0.08868551003220582,
+          "length": 0.657932367344851,
+          "phase_im": 0.07158871053141748,
+          "phase_re": 0.997434236691547,
+          "reciprocal_energy": 0.039052997083333325
+        },
+        {
+          "allocated_volume": 0.01562119883333333,
+          "area": 0.04324940717484525,
+          "edge": [
+            4,
+            5
+          ],
+          "energy": 0.08230240425817859,
+          "length": 0.7740962472457801,
+          "phase_im": 0.04228738663400134,
+          "phase_re": 0.9991054883903233,
+          "reciprocal_energy": 0.039052997083333325
+        },
+        {
+          "allocated_volume": 0.01562119883333333,
+          "area": 0.04730906005400375,
+          "edge": [
+            4,
+            6
+          ],
+          "energy": 0.08636205713733708,
+          "length": 0.702014957105616,
+          "phase_im": -0.04228738663400134,
+          "phase_re": 0.9991054883903233,
+          "reciprocal_energy": 0.039052997083333325
+        },
+        {
+          "allocated_volume": 0.01562119883333333,
+          "area": 0.0496325129488725,
+          "edge": [
+            4,
+            7
+          ],
+          "energy": 0.08868551003220582,
+          "length": 0.657932367344851,
+          "phase_im": 0.07158871053141748,
+          "phase_re": 0.997434236691547,
+          "reciprocal_energy": 0.039052997083333325
+        },
+        {
+          "allocated_volume": 0.01562119883333333,
+          "area": 0.04962569542317097,
+          "edge": [
+            4,
+            8
+          ],
+          "energy": 0.08867869250650429,
+          "length": 0.6427869009244044,
+          "phase_im": -0.07158871053141748,
+          "phase_re": 0.997434236691547,
+          "reciprocal_energy": 0.039052997083333325
+        },
+        {
+          "allocated_volume": 0.01562119883333333,
+          "area": 0.047681538095367675,
+          "edge": [
+            5,
+            7
+          ],
+          "energy": 0.086734535178701,
+          "length": 0.6731641701695062,
+          "phase_im": 0.8659266112878228,
+          "phase_re": 0.5001710745970701,
+          "reciprocal_energy": 0.039052997083333325
+        },
+        {
+          "allocated_volume": 0.01562119883333333,
+          "area": 0.03924122500282355,
+          "edge": [
+            5,
+            8
+          ],
+          "energy": 0.07829422208615688,
+          "length": 0.8189322316284784,
+          "phase_im": -0.8659266112878228,
+          "phase_re": 0.5001710745970701,
+          "reciprocal_energy": 0.039052997083333325
+        },
+        {
+          "allocated_volume": 0.01562119883333333,
+          "area": 0.03924122500282354,
+          "edge": [
+            6,
+            7
+          ],
+          "energy": 0.07829422208615686,
+          "length": 0.8189322316284784,
+          "phase_im": -0.8659266112878228,
+          "phase_re": 0.5001710745970701,
+          "reciprocal_energy": 0.039052997083333325
+        },
+        {
+          "allocated_volume": 0.01562119883333333,
+          "area": 0.047681538095367675,
+          "edge": [
+            6,
+            8
+          ],
+          "energy": 0.086734535178701,
+          "length": 0.6731641701695062,
+          "phase_im": 0.8659266112878228,
+          "phase_re": 0.5001710745970701,
+          "reciprocal_energy": 0.039052997083333325
+        }
+      ],
+      "edges": 32,
+      "energy_sum": 4.037200681458098,
+      "field_energy": 1.562119883333333,
+      "input_status": "manufactured walls, energy allocation, constant field and corridor metric; not a source solution",
+      "log_Z": 0.07438054152891571,
+      "log_Z_imag": -1.3680336583689882e-19,
+      "log_bound": 5.5194701715256e-10,
+      "log_error": 7.222278330944214e-13,
+      "min_response_eigenvalue": 0.11374753354867963,
+      "minus_log_derivative": 0.09001981418986504,
+      "nodes": 9,
+      "old_fixture_leakage_response_sensitivity": {
+        "0.5": 3.890473475626192,
+        "1.0": 3.5645750959045674,
+        "10.0": 1.5630509697538888,
+        "1000.0": 0.026794359386153682,
+        "2.0": 3.080152769449902
+      },
+      "old_fixture_length_scale_logZ_sensitivity": {
+        "0.5": 0.00015129991890345016,
+        "1.0": 0.007403712511660242,
+        "2.0": 0.06242036634460816
+      },
+      "q_infinity": 0.36909250938156113,
+      "sigma": 2,
+      "volume": 0.6248479533333332,
+      "weight_rule": "outgoing E/sum(E)"
+    },
+    "regular_16_cell": {
+      "L_star": 1,
+      "Q": 20,
+      "barycentric_facets": 960,
+      "corridor_weight": 2,
+      "derivative_bound": 5.3979452889235906e-09,
+      "derivative_error": 6.898301374569371e-12,
+      "derivative_norm_infinity": 0.18393972058572117,
+      "edge_inputs": [
+        {
+          "allocated_volume": 0.03333333333333333,
+          "area": 0.17638342073763938,
+          "edge": [
+            0,
+            1
+          ],
+          "energy": 0.2597167540709727,
+          "length": 0.5,
+          "phase_im": 0.0,
+          "phase_re": 1.0,
+          "reciprocal_energy": 0.08333333333333333
+        },
+        {
+          "allocated_volume": 0.03333333333333333,
+          "area": 0.17638342073763938,
+          "edge": [
+            0,
+            2
+          ],
+          "energy": 0.2597167540709727,
+          "length": 0.5,
+          "phase_im": 0.0,
+          "phase_re": 1.0,
+          "reciprocal_energy": 0.08333333333333333
+        },
+        {
+          "allocated_volume": 0.03333333333333333,
+          "area": 0.17638342073763938,
+          "edge": [
+            0,
+            3
+          ],
+          "energy": 0.2597167540709727,
+          "length": 0.5,
+          "phase_im": 0.0,
+          "phase_re": 1.0,
+          "reciprocal_energy": 0.08333333333333333
+        },
+        {
+          "allocated_volume": 0.03333333333333333,
+          "area": 0.17638342073763938,
+          "edge": [
+            0,
+            4
+          ],
+          "energy": 0.2597167540709727,
+          "length": 0.5,
+          "phase_im": 0.0,
+          "phase_re": 1.0,
+          "reciprocal_energy": 0.08333333333333333
+        },
+        {
+          "allocated_volume": 0.03333333333333333,
+          "area": 0.17638342073763938,
+          "edge": [
+            0,
+            5
+          ],
+          "energy": 0.2597167540709727,
+          "length": 0.5,
+          "phase_im": 0.0,
+          "phase_re": 1.0,
+          "reciprocal_energy": 0.08333333333333333
+        },
+        {
+          "allocated_volume": 0.03333333333333333,
+          "area": 0.17638342073763938,
+          "edge": [
+            0,
+            6
+          ],
+          "energy": 0.2597167540709727,
+          "length": 0.5,
+          "phase_im": 0.0,
+          "phase_re": 1.0,
+          "reciprocal_energy": 0.08333333333333333
+        },
+        {
+          "allocated_volume": 0.03333333333333333,
+          "area": 0.17638342073763938,
+          "edge": [
+            0,
+            7
+          ],
+          "energy": 0.2597167540709727,
+          "length": 0.5,
+          "phase_im": 0.0,
+          "phase_re": 1.0,
+          "reciprocal_energy": 0.08333333333333333
+        },
+        {
+          "allocated_volume": 0.03333333333333333,
+          "area": 0.17638342073763938,
+          "edge": [
+            0,
+            8
+          ],
+          "energy": 0.2597167540709727,
+          "length": 0.5,
+          "phase_im": 0.0,
+          "phase_re": 1.0,
+          "reciprocal_energy": 0.08333333333333333
+        },
+        {
+          "allocated_volume": 0.016666666666666666,
+          "area": 0.04714045207910314,
+          "edge": [
+            1,
+            3
+          ],
+          "energy": 0.0888071187457698,
+          "length": 0.7071067811865476,
+          "phase_im": 0.479425538604203,
+          "phase_re": 0.8775825618903728,
+          "reciprocal_energy": 0.041666666666666664
+        },
+        {
+          "allocated_volume": 0.016666666666666666,
+          "area": 0.04714045207910314,
+          "edge": [
+            1,
+            4
+          ],
+          "energy": 0.0888071187457698,
+          "length": 0.7071067811865476,
+          "phase_im": -0.479425538604203,
+          "phase_re": 0.8775825618903728,
+          "reciprocal_energy": 0.041666666666666664
+        },
+        {
+          "allocated_volume": 0.016666666666666666,
+          "area": 0.04714045207910315,
+          "edge": [
+            1,
+            5
+          ],
+          "energy": 0.08880711874576981,
+          "length": 0.7071067811865476,
+          "phase_im": 0.0,
+          "phase_re": 1.0,
+          "reciprocal_energy": 0.041666666666666664
+        },
+        {
+          "allocated_volume": 0.016666666666666666,
+          "area": 0.04714045207910315,
+          "edge": [
+            1,
+            6
+          ],
+          "energy": 0.08880711874576981,
+          "length": 0.7071067811865476,
+          "phase_im": 0.0,
+          "phase_re": 1.0,
+          "reciprocal_energy": 0.041666666666666664
+        },
+        {
+          "allocated_volume": 0.016666666666666666,
+          "area": 0.047140452079103154,
+          "edge": [
+            1,
+            7
+          ],
+          "energy": 0.08880711874576983,
+          "length": 0.7071067811865476,
+          "phase_im": 0.0,
+          "phase_re": 1.0,
+          "reciprocal_energy": 0.041666666666666664
+        },
+        {
+          "allocated_volume": 0.016666666666666666,
+          "area": 0.047140452079103154,
+          "edge": [
+            1,
+            8
+          ],
+          "energy": 0.08880711874576983,
+          "length": 0.7071067811865476,
+          "phase_im": 0.0,
+          "phase_re": 1.0,
+          "reciprocal_energy": 0.041666666666666664
+        },
+        {
+          "allocated_volume": 0.016666666666666666,
+          "area": 0.04714045207910314,
+          "edge": [
+            2,
+            3
+          ],
+          "energy": 0.0888071187457698,
+          "length": 0.7071067811865476,
+          "phase_im": -0.479425538604203,
+          "phase_re": 0.8775825618903728,
+          "reciprocal_energy": 0.041666666666666664
+        },
+        {
+          "allocated_volume": 0.016666666666666666,
+          "area": 0.04714045207910314,
+          "edge": [
+            2,
+            4
+          ],
+          "energy": 0.0888071187457698,
+          "length": 0.7071067811865476,
+          "phase_im": 0.479425538604203,
+          "phase_re": 0.8775825618903728,
+          "reciprocal_energy": 0.041666666666666664
+        },
+        {
+          "allocated_volume": 0.016666666666666666,
+          "area": 0.04714045207910315,
+          "edge": [
+            2,
+            5
+          ],
+          "energy": 0.08880711874576981,
+          "length": 0.7071067811865476,
+          "phase_im": 0.0,
+          "phase_re": 1.0,
+          "reciprocal_energy": 0.041666666666666664
+        },
+        {
+          "allocated_volume": 0.016666666666666666,
+          "area": 0.04714045207910315,
+          "edge": [
+            2,
+            6
+          ],
+          "energy": 0.08880711874576981,
+          "length": 0.7071067811865476,
+          "phase_im": 0.0,
+          "phase_re": 1.0,
+          "reciprocal_energy": 0.041666666666666664
+        },
+        {
+          "allocated_volume": 0.016666666666666666,
+          "area": 0.047140452079103154,
+          "edge": [
+            2,
+            7
+          ],
+          "energy": 0.08880711874576983,
+          "length": 0.7071067811865476,
+          "phase_im": 0.0,
+          "phase_re": 1.0,
+          "reciprocal_energy": 0.041666666666666664
+        },
+        {
+          "allocated_volume": 0.016666666666666666,
+          "area": 0.047140452079103154,
+          "edge": [
+            2,
+            8
+          ],
+          "energy": 0.08880711874576983,
+          "length": 0.7071067811865476,
+          "phase_im": 0.0,
+          "phase_re": 1.0,
+          "reciprocal_energy": 0.041666666666666664
+        },
+        {
+          "allocated_volume": 0.016666666666666666,
+          "area": 0.04714045207910315,
+          "edge": [
+            3,
+            5
+          ],
+          "energy": 0.08880711874576981,
+          "length": 0.7071067811865476,
+          "phase_im": 0.0,
+          "phase_re": 1.0,
+          "reciprocal_energy": 0.041666666666666664
+        },
+        {
+          "allocated_volume": 0.016666666666666666,
+          "area": 0.04714045207910315,
+          "edge": [
+            3,
+            6
+          ],
+          "energy": 0.08880711874576981,
+          "length": 0.7071067811865476,
+          "phase_im": 0.0,
+          "phase_re": 1.0,
+          "reciprocal_energy": 0.041666666666666664
+        },
+        {
+          "allocated_volume": 0.016666666666666666,
+          "area": 0.047140452079103154,
+          "edge": [
+            3,
+            7
+          ],
+          "energy": 0.08880711874576983,
+          "length": 0.7071067811865476,
+          "phase_im": 0.0,
+          "phase_re": 1.0,
+          "reciprocal_energy": 0.041666666666666664
+        },
+        {
+          "allocated_volume": 0.016666666666666666,
+          "area": 0.047140452079103154,
+          "edge": [
+            3,
+            8
+          ],
+          "energy": 0.08880711874576983,
+          "length": 0.7071067811865476,
+          "phase_im": 0.0,
+          "phase_re": 1.0,
+          "reciprocal_energy": 0.041666666666666664
+        },
+        {
+          "allocated_volume": 0.016666666666666666,
+          "area": 0.04714045207910315,
+          "edge": [
+            4,
+            5
+          ],
+          "energy": 0.08880711874576981,
+          "length": 0.7071067811865476,
+          "phase_im": 0.0,
+          "phase_re": 1.0,
+          "reciprocal_energy": 0.041666666666666664
+        },
+        {
+          "allocated_volume": 0.016666666666666666,
+          "area": 0.04714045207910315,
+          "edge": [
+            4,
+            6
+          ],
+          "energy": 0.08880711874576981,
+          "length": 0.7071067811865476,
+          "phase_im": 0.0,
+          "phase_re": 1.0,
+          "reciprocal_energy": 0.041666666666666664
+        },
+        {
+          "allocated_volume": 0.016666666666666666,
+          "area": 0.047140452079103154,
+          "edge": [
+            4,
+            7
+          ],
+          "energy": 0.08880711874576983,
+          "length": 0.7071067811865476,
+          "phase_im": 0.0,
+          "phase_re": 1.0,
+          "reciprocal_energy": 0.041666666666666664
+        },
+        {
+          "allocated_volume": 0.016666666666666666,
+          "area": 0.047140452079103154,
+          "edge": [
+            4,
+            8
+          ],
+          "energy": 0.08880711874576983,
+          "length": 0.7071067811865476,
+          "phase_im": 0.0,
+          "phase_re": 1.0,
+          "reciprocal_energy": 0.041666666666666664
+        },
+        {
+          "allocated_volume": 0.016666666666666666,
+          "area": 0.047140452079103154,
+          "edge": [
+            5,
+            7
+          ],
+          "energy": 0.08880711874576983,
+          "length": 0.7071067811865476,
+          "phase_im": 0.8414709848078965,
+          "phase_re": 0.5403023058681398,
+          "reciprocal_energy": 0.041666666666666664
+        },
+        {
+          "allocated_volume": 0.016666666666666666,
+          "area": 0.047140452079103154,
+          "edge": [
+            5,
+            8
+          ],
+          "energy": 0.08880711874576983,
+          "length": 0.7071067811865476,
+          "phase_im": -0.8414709848078965,
+          "phase_re": 0.5403023058681398,
+          "reciprocal_energy": 0.041666666666666664
+        },
+        {
+          "allocated_volume": 0.016666666666666666,
+          "area": 0.047140452079103154,
+          "edge": [
+            6,
+            7
+          ],
+          "energy": 0.08880711874576983,
+          "length": 0.7071067811865476,
+          "phase_im": -0.8414709848078965,
+          "phase_re": 0.5403023058681398,
+          "reciprocal_energy": 0.041666666666666664
+        },
+        {
+          "allocated_volume": 0.016666666666666666,
+          "area": 0.047140452079103154,
+          "edge": [
+            6,
+            8
+          ],
+          "energy": 0.08880711874576983,
+          "length": 0.7071067811865476,
+          "phase_im": 0.8414709848078965,
+          "phase_re": 0.5403023058681398,
+          "reciprocal_energy": 0.041666666666666664
+        }
+      ],
+      "edges": 32,
+      "energy_sum": 4.209104882466257,
+      "field_energy": 1.6666666666666663,
+      "input_status": "manufactured walls, energy allocation, constant field and corridor metric; not a source solution",
+      "log_Z": 0.07230813019482454,
+      "log_Z_imag": -4.463806923511507e-20,
+      "log_bound": 5.140900275165324e-10,
+      "log_error": 5.669353875248391e-13,
+      "min_response_eigenvalue": 0.11919271385670661,
+      "minus_log_derivative": 0.08917456401358531,
+      "nodes": 9,
+      "old_fixture_leakage_response_sensitivity": {
+        "0.5": 3.903161733901772,
+        "1.0": 3.5770104449349738,
+        "10.0": 1.568532278702381,
+        "1000.0": 0.026796943653035102,
+        "2.0": 3.0917547465157527
+      },
+      "old_fixture_length_scale_logZ_sensitivity": {
+        "0.5": 0.00010161087487696955,
+        "1.0": 0.006197911732516459,
+        "2.0": 0.057168606366559016
+      },
+      "q_infinity": 0.36787944117144233,
+      "sigma": 2,
+      "volume": 0.6666666666666665,
+      "weight_rule": "outgoing E/sum(E)"
+    }
+  },
+  "numerical_count": 32,
+  "scope": "Finite normalization and manufactured recipe conformance only; no RH or source-functional certificate.",
+  "script_sha256": "ed34e2202de6d8187cfa61d2989e94521f4c2b2e08dd1e2b2ec9f70abfc4dde9"
+}

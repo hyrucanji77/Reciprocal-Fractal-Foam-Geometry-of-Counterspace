@@ -1,0 +1,23 @@
+{
+  "grid": 192,
+  "iterations": 2600,
+  "dx": 0.010416666666666666,
+  "phase_mean_target": -0.5218019845865812,
+  "final_phase_mean": -0.5218019845865812,
+  "energy_initial": 3.7896610867396117,
+  "energy_final": 3.4675895834867565,
+  "energy_relative_change": -0.08498688824175182,
+  "final_relaxation_residual": 0.00042412088278675727,
+  "divB_L2": 1.6596707646859355e-13,
+  "B_L2": 2.046998347715669,
+  "relative_divB": 8.107826596626379e-14,
+  "normal_alignment_with_interface_normal": -0.9838165579665403,
+  "tangential_alignment_with_interface_tangent": -0.9995575577097966,
+  "stress_curvature_fit_slope": 0.09088843670117482,
+  "stress_curvature_fit_intercept": -1.810543650994591,
+  "stress_curvature_R2": 0.718901170311535,
+  "stress_curvature_RMSE": 0.013562746857464702,
+  "EL_residual_L2": 0.00044961021480286465,
+  "EL_relative_residual": 8.309215788792899e-05,
+  "interface_pixels": 696
+}

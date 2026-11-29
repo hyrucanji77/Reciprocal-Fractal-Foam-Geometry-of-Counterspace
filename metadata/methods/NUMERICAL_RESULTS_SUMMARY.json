@@ -1,0 +1,832 @@
+{
+  "consistency_recipe": {
+    "exact_checks": 41,
+    "floating_checks": 32,
+    "reference_output_reproduced": true
+  },
+  "new_reporting_check": {
+    "all_passed": true,
+    "checks": [
+      {
+        "name": "scientific_script_digest",
+        "passed": true
+      },
+      {
+        "name": "scientific_checks_report_pass",
+        "passed": true
+      },
+      {
+        "name": "declared_scientific_counts",
+        "passed": true
+      },
+      {
+        "name": "summary_metric_inventory",
+        "passed": true
+      },
+      {
+        "name": "csv_regular_16_cell_volume",
+        "passed": true
+      },
+      {
+        "name": "csv_affine_skew_16_cell_volume",
+        "passed": true
+      },
+      {
+        "name": "unique_table_row_volume",
+        "passed": true
+      },
+      {
+        "name": "printed_regular_16_cell_volume",
+        "passed": true,
+        "printed": "$0.666666666667$"
+      },
+      {
+        "name": "printed_affine_skew_16_cell_volume",
+        "passed": true,
+        "printed": "$0.624847953333$"
+      },
+      {
+        "name": "csv_regular_16_cell_energy_sum",
+        "passed": true
+      },
+      {
+        "name": "csv_affine_skew_16_cell_energy_sum",
+        "passed": true
+      },
+      {
+        "name": "unique_table_row_energy_sum",
+        "passed": true
+      },
+      {
+        "name": "printed_regular_16_cell_energy_sum",
+        "passed": true,
+        "printed": "$4.209104882466$"
+      },
+      {
+        "name": "printed_affine_skew_16_cell_energy_sum",
+        "passed": true,
+        "printed": "$4.037200681458$"
+      },
+      {
+        "name": "csv_regular_16_cell_q_infinity",
+        "passed": true
+      },
+      {
+        "name": "csv_affine_skew_16_cell_q_infinity",
+        "passed": true
+      },
+      {
+        "name": "unique_table_row_q_infinity",
+        "passed": true
+      },
+      {
+        "name": "printed_regular_16_cell_q_infinity",
+        "passed": true,
+        "printed": "$0.367879441171$"
+      },
+      {
+        "name": "printed_affine_skew_16_cell_q_infinity",
+        "passed": true,
+        "printed": "$0.369092509382$"
+      },
+      {
+        "name": "csv_regular_16_cell_derivative_norm_infinity",
+        "passed": true
+      },
+      {
+        "name": "csv_affine_skew_16_cell_derivative_norm_infinity",
+        "passed": true
+      },
+      {
+        "name": "unique_table_row_derivative_norm_infinity",
+        "passed": true
+      },
+      {
+        "name": "printed_regular_16_cell_derivative_norm_infinity",
+        "passed": true,
+        "printed": "$0.183939720586$"
+      },
+      {
+        "name": "printed_affine_skew_16_cell_derivative_norm_infinity",
+        "passed": true,
+        "printed": "$0.183029341698$"
+      },
+      {
+        "name": "csv_regular_16_cell_log_Z",
+        "passed": true
+      },
+      {
+        "name": "csv_affine_skew_16_cell_log_Z",
+        "passed": true
+      },
+      {
+        "name": "unique_table_row_log_Z",
+        "passed": true
+      },
+      {
+        "name": "printed_regular_16_cell_log_Z",
+        "passed": true,
+        "printed": "$0.072308130195$"
+      },
+      {
+        "name": "printed_affine_skew_16_cell_log_Z",
+        "passed": true,
+        "printed": "$0.074380541529$"
+      },
+      {
+        "name": "csv_regular_16_cell_minus_log_derivative",
+        "passed": true
+      },
+      {
+        "name": "csv_affine_skew_16_cell_minus_log_derivative",
+        "passed": true
+      },
+      {
+        "name": "unique_table_row_minus_log_derivative",
+        "passed": true
+      },
+      {
+        "name": "printed_regular_16_cell_minus_log_derivative",
+        "passed": true,
+        "printed": "$0.089174564014$"
+      },
+      {
+        "name": "printed_affine_skew_16_cell_minus_log_derivative",
+        "passed": true,
+        "printed": "$0.090019814190$"
+      },
+      {
+        "name": "csv_regular_16_cell_log_error",
+        "passed": true
+      },
+      {
+        "name": "csv_affine_skew_16_cell_log_error",
+        "passed": true
+      },
+      {
+        "name": "unique_table_row_log_error",
+        "passed": true
+      },
+      {
+        "name": "printed_regular_16_cell_log_error",
+        "passed": true,
+        "printed": "$5.669\\times10^{-13}$"
+      },
+      {
+        "name": "printed_affine_skew_16_cell_log_error",
+        "passed": true,
+        "printed": "$7.222\\times10^{-13}$"
+      },
+      {
+        "name": "csv_regular_16_cell_log_bound",
+        "passed": true
+      },
+      {
+        "name": "csv_affine_skew_16_cell_log_bound",
+        "passed": true
+      },
+      {
+        "name": "unique_table_row_log_bound",
+        "passed": true
+      },
+      {
+        "name": "printed_regular_16_cell_log_bound",
+        "passed": true,
+        "printed": "$5.141\\times10^{-10}$"
+      },
+      {
+        "name": "printed_affine_skew_16_cell_log_bound",
+        "passed": true,
+        "printed": "$5.519\\times10^{-10}$"
+      },
+      {
+        "name": "csv_regular_16_cell_derivative_error",
+        "passed": true
+      },
+      {
+        "name": "csv_affine_skew_16_cell_derivative_error",
+        "passed": true
+      },
+      {
+        "name": "unique_table_row_derivative_error",
+        "passed": true
+      },
+      {
+        "name": "printed_regular_16_cell_derivative_error",
+        "passed": true,
+        "printed": "$6.898\\times10^{-12}$"
+      },
+      {
+        "name": "printed_affine_skew_16_cell_derivative_error",
+        "passed": true,
+        "printed": "$8.630\\times10^{-12}$"
+      },
+      {
+        "name": "csv_regular_16_cell_derivative_bound",
+        "passed": true
+      },
+      {
+        "name": "csv_affine_skew_16_cell_derivative_bound",
+        "passed": true
+      },
+      {
+        "name": "unique_table_row_derivative_bound",
+        "passed": true
+      },
+      {
+        "name": "printed_regular_16_cell_derivative_bound",
+        "passed": true,
+        "printed": "$5.398\\times10^{-9}$"
+      },
+      {
+        "name": "printed_affine_skew_16_cell_derivative_bound",
+        "passed": true,
+        "printed": "$5.748\\times10^{-9}$"
+      },
+      {
+        "name": "csv_regular_16_cell_min_response_eigenvalue",
+        "passed": true
+      },
+      {
+        "name": "csv_affine_skew_16_cell_min_response_eigenvalue",
+        "passed": true
+      },
+      {
+        "name": "unique_table_row_min_response_eigenvalue",
+        "passed": true
+      },
+      {
+        "name": "printed_regular_16_cell_min_response_eigenvalue",
+        "passed": true,
+        "printed": "$0.119192713857$"
+      },
+      {
+        "name": "printed_affine_skew_16_cell_min_response_eigenvalue",
+        "passed": true,
+        "printed": "$0.113747533549$"
+      },
+      {
+        "name": "csv_regular_16_cell_factorization_max",
+        "passed": true
+      },
+      {
+        "name": "csv_affine_skew_16_cell_factorization_max",
+        "passed": true
+      },
+      {
+        "name": "unique_table_row_factorization_max",
+        "passed": true
+      },
+      {
+        "name": "printed_regular_16_cell_factorization_max",
+        "passed": true,
+        "printed": "$3.553\\times10^{-15}$"
+      },
+      {
+        "name": "printed_affine_skew_16_cell_factorization_max",
+        "passed": true,
+        "printed": "$2.685\\times10^{-15}$"
+      },
+      {
+        "name": "csv_regular_16_cell_trace_max",
+        "passed": true
+      },
+      {
+        "name": "csv_affine_skew_16_cell_trace_max",
+        "passed": true
+      },
+      {
+        "name": "unique_table_row_trace_max",
+        "passed": true
+      },
+      {
+        "name": "printed_regular_16_cell_trace_max",
+        "passed": true,
+        "printed": "$2.230\\times10^{-16}$"
+      },
+      {
+        "name": "printed_affine_skew_16_cell_trace_max",
+        "passed": true,
+        "printed": "$4.857\\times10^{-17}$"
+      },
+      {
+        "name": "printed_table_completeness",
+        "passed": true
+      },
+      {
+        "name": "regular_16_cell_finite_norm_domain",
+        "passed": true
+      },
+      {
+        "name": "regular_16_cell_recomputed_log_bound",
+        "passed": true,
+        "value": 5.140900275165324e-10
+      },
+      {
+        "name": "regular_16_cell_recomputed_derivative_bound",
+        "passed": true,
+        "value": 5.3979452889235906e-09
+      },
+      {
+        "name": "affine_skew_16_cell_finite_norm_domain",
+        "passed": true
+      },
+      {
+        "name": "affine_skew_16_cell_recomputed_log_bound",
+        "passed": true,
+        "value": 5.5194701715256e-10
+      },
+      {
+        "name": "affine_skew_16_cell_recomputed_derivative_bound",
+        "passed": true,
+        "value": 5.7478069299838845e-09
+      }
+    ],
+    "csv_comparisons": 26,
+    "printed_comparisons": 26,
+    "reporting_script_sha256": "c9538c1face0886cc108a7513d491e389445cbf8321e26360af0ca93db751957",
+    "scientific_output_sha256": "7c21c4c44d6e5ea58f7a049d7bffe64d1b6775a3fb7d2c5e8a88d209f751e702",
+    "scientific_script_sha256": "ed34e2202de6d8187cfa61d2989e94521f4c2b2e08dd1e2b2ec9f70abfc4dde9",
+    "scope": "Reporting checks only; no new numerical experiment or continuum certificate.",
+    "tail_formula_comparisons": 4
+  },
+  "new_table": "Conservative Table E.2",
+  "primitive_spectral": {
+    "exact_checks": 29,
+    "floating_checks": 14,
+    "reference_output_reproduced": true
+  },
+  "release": "V9-B revised",
+  "scope": "The current sign and supplement revision fixes s_U=-1 for the declared gravitational U-based candidate, adds an exact controlled small-selector sign test, and reorganizes the arithmetic supplement. Earlier scalar, transport, sharp-limit and numerical records remain unchanged. No numerical or physical execution is added. Source registration, normalization, the coupled solve, viscosity-removal computation and full physically registered transfer remain open.",
+  "unexecuted": [
+    "production junction problem",
+    "source-selected scale and boundary law",
+    "full coupled physical validation",
+    "exact RH identity",
+    "full three-dimensional cellular production calculation",
+    "four-dimensional coupled source equilibrium",
+    "power-wall registration with total mechanical traction",
+    "periodic or isolated AQUAL boundary-value solve",
+    "physical scale and mass calibration",
+    "asymptotic fractal spectrum",
+    "Gate 0R source assignment selected and executed on an admissible coupled source",
+    "U-based candidate source-to-scalar reduction on the manufactured Fourier example",
+    "numerical nu-to-zero or justified joint spatial/regularization limit",
+    "full Gate F1 physical-equivalence, boundary-pairing and coupled-field transport"
+  ],
+  "v8_editorial_reporting": {
+    "unchanged_consistency_output_sha256": "7c21c4c44d6e5ea58f7a049d7bffe64d1b6775a3fb7d2c5e8a88d209f751e702",
+    "unchanged_primitive_output_sha256": "c9e28e590f604c0b7b3dfdb429678d35608bb6619ee4b376e59791fe2bbf56a9",
+    "new_coupled_or_pde_experiments": false,
+    "real_axis_checks": 22
+  },
+  "revision_date": "2026-11-28",
+  "inherited_record_scope": {
+    "prior_release_field": "V7",
+    "prior_scope_field": "Existing finite calculations reported without a new source claim",
+    "legacy_keys": [
+      "consistency_recipe",
+      "new_reporting_check",
+      "new_table",
+      "primitive_spectral",
+      "v8_editorial_reporting"
+    ],
+    "note": "These entries retain earlier reported executions and their historical checksums. The older Gate-A, curvature, merger and arithmetic programs were not rerun for the V9-B convex-readout revision. Historical positive reports are not new coupled-field or physical closure."
+  },
+  "v9b_convex_readout": {
+    "revision_date": "2026-11-28",
+    "executed_dimension": 2,
+    "status": "NR",
+    "continuum_theorem_scope": "Smooth periodic prescribed potential; lambda>0, nu>0; normalized covariance identity, strict convexity, degree-one torus diffeomorphism and exact reference-mass conservation. This theorem is distinct from finite-grid residuals.",
+    "grid_and_source": {
+      "N": 256,
+      "L": 6.283185307179586,
+      "ns": 2.1,
+      "seed": 20261128
+    },
+    "selectors": [
+      0.045,
+      0.16,
+      0.45
+    ],
+    "nu": 0.095,
+    "same_source_between_selectors": true,
+    "source_orbit_derivation_executed": false,
+    "regimes_N256": {
+      "micro_foam": {
+        "lambda": 0.045,
+        "nu": 0.095,
+        "min_psi": 1.0727184438937655e-14,
+        "mean_rho": 1.0000001998749832,
+        "mass_conservation_err": 1.9987498323104091e-07,
+        "max_rho": 23.127218879225758,
+        "min_hessian_eig": 0.03729400403772684,
+        "void_fraction": 0.452117919921875,
+        "knot_fraction": 0.030303955078125,
+        "min_rho_raw": 0.0021006617880313743,
+        "max_psi": 0.04036618747999793,
+        "psi_dynamic_range": 3762980650679.9946
+      },
+      "meso_web": {
+        "lambda": 0.16,
+        "nu": 0.095,
+        "min_psi": 3.096191026583568e-12,
+        "mean_rho": 1.0000000000311273,
+        "mass_conservation_err": 3.1127322941415514e-11,
+        "max_rho": 22.663253933632696,
+        "min_hessian_eig": 0.016965406945042193,
+        "void_fraction": 0.5152587890625,
+        "knot_fraction": 0.0406494140625,
+        "min_rho_raw": 0.0003901296551198907,
+        "max_psi": 0.011906697369278144,
+        "psi_dynamic_range": 3845595206.189961
+      },
+      "macro_galactic": {
+        "lambda": 0.45,
+        "nu": 0.095,
+        "min_psi": 1.1653768105722667e-10,
+        "mean_rho": 1.0,
+        "mass_conservation_err": 0.0,
+        "max_rho": 30.98564027235537,
+        "min_hessian_eig": 0.011148977662865184,
+        "void_fraction": 0.583831787109375,
+        "knot_fraction": 0.042694091796875,
+        "min_rho_raw": 0.0004339853400738618,
+        "max_psi": 0.004351613412057085,
+        "psi_dynamic_range": 37340827.21210313
+      }
+    },
+    "radial_surrogate": {
+      "knot_xy": [
+        164,
+        216
+      ],
+      "g_bar_range": [
+        1.939970045571024e-10,
+        4.8e-09
+      ],
+      "g_obs_range": [
+        2.207969534253965e-10,
+        4.801498829660635e-09
+      ],
+      "legacy_range_fields_mean": "outer, first endpoint pair; not global extrema",
+      "g_bar_true_range": [
+        1.939970045571024e-10,
+        5.2564642194065075e-09
+      ],
+      "g_obs_true_range": [
+        2.207969534253965e-10,
+        5.257833070090773e-09
+      ],
+      "g_bar_over_astar_true_range": [
+        1.61664170464252,
+        43.80386849505423
+      ],
+      "outer_v_ratio_aqual_over_newton": 1.0668393503090152,
+      "outer_five_bin_log_slope_v_surrogate": -0.04358149351372913,
+      "outer_five_bin_log_slope_v_newton": -0.1169104008625917,
+      "max_relative_algebraic_residual": 2.3523088457335875e-16,
+      "interpretation": "Imposed spherical algebraic radial surrogate from a normalized 2D enclosed-density profile; no AQUAL PDE solve or deep-regime sample."
+    },
+    "topology_definition": "The legacy genus statistic is -chi/(2*pi)^2 for an occupied-vertex induced periodic cubical complex, at 37 separately standardized log-density thresholds.",
+    "independent_topology": {
+      "micro": {
+        "proxy_genus_peak": 3.9515261620511732,
+        "peak_threshold": -0.6111111111111112,
+        "peak_Euler_integer": -156
+      },
+      "meso": {
+        "proxy_genus_peak": 1.190523907797469,
+        "peak_threshold": -0.5,
+        "peak_Euler_integer": -47
+      },
+      "macro": {
+        "proxy_genus_peak": 0.3039635509270133,
+        "peak_threshold": -0.7222222222222223,
+        "peak_Euler_integer": -12
+      }
+    },
+    "refinement_protocol": "All N sample the same N256 Fourier source. N128 is direct every-other-site sampling (underresolved source bandwidth85.3>64); N512 uses zero-padded Fourier interpolation, no re-normalization or RNG re-generation. Positive kernel values use periodized Gaussian quadrature and analytic kernel derivatives.",
+    "N128_micro_fft": {
+      "error": "Nonpositive sampled heat field: min_psi=-8.637729070364904e-15"
+    },
+    "N512": {
+      "micro": {
+        "fft": {
+          "mean_rho": 1.0000000000015161,
+          "min_rho": 0.0020888828224421,
+          "max_rho": 23.648339728427455,
+          "min_eig": 0.037271872218588936,
+          "min_psi": 9.919027815803044e-15
+        },
+        "positive_kernel": {
+          "mean_rho": 1.000000000010256,
+          "min_rho": 0.0020888817168848847,
+          "max_rho": 23.6483993165004,
+          "min_eig": 0.03727189202561475
+        },
+        "fft_vs_kernel": {
+          "max_abs": 0.01633024732678834,
+          "rms": 0.00019463686874467544
+        },
+        "kernel_vs_N256_same_points": {
+          "max_abs": 0.008214086133451204,
+          "rms": 0.00033611653255469497
+        }
+      },
+      "meso": {
+        "fft": {
+          "mean_rho": 1.0,
+          "min_rho": 0.0003885590837712493,
+          "max_rho": 23.19365650481909,
+          "min_eig": 0.01694276649957653,
+          "min_psi": 2.8960990379741183e-12
+        },
+        "positive_kernel": {
+          "mean_rho": 0.9999999999999996,
+          "min_rho": 0.00038855908545765134,
+          "max_rho": 23.19365650558481,
+          "min_eig": 0.016942767652282267
+        },
+        "fft_vs_kernel": {
+          "max_abs": 0.0001673620494102579,
+          "rms": 3.002898462636438e-06
+        },
+        "kernel_vs_N256_same_points": {
+          "max_abs": 0.004874412948831619,
+          "rms": 0.0003398134380585833
+        }
+      },
+      "macro": {
+        "fft": {
+          "mean_rho": 1.0,
+          "min_rho": 0.00043324193093367727,
+          "max_rho": 31.034411141994195,
+          "min_eig": 0.011145525934130426,
+          "min_psi": 1.0882353131977065e-10
+        },
+        "positive_kernel": {
+          "mean_rho": 1.0,
+          "min_rho": 0.00043324193055036686,
+          "max_rho": 31.034414089357345,
+          "min_eig": 0.011145525904058363
+        },
+        "fft_vs_kernel": {
+          "max_abs": 4.430514650266559e-06,
+          "rms": 1.3947190922194596e-07
+        },
+        "kernel_vs_N256_same_points": {
+          "max_abs": 0.013704484754729407,
+          "rms": 0.0005211601116816336
+        }
+      }
+    },
+    "commands_executed": [
+      "python convex_hull_shadow_foam_v9.py",
+      "python code/verify_convex_hull_shadow_foam_v9.py",
+      "python code/refine_convex_hull_shadow_foam_v9.py"
+    ],
+    "runtime": {
+      "python": "3.12.14",
+      "numpy": "2.3.5",
+      "matplotlib": "3.10.8",
+      "scipy": "1.17.0"
+    },
+    "raw_fields_file": "convex_hull_shadow_foam_v9_fields.npz",
+    "complete_topology_and_radial_arrays_file": "convex_hull_shadow_foam_v9_results.json",
+    "independent_records": [
+      "data/independent_verification.json",
+      "data/refinement_v9.json"
+    ],
+    "finite_grid_interval_certificate": false,
+    "certified_convergence_rate": false,
+    "density_renormalized": false,
+    "coupled_source_or_gravity_PDE_solved": false,
+    "physical_length_mass_registration": false,
+    "empirical_gravity_validation": false,
+    "figure_panel_c": "0.65*log1p(rho_macro)+0.35*log1p(rho_micro), a display-only blend."
+  },
+  "version": "9.0.2-predeposit",
+  "v9b_revised_review": {
+    "release": "V9-B revised",
+    "version": "9.0.1-predeposit",
+    "revision_date": "2026-11-28",
+    "new_numerical_execution": false,
+    "numerical_code_changed": false,
+    "numerical_data_changed": false,
+    "numerical_figures_changed": false,
+    "new_semigroup_or_density_transport_numerics": false,
+    "viscosity_removal_numerics": false,
+    "retained_execution_scope": "v9b_convex_readout.commands_executed and all numerical values describe the earlier V9-B verification, not executions in this review; older gate and arithmetic records also remain historical.",
+    "theoretical_results": [
+      {
+        "claim": "scalar_additive_input_gauge",
+        "status": "MD",
+        "statement": "Adding a constant to the prescribed scalar potential rescales the heat field and adds lambda times that constant to the convex potential; gradient, Hessian, density and power cells are unchanged.",
+        "paper_location": "V9-B revised: eq:v9c-additive-input-gauge"
+      },
+      {
+        "claim": "scalar_comparison_composition",
+        "status": "MD",
+        "statement": "At fixed nu>0 the forward Hopf-Cole comparison has identity and additive composition laws by the heat semigroup; this is an exact theoretical result, not a new numerical execution.",
+        "paper_location": "Methods prop:v9c-meth-scalar-comparison; companion scalar-comparison subsection"
+      },
+      {
+        "claim": "scalar_comparison_generator",
+        "status": "MD",
+        "statement": "The Hopf-Cole gauge has generator nu Delta u + |grad u|^2/2; a subsequently imposed mean-zero gauge requires its stated constant correction.",
+        "paper_location": "Methods eq:v9c-meth-hj-generator"
+      },
+      {
+        "claim": "scalar_selector_relabeling",
+        "status": "MD",
+        "statement": "For a=h(lambda), both generator terms acquire d lambda/d a and the two-parameter comparison uses inverse-label differences; the same represented family is retained.",
+        "paper_location": "Methods eq:v9c-meth-relabel-generator"
+      },
+      {
+        "claim": "convex_potential_comparison_arrow",
+        "status": "MD",
+        "statement": "The scalar comparison conjugates to a composing convex-potential arrow for lambda_1>0; the convex potential at lambda=0 alone loses the input potential.",
+        "paper_location": "Methods eq:v9c-meth-convex-arrow"
+      },
+      {
+        "claim": "reference_density_Q_transport",
+        "status": "MD",
+        "statement": "Q_(2<-1)=T_2^(-1) composed with T_1 pushes rho_1 dx to rho_2 dx and satisfies the cocycle through the common reference measure; no physical-equivalence claim follows.",
+        "paper_location": "Methods prop:v9c-meth-density-transport; eq:v9c-meth-density-arrow"
+      },
+      {
+        "claim": "reference_density_transport_velocity",
+        "status": "MD",
+        "statement": "b=-grad Phi-lambda nu H^(-1) grad Delta Phi gives the exact determinant-density continuity identity for the smooth positive-regularization family.",
+        "paper_location": "Methods eq:v9c-meth-density-velocity; companion eq:v9c-cmp-density-transport"
+      },
+      {
+        "claim": "burgers_determinant_mass_defect",
+        "status": "MD",
+        "statement": "Using v=-grad Phi instead leaves lambda nu div(cof(H) grad Delta Phi); it reduces to nu rho_xx in one dimension, not generally scalar diffusion in higher dimensions.",
+        "paper_location": "Methods eq:v9c-meth-burgers-mass-defect"
+      },
+      {
+        "claim": "sharp_first_global_maximizer_limit",
+        "status": "MD",
+        "statement": "For a continuous periodic input with maximum M and periodic maximizer set A, the centered sharp potential tends locally uniformly to |x|^2/2-dist(x,A)^2/2.",
+        "paper_location": "Methods eq:v9c-sharp-maximizers"
+      },
+      {
+        "claim": "noncommuting_selector_regularization_limits",
+        "status": "MD",
+        "statement": "Exact cosine examples give uniform mass when the large-selector limit is taken first and singular mass when regularization is removed first; noncommutation is not universal.",
+        "paper_location": "Methods eq:v9c-noncommuting-limits"
+      },
+      {
+        "claim": "source_degeneracy_sharp_measure_examples",
+        "status": "MD",
+        "statement": "Separable cosine inputs give exact sheet, filament or nodal sharp-first measures according to the number of active coordinates; a constant input has commuting uniform limits.",
+        "paper_location": "Methods eq:v9c-degenerate-maximizer-example"
+      }
+    ],
+    "current_open_conditions": [
+      {
+        "claim": "gate_0R_U_candidate",
+        "status": "MAP/OQ",
+        "statement": "A frozen pullback of the existing source potential U with declared sign, scale and additive gauge defines a candidate scalar assignment; it has not been selected and executed for the Fourier datum.",
+        "paper_location": "Methods eq:v9c-U-candidate; Gate 0 convex-source registration"
+      },
+      {
+        "claim": "gate_0R_source_registration",
+        "status": "OQ",
+        "statement": "The fixed assignment [Phi_0]=R_m0[Xi] requires source inputs, pullback, units, transformation and boundary rules independent of selector and map regularization; naming the assignment does not execute it.",
+        "paper_location": "Methods eq:v9c-source-reduction; Gate 0 convex-source registration"
+      },
+      {
+        "claim": "viscosity_removal_numerical_study",
+        "status": "OQ",
+        "statement": "The retained computation fixes nu=0.095; spatial refinement is not a nu-to-zero experiment. Registered observables need a declared convergence topology and resolved or justified joint limit.",
+        "paper_location": "Methods selector-and-regularization scope; companion regularization discussion"
+      },
+      {
+        "claim": "full_gate_F1_physical_transfer",
+        "status": "OQ",
+        "statement": "Exact scalar and reference-mass comparisons do not supply admissible physical-equivalence maps, boundary pairing or transport of all reciprocal and gravitational fields.",
+        "paper_location": "Methods Gate F1; companion current closure ledger"
+      }
+    ],
+    "scalar_comparison": {
+      "status": "MD",
+      "definition": "C_delta^nu[u] = 2 nu log(H_(nu delta) exp(u/(2 nu)))",
+      "composition": "C_delta2^nu composed with C_delta1^nu = C_(delta1+delta2)^nu",
+      "generator": "L_nu[u] = nu Delta u + |grad u|^2/2",
+      "relabeling": "For a=h(lambda), the generator is multiplied by d lambda/d a; comparison increments use h^(-1)(a2)-h^(-1)(a1).",
+      "scope": "Fixed positive nu, forward ordered scalar family; not a groupoid of physically equivalent selectors."
+    },
+    "density_transport": {
+      "status": "MD",
+      "Q": "Q_(lambda2<-lambda1) = T_lambda2^(-1) composed with T_lambda1",
+      "pushforward": "Q_* (rho_lambda1 dx) = rho_lambda2 dx",
+      "comparison_velocity": "b = -grad Phi - lambda nu H^(-1) grad Delta Phi",
+      "continuity": "partial_lambda rho + div(rho b) = 0",
+      "burgers_velocity_defect": "partial_lambda rho + div(rho (-grad Phi)) = lambda nu div(cof(H) grad Delta Phi)",
+      "scope": "Exact reference-mass identification for smooth positive-regularization torus diffeomorphisms; not transport of all physical fields."
+    },
+    "sharp_first_limits": {
+      "status": "MD",
+      "centered_potential_limit": "phi_lambda-lambda M -> |x|^2/2-dist(x,A)^2/2 locally uniformly, A the full periodic global-maximizer set.",
+      "noncommuting_example": "For Phi0=cos(2 pi q/L): lambda-to-infinity first then nu-to-zero gives dx; nu-to-zero first then lambda-to-infinity gives L delta_(L/2) per period.",
+      "degenerate_examples": "Separable sums in m coordinates yield L^m delta_(L/2,...,L/2) tensor uniform measure in the other coordinates.",
+      "qualification": "Exact bounded-periodic examples; noncommutation is not universal and no numerical sharp-limit study was executed."
+    },
+    "arithmetic_scope": {
+      "companion_context_relocated": true,
+      "companion_appendix_A_relocated": true,
+      "verbatim_source_preservation": true,
+      "supplement_pages": 9,
+      "supplement_entrypoint": "reciprocal_fractal_foam_arithmetic_supplement.tex",
+      "supplement_source_fragments": [
+        "supplementary_arithmetic_context.tex",
+        "supplementary_arithmetic_appendix_A.tex"
+      ],
+      "supplement_location": "reciprocal-foam companion package",
+      "methods_appendix_E_unchanged": true,
+      "historical_arithmetic_statuses_unchanged": true
+    },
+    "source_publications": {
+      "directory": "reference_papers",
+      "publication_count": 3,
+      "bibliography": "references.bib",
+      "source_register": "reference_papers/reference_inventory.json",
+      "contents": "Verified publication details and public source links; full external publication PDFs are not part of the Overleaf compilation.",
+      "external_publication_pdfs_in_overleaf_compilation": false,
+      "scope_notice": "reference_papers/README.txt",
+      "manuscript_license_relicenses_linked_publications": false
+    },
+    "preservation": {
+      "pre_review_snapshot": "baseline/v9b_before_review/",
+      "historical_ledger_rows_preserved_in_original_order": 56,
+      "current_rows_appended": 16
+    }
+  },
+  "v9b_sign_revision": {
+    "release": "V9-B revised",
+    "version": "9.0.2-predeposit",
+    "revision_date": "2026-11-28",
+    "prior_version": "9.0.1-predeposit",
+    "prior_top_level_scope": "Exact conditional continuum geometry, scalar comparisons, reference-mass transport and sharp-limit examples, with unchanged earlier finite two-dimensional numerical records; V9-B revised adds no numerical execution. Source registration, viscosity-removal computation and full physically registered transfer remain open.",
+    "new_numerical_execution": false,
+    "new_physical_experiment": false,
+    "numerical_code_changed": false,
+    "numerical_data_changed": false,
+    "numerical_figures_changed": false,
+    "inherited_blocks_scope": "All earlier numerical/history blocks, including v9b_revised_review at version9.0.1-predeposit, are preserved unchanged. Its free-sign and active-verbatim-wording descriptions are historical; the current correction is stated here.",
+    "gravitational_candidate": {
+      "required_sign": -1,
+      "field_convention": "-div(mu grad U) = positive source; Phi_N=-U",
+      "candidate": "Phi_0^(U) = -(J_0^* U_Xi - reference_mean(J_0^* U_Xi))/U_* with U_*>0",
+      "gate_0_role": "Check the required sign instead of choosing it; register the admissible pullback, positive scale, units, additive gauge, transformation and boundary rules.",
+      "source_assignment_executed": false,
+      "coupled_source_solution_executed": false,
+      "scope": "Fixes the orientation of this gravitational candidate. It does not select or execute the full source reduction or supply a coupled field solution."
+    },
+    "small_selector_sign_test": {
+      "status": "MD",
+      "identity": "d rho_(lambda,nu)/d lambda at lambda=0 = Delta Phi_0",
+      "hypotheses": "Frozen smooth periodic input, fixed positive nu; the gravitational sign comparison additionally uses a registered Euclidean chart and units, constant mu>0, and the compatible density-contrast field equation.",
+      "conclusion": "The negative U sign gives the response consistent with the registered source contrast.",
+      "new_numerical_execution": false,
+      "qualification": "This is a local sign test. It does not establish nonlinear source equilibrium or place every finite-selector mass feature at an original potential minimum."
+    },
+    "supplement_structure": {
+      "sections": [
+        "S1: scope",
+        "S2: primitive-scale context",
+        "S3: scale-transform context",
+        "SA: arithmetic appendix"
+      ],
+      "entrypoint": "reciprocal_fractal_foam_arithmetic_supplement.tex",
+      "source_fragments": [
+        "supplementary_arithmetic_context.tex",
+        "supplementary_arithmetic_appendix_A.tex"
+      ],
+      "companion_bibliographic_citation_added": true,
+      "local_context_references": true,
+      "stale_chronological_new_wording_removed": true,
+      "mathematical_content_preserved": true,
+      "original_labels_preserved": true,
+      "active_wording_verbatim": false,
+      "prior_wording_preserved_in_comments_and_baseline": true,
+      "methods_appendix_E_unchanged": true,
+      "page_and_reference_counts": "Use the final current-version build record; inherited nine-page/eleven-reference figures describe the preceding supplement."
+    },
+    "current_open_conditions": [
+      "Full source assignment, admissible pullback and positive normalization scale",
+      "Coupled source equilibrium and gravitational boundary-value solution",
+      "Numerical viscosity removal and registered convergence protocol",
+      "Full Gate F1 physical transfer and the existing mechanical and arithmetic closure conditions"
+    ],
+    "preservation": {
+      "immediate_baseline": "baseline/v9b_before_sign_fix/",
+      "historical_ledger_rows_preserved_in_original_order": 72,
+      "current_rows_appended": 4
+    }
+  }
+}

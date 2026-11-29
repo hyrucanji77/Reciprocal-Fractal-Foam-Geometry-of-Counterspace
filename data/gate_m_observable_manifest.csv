@@ -1,0 +1,11 @@
+stage,observable,status,predeclared_tolerance,notes
+M0,lens_radius_vs_mass,external_benchmark,,approximately mass-independent in reported regime
+M0,static_profile_depth,external_benchmark,,use measured surface tension and film thickness
+M1,harmonic_stiffness,external_benchmark,,boundary and anisotropy must be declared
+M2,pair_force_exponent,external_benchmark,,target exponent -1 over preregistered separation range
+M2,barycentre_trajectory,external_benchmark,,propagate mass uncertainty
+M3,tidal_asymmetry,held_out,,evaluate across mass ratios
+M4,beta0_transition,held_out,,2 to 1 with frozen segmentation
+M4,neck_radius,held_out,,define threshold and persistence rule
+M4,mass_or_area_balance,held_out,,account for drainage/evaporation if measured
+M5,cross_condition_transfer,held_out,,no target-specific retuning

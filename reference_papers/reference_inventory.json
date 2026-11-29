@@ -1,0 +1,32 @@
+{
+  "scope": "Verified bibliographic source register. External publication PDFs were consulted during verification and are not distributed in this package.",
+  "sources": [
+    {
+      "bib_key": "V9Gurbatov1989",
+      "title": "The large-scale structure of the Universe in the frame of the model equation of non-linear diffusion",
+      "doi_url": "https://doi.org/10.1093/mnras/236.2.385",
+      "public_source_url": "https://adsabs.harvard.edu/pdf/1989MNRAS.236..385G",
+      "consulted_copy_sha256": "1504e7bf08f2156a9e6cf7dd0b75e8e72b24ab56a687200cc681999c139b6ab0",
+      "consulted_copy_bytes": 1256332,
+      "included_in_package": false
+    },
+    {
+      "bib_key": "V9Hidding2012",
+      "title": "Adhesion and the Geometry of the Cosmic Web",
+      "doi_url": "https://doi.org/10.1142/9789814623995_0380",
+      "public_source_url": "https://arxiv.org/abs/1211.5385",
+      "consulted_copy_sha256": "f95543435a13c15250fe639196b70c691021c221e971a0ab1f0496219bb5279f",
+      "consulted_copy_bytes": 2571350,
+      "included_in_package": false
+    },
+    {
+      "bib_key": "V9Vergassola1994",
+      "title": "Burgers’ equation, Devil’s staircases and the mass distribution for large-scale structures",
+      "doi_url": null,
+      "public_source_url": "https://adsabs.harvard.edu/pdf/1994A%26A...289..325V",
+      "consulted_copy_sha256": "dfa85f017d61b9c3a0d9d27d92e122f51cfecd13dbbc78ce1287c6c2810e91bd",
+      "consulted_copy_bytes": 1115959,
+      "included_in_package": false
+    }
+  ]
+}

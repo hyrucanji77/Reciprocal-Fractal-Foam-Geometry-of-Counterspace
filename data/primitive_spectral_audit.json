@@ -1,0 +1,272 @@
+{
+  "algebra": {
+    "full_normalized_pencil": "-(2*z**3 - 13*z**2 + 25*z - 13)/13",
+    "mellin_gaussian": "sqrt(pi)*exp((s - 1/2)**2/4)",
+    "primitive_necklace_counts_through_8": {
+      "1": 0,
+      "2": 3,
+      "3": 2,
+      "4": 3,
+      "5": 6,
+      "6": 9,
+      "7": 18,
+      "8": 30
+    },
+    "schur_function": "-(2*z**3 - 13*z**2 + 25*z - 13)/(2*z**2 - 9*z + 8)",
+    "triangle_determinant": "-z**3/12 - 61*z**2/144 + 1"
+  },
+  "checks": {
+    "acyclic_determinant_one": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "acyclic_nilpotence": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "affine_skew_16_cell_cochain_stiffness_identity": {
+      "error": 5.551115123125783e-17,
+      "kind": "finite_precision",
+      "passed": true,
+      "tolerance": 2e-11
+    },
+    "affine_skew_16_cell_derivative_tail_bound": {
+      "error": 0.0,
+      "kind": "finite_precision",
+      "passed": true,
+      "tolerance": 2e-13
+    },
+    "affine_skew_16_cell_flux_conservation": {
+      "error": 5.204170427930421e-17,
+      "kind": "finite_precision",
+      "passed": true,
+      "tolerance": 2e-11
+    },
+    "affine_skew_16_cell_logdet_tail_bound": {
+      "error": 0.0,
+      "kind": "finite_precision",
+      "passed": true,
+      "tolerance": 2e-13
+    },
+    "affine_skew_16_cell_pencil_determinant": {
+      "error": 3.552713678800501e-15,
+      "kind": "finite_precision",
+      "passed": true,
+      "tolerance": 1e-09
+    },
+    "affine_skew_16_cell_phase_gauge_invariance": {
+      "error": 1.6865245536201475e-21,
+      "kind": "finite_precision",
+      "passed": true,
+      "tolerance": 2e-11
+    },
+    "affine_skew_16_cell_zero_parameter_normalization": {
+      "error": 1.1102230246251565e-16,
+      "kind": "finite_precision",
+      "passed": true,
+      "tolerance": 2e-11
+    },
+    "gauge_similarity_determinant": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "logarithmic_residue_1": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "logarithmic_residue_2": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "logarithmic_residue_3": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "logarithmic_residue_5": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "logdet_trace_series_order_8": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "mellin_gaussian_reflection": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "mellin_half_density_involution": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "normalized_pencil_at_zero": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "pole_zero_cancellation_1": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "pole_zero_cancellation_2": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "pole_zero_cancellation_3": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "pole_zero_cancellation_5": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "prime_valuation_independence": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "primitive_trace_coefficient_1": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "primitive_trace_coefficient_2": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "primitive_trace_coefficient_3": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "primitive_trace_coefficient_4": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "primitive_trace_coefficient_5": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "primitive_trace_coefficient_6": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "primitive_trace_coefficient_7": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "primitive_trace_coefficient_8": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "regular_16_cell_cochain_stiffness_identity": {
+      "error": 0.0,
+      "kind": "finite_precision",
+      "passed": true,
+      "tolerance": 2e-11
+    },
+    "regular_16_cell_derivative_tail_bound": {
+      "error": 0.0,
+      "kind": "finite_precision",
+      "passed": true,
+      "tolerance": 2e-13
+    },
+    "regular_16_cell_flux_conservation": {
+      "error": 2.7755575615628914e-17,
+      "kind": "finite_precision",
+      "passed": true,
+      "tolerance": 2e-11
+    },
+    "regular_16_cell_logdet_tail_bound": {
+      "error": 0.0,
+      "kind": "finite_precision",
+      "passed": true,
+      "tolerance": 2e-13
+    },
+    "regular_16_cell_pencil_determinant": {
+      "error": 8.526512829121202e-14,
+      "kind": "finite_precision",
+      "passed": true,
+      "tolerance": 1e-09
+    },
+    "regular_16_cell_phase_gauge_invariance": {
+      "error": 1.0710420334870118e-19,
+      "kind": "finite_precision",
+      "passed": true,
+      "tolerance": 2e-11
+    },
+    "regular_16_cell_zero_parameter_normalization": {
+      "error": 3.3306690738754696e-16,
+      "kind": "finite_precision",
+      "passed": true,
+      "tolerance": 2e-11
+    },
+    "schur_cancellation_denominator": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "schur_full_pencil": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "schur_static_not_full": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "triangle_determinant": {
+      "kind": "exact_symbolic",
+      "passed": true
+    },
+    "triangle_holonomy_telescope": {
+      "kind": "exact_symbolic",
+      "passed": true
+    }
+  },
+  "environment": {
+    "mpmath": "1.3.0",
+    "numpy": "2.3.5",
+    "python": "3.13.5",
+    "sympy": "1.14.0"
+  },
+  "exact_count": 29,
+  "meshes": {
+    "affine_skew_16_cell": {
+      "arithmetic_target_at_s_2": 0.06906623153000067,
+      "derivative_bound": 6.844504031991844e-13,
+      "derivative_error": 7.520199740707056e-14,
+      "edges": 32,
+      "kappa": 1,
+      "log_Z": 0.007403712511660242,
+      "log_series_bound": 5.074414811757381e-14,
+      "log_series_error": 5.734128449841336e-15,
+      "min_C_eigenvalue": 0.06910109875989831,
+      "min_conductance": 0.023292624816720096,
+      "minus_log_derivative": 0.015012232569469658,
+      "norm_T": 0.09687640183302554,
+      "primitive_log_series": 0.007403712511654508,
+      "response_prime_trace_at_s_2": 3.564575095904568,
+      "sigma": 2,
+      "trace_residual": 3.495508864374567,
+      "truncation_order": 12,
+      "vertices": 9
+    },
+    "regular_16_cell": {
+      "arithmetic_target_at_s_2": 0.06906623153000067,
+      "derivative_bound": 2.6902073329868663e-13,
+      "derivative_error": 2.969152701481903e-14,
+      "edges": 32,
+      "kappa": 1,
+      "log_Z": 0.006197911732516459,
+      "log_series_bound": 1.9088884696018237e-14,
+      "log_series_error": 2.284630817861455e-15,
+      "min_C_eigenvalue": 0.07372352573146866,
+      "min_conductance": 0.033333333333333326,
+      "minus_log_derivative": 0.013169766595180165,
+      "norm_T": 0.08991097627987686,
+      "primitive_log_series": 0.006197911732514175,
+      "response_prime_trace_at_s_2": 3.5770104449349733,
+      "sigma": 2,
+      "trace_residual": 3.5079442134049725,
+      "truncation_order": 12,
+      "vertices": 9
+    }
+  },
+  "numerical_count": 14,
+  "scope": "Finite manufactured identities and regular source-mesh reductions; no continuum or arithmetic-identity certificate.",
+  "script_sha256": "c9a9e125cf6ba7b85adb4c738faa754a0a068fbe113e2e93b4ff786445bd9281"
+}

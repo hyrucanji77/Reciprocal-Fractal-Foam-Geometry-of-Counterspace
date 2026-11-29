@@ -1,0 +1,24 @@
+# Manuscript sources and source-bearing bundles are not published in this repository.
+*.[tT][eE][xX]
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+# Python environments and caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+# Build and editor products
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+.DS_Store

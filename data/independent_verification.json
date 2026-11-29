@@ -1,0 +1,154 @@
+{
+  "runtime": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "regimes": {
+    "micro": {
+      "lambda": 0.045,
+      "min_rho": 0.0021006617880313743,
+      "max_rho": 23.127218879225758,
+      "min_eig": 0.03729400403772684,
+      "mean_rho": 1.0000001998749832,
+      "positive_kernel": {
+        "min_rho": 0.0020995041124010363,
+        "max_rho": 23.144175531752555,
+        "min_eig": 0.03735298435995491,
+        "mean_rho": 1.0000000528681534,
+        "max_abs_rho_difference": 0.37124661423708716,
+        "rms_rho_difference": 0.007267814389525888,
+        "max_abs_phi_difference": 2.633129371432119e-06
+      },
+      "aqual_surrogate": {
+        "min_gbar_over_astar": 2.2885574215856366,
+        "max_gbar_over_astar": 40.0,
+        "algebraic_relative_residual": 2.013451988998736e-16,
+        "outer_log_slope_v": 0.45907495352465194,
+        "outer_log_slope_v_newton": 0.4537842577732121,
+        "r_first": 0.040043812290735566,
+        "r_last": 1.1553288256924985
+      },
+      "topology": {
+        "proxy_genus_peak": 3.9515261620511732,
+        "peak_threshold": -0.6111111111111112,
+        "peak_Euler_integer": -156
+      },
+      "equivariance": {
+        "quarter_rotation_rms_rho": 6.822353610275884e-05,
+        "integer_translation_rms_rho": 7.63759114215559e-05
+      }
+    },
+    "meso": {
+      "lambda": 0.16,
+      "min_rho": 0.0003901296551198907,
+      "max_rho": 22.663253933632696,
+      "min_eig": 0.016965406945042193,
+      "mean_rho": 1.0000000000311273,
+      "positive_kernel": {
+        "min_rho": 0.00039012967346612495,
+        "max_rho": 22.66324142333298,
+        "min_eig": 0.01696610191466203,
+        "mean_rho": 0.9999999999420565,
+        "max_abs_rho_difference": 0.0035804671620756068,
+        "rms_rho_difference": 7.164595284536523e-05,
+        "max_abs_phi_difference": 9.163483305485443e-09
+      },
+      "aqual_surrogate": {
+        "min_gbar_over_astar": 1.0684257783631463,
+        "max_gbar_over_astar": 40.36763291742475,
+        "algebraic_relative_residual": 4.0262967940928863e-16,
+        "outer_log_slope_v": 0.1184363263407939,
+        "outer_log_slope_v_newton": 0.018206620718993,
+        "r_first": 0.040043812290735566,
+        "r_last": 1.1553288256924985
+      },
+      "topology": {
+        "proxy_genus_peak": 1.190523907797469,
+        "peak_threshold": -0.5,
+        "peak_Euler_integer": -47
+      },
+      "equivariance": {
+        "quarter_rotation_rms_rho": 8.762470943351027e-07,
+        "integer_translation_rms_rho": 8.04744201323608e-07
+      }
+    },
+    "macro": {
+      "lambda": 0.45,
+      "min_rho": 0.0004339853400738618,
+      "max_rho": 30.98564027235537,
+      "min_eig": 0.011148977662865184,
+      "mean_rho": 1.0,
+      "positive_kernel": {
+        "min_rho": 0.0004339853764455268,
+        "max_rho": 30.98564035072325,
+        "min_eig": 0.011148972053749227,
+        "mean_rho": 0.9999999999999988,
+        "max_abs_rho_difference": 1.7702284003107138e-06,
+        "rms_rho_difference": 5.090137884114763e-08,
+        "max_abs_phi_difference": 1.0373035763677763e-10
+      },
+      "aqual_surrogate": {
+        "min_gbar_over_astar": 1.61664170464252,
+        "max_gbar_over_astar": 43.80386849505423,
+        "algebraic_relative_residual": 2.3523088457335875e-16,
+        "outer_log_slope_v": -0.04358149351372913,
+        "outer_log_slope_v_newton": -0.1169104008625917,
+        "r_first": 0.040043812290735566,
+        "r_last": 1.1553288256924985
+      },
+      "topology": {
+        "proxy_genus_peak": 0.3039635509270133,
+        "peak_threshold": -0.7222222222222223,
+        "peak_Euler_integer": -12
+      },
+      "equivariance": {
+        "quarter_rotation_rms_rho": 5.04685448385093e-08,
+        "integer_translation_rms_rho": 4.423222385636427e-08
+      }
+    }
+  },
+  "source": {
+    "phi_min": -3.7010920513195087,
+    "phi_max": 4.016133366321279,
+    "psi0_min": 2.2923002549803235e-18,
+    "psi0_max": 1.0,
+    "std": 0.9999999999999999,
+    "mean": 0.0,
+    "spectral_exponent": 2.1,
+    "cutoff_max": 85.33333333333333,
+    "gaussian_cutoff_scale": 32.0
+  },
+  "topology_controls": {
+    "empty": {
+      "Euler": 0.0,
+      "perimeter": 0.0,
+      "area": 0.0
+    },
+    "full": {
+      "Euler": 0.0,
+      "perimeter": 0.0,
+      "area": 64.0
+    },
+    "one": {
+      "Euler": 1.0,
+      "perimeter": 4.0,
+      "area": 1.0
+    },
+    "ring": {
+      "Euler": 0.0,
+      "perimeter": 16.0,
+      "area": 8.0
+    },
+    "diagonal": {
+      "Euler": 2.0,
+      "perimeter": 8.0,
+      "area": 2.0
+    },
+    "wrapping_strip": {
+      "Euler": 0.0,
+      "perimeter": 16.0,
+      "area": 8.0
+    }
+  }
+}

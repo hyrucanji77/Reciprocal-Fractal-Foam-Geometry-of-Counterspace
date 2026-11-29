@@ -1,0 +1,62 @@
+{
+  "title": "Conservative Discrete Source-to-Readout Maps in Four Dimensions: Accountability Conditions, Median-Dual Geometry, Convex-Hull Cellular Readouts, Singular-Orbit Topology, and Boundary Completion, with a TCGS–SEQUENTION Application",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "Conservative four-dimensional source-to-readout maps are developed through orientation, median-dual geometry, boundary completion, compatible chains and cochains, and selector-indexed registration. The conditional scalar sector establishes covariance and strict-convexity identities, reference-mass conservation, exact comparison semigroups, corrected density transport, and sharp-first limits. Power-cell closure and positive remapping are distinguished from the source median dual. The U-based source candidate has required sign s_U=-1, with its density-sign check restricted to the registered Euclidean constant-positive-mu contrast problem. Production source registration, a common nonlinear gravitational solve, full boundary and mechanical closure, viscosity removal and physical transfer remain open. The retained two-dimensional numerical records were not rerun for version 9.0.2-predeposit. The repository contains compiled manuscripts and reproducibility material; manuscript LaTeX sources are excluded. CC BY 4.0 applies to the authored supporting material. Cited third-party publications retain their own rights.",
+  "creators": [
+    {
+      "name": "Arellano-Peña, Henry",
+      "affiliation": "NUEVO ESTANDAR BIOTROPICAL NEBIOT, Colombia"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "TCGS-SEQUENTION",
+    "4D-Counterduction",
+    "source-to-readout map",
+    "median-dual geometry",
+    "directed hyperarea",
+    "singular-orbit topology",
+    "domain merger",
+    "liquid lenses",
+    "conservative discretization",
+    "falsification",
+    "primitive-scale readout",
+    "spectral divisor",
+    "Riemann zeta function",
+    "convex conjugation",
+    "Hopf–Cole regularization",
+    "Monge–Ampère measure",
+    "power diagram",
+    "regular subdivision",
+    "reference-mass conservation",
+    "selector family",
+    "Euler-characteristic density",
+    "reproducible two-dimensional calculation",
+    "scalar comparison semigroup",
+    "reference-mass transport",
+    "selector relabeling",
+    "noncommuting limits",
+    "source registration"
+  ],
+  "version": "9.0.2-predeposit",
+  "publication_date": "2026-11-28",
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.1093/pnasnexus/pgag079",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.19039715",
+      "relation": "references",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://github.com/hyrucanji77/Reciprocal-Fractal-Foam-Geometry-of-Counterspace",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    }
+  ]
+}

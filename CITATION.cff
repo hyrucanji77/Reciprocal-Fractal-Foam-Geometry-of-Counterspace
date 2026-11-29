@@ -1,0 +1,70 @@
+cff-version: 1.2.0
+message: Please cite the relevant manuscript and this repository. This revision is a preprint; no DOI
+  has been assigned to it.
+title: 'Reciprocal Fractal-Foam Geometry of Counterspace: Core Geometry, Conservative Discretization,
+  Domain-Merger Benchmark, and Falsification Guide — Convex-Hull and Hopf–Cole Shadow Readouts'
+type: software
+version: 9.0.2-predeposit
+date-released: 2026-11-28
+authors:
+- family-names: Arellano-Peña
+  given-names: Henry
+  email: harellano@unal.edu.co
+license: CC-BY-4.0
+abstract: Research papers and reproducible numerical examples for reciprocal fractal-foam geometry and
+  conservative source-to-readout maps within TCGS–SEQUENTION. For a prescribed smooth periodic scalar
+  input, the Hopf–Cole construction establishes strict convexity, exact reference-mass conservation, scalar
+  comparison semigroups and corrected density transport. Finite weighted-site constructions supply power
+  diagrams, and sharp-first limits distinguish the possible order of limits. The U-based source candidate
+  has the required sign s_U=-1. Its local density-response check assumes a registered Euclidean chart
+  and constant positive mu. Source registration, a common nonlinear gravitational solve, numerical viscosity
+  removal and physical transfer remain open. The two-dimensional V9-B numerical results and figures are
+  retained unchanged; no numerical experiment was rerun for version 9.0.2-predeposit. The standalone arithmetic
+  supplement distinguishes finite algebraic checks from open continuum and source-selection questions.
+  The repository distributes compiled papers, code, data, figures and bibliography records; manuscript
+  LaTeX sources are excluded.
+keywords:
+- TCGS-SEQUENTION
+- 4D-Counterduction
+- reciprocal foam
+- closed two-form
+- domain-interface universality
+- liquid lenses
+- domain merger
+- median-dual geometry
+- singular boundary
+- falsification
+- primitive-scale readout
+- spectral divisor
+- Riemann zeta function
+- convex conjugation
+- Hopf–Cole regularization
+- Monge–Ampère measure
+- power diagram
+- regular subdivision
+- reference-mass conservation
+- selector family
+- Euler-characteristic density
+- reproducible two-dimensional calculation
+- scalar comparison semigroup
+- reference-mass transport
+- selector relabeling
+- noncommuting limits
+- source registration
+preferred-citation:
+  type: article
+  status: preprint
+  title: 'Reciprocal Fractal-Foam Geometry of Counterspace: Core Geometry, Conservative Discretization,
+    Domain-Merger Benchmark, and Falsification Guide — Convex-Hull and Hopf–Cole Shadow Readouts'
+  authors:
+  - family-names: Arellano-Peña
+    given-names: Henry
+    email: harellano@unal.edu.co
+  year: 2026
+  month: 11
+  version: V9-B revised
+  notes: 'V9-B revised, 28 November 2026; repository version 9.0.2-predeposit. No DOI assigned to this
+    revision. The numerical results retain the earlier V9-B execution. Bibliography: references/reciprocal_fractal_foam_core_companion_FINAL_AMENDED_V9B_references.bib.'
+  url: https://github.com/hyrucanji77/Reciprocal-Fractal-Foam-Geometry-of-Counterspace/blob/main/papers/reciprocal_fractal_foam_core_companion_FINAL_AMENDED_V9B.pdf
+repository-code: https://github.com/hyrucanji77/Reciprocal-Fractal-Foam-Geometry-of-Counterspace
+url: https://github.com/hyrucanji77/Reciprocal-Fractal-Foam-Geometry-of-Counterspace

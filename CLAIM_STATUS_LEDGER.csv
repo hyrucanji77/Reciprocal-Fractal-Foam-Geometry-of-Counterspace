@@ -1,0 +1,77 @@
+claim,status,basis_or_requirement,paper_status,paper_location
+global_reciprocal_two_form,MAP_OQ,Non-exact sector conditional on Gate-T topology,MAP_OQ,Existing paper scope
+gate_A_geometry_preflight,NR_PASS,Regular and affine-skew four-balls close at roundoff with the published n_B/4 rule,NR,Existing paper scope
+obsolete_nB_over_5,REJ,Deliberate negative control leaves 6.16%-6.70% closure defect,REJ,Existing paper scope
+hessian_curvature_estimator,NR_PASS,Manufactured-circle relative RMSE decreases from 4.18e-4 to 2.22e-5,NR,Existing paper scope
+historical_R2_0_0067,REJ,Withdrawn because generated with an unverified curvature operator,REJ,Existing paper scope
+corrected_proxy_covariance,NR_MAP_ONLY,Stable positive covariance; standardized proxy is not total traction,NR/MAP,Existing paper scope
+liquid_lens_external_mechanics,ER,PNAS Nexus experiment supports the declared Shadow-level comparison class,ER,Existing paper scope
+liquid_lens_short_range_merger_law,OQ,External paper observes merger but leaves detailed neck and final-shape prediction open,OQ,Existing paper scope
+gate_M_domain_merger,OQ,M0-M5 protocol specified; no reciprocal-foam fit to the external Zenodo data has been executed,OQ,Existing paper scope
+shared_boundary_functional,OQ,Exact variational channel definitions stated; common functional not yet derived,OQ,Existing paper scope
+MOTS_sector,OQ,"Requires Lorentzian carrier, trapped surface, and independently justified exterior",OQ,Existing paper scope
+held_out_transfer,OQ,No frozen cross-carrier physical discriminator yet,OQ,Existing paper scope
+TCGS_physical_discriminator,UNARMED,No TCGS-conditioned physical sector established,OQ,Existing paper scope
+primitive_scale_transfer,MAP,Declared source-dependent lengths amplitudes and parallel transport,MAP,Existing paper scope
+finite_rational_scale_rank,PROVED,Exact prime-power registration excluded under stated measure hypotheses,MD,Existing paper scope
+primitive_spectral_finite_audit,NR_PASS,29 exact symbolic and 14 numerical checks,NR,Existing paper scope
+arithmetic_identity,OQ,Completed infinite-dimensional source identity is not constructed,OQ,Existing paper scope
+gate_Z,PARTIAL,Z0 algebra and manufactured Z1 conformance only; source Z2 and limiting arithmetic Z3 remain open,NR/OQ,Existing paper scope
+interface_Hodge_constraint,CORRECTED,Closed tangential readout is coclosed; gradient channel is normal or boundary-driven,MD,Existing paper scope
+reciprocal_stress_normalization,CORRECTED,Form norm fixes the stress trace coefficient to one half,MD,Existing paper scope
+common_network_factorization,PROVED_FINITE,Rational resolvent transfer is not the original exponential length transfer,MD,Existing paper scope
+recipe_conformance_fixture,MANUFACTURED_PASS,41 exact symbolic and 32 floating-point checks; no source solution,NR,Existing paper scope
+arithmetic_one_point_residual,SMOKE_ONLY,Depends on free leakage and scale; no source-discriminating force,NR,Existing paper scope
+closed_interface_coclosure,MD,Closed reciprocal pullback gives a coclosed tangential readout; exact component zero on a smooth closed interface.,MD,Section 12 / foam Section 4
+junction_boundary_registration,MAP/OQ,Gate 0 freezes patch and matching data; Gate B tests compatibility; actual production problem remains open.,MAP/OQ,Gates 0 and B
+stress_from_single_form_norm,MD,The declared metric variation gives the reciprocal stress with the form-norm trace coefficient one half.,MD,Equation (122) / foam (20)
+primitive_determinant_expansion,MD/CR,Proved classical determinant and closed-walk expansion under the absolute majorant.,MD/CR,Proposition E.1
+abstract_completion_RH_equivalence,MD/CR,Abstract positive trace-class existence is equivalent to RH; source selection is additional.,MD/CR,Proposition E.3 and its converse paragraph
+rational_exponential_continuum_identity,OQ,No continuum identification between the two transfers follows from their separate finite formulas.,OQ,Proposition E.4 scope
+median_facets_are_not_foam_walls,REJ,Manufactured surface data on a discretization are not an identification with phase-field walls.,REJ,Z1 recipe fixture
+reported_Z1_values,NR,"Full printed Table E.2, raw JSON, CSV, and reporting checker; no interval or source certificate.",NR,Table E.2
+gate_Z2_source_derivation,OQ,Source functional must determine the scale/energy/holonomy/response data.,OQ,Gate Z2
+gate_Z3_exact_arithmetic,OQ,"Common embeddings, analytic limit and completed arithmetic identity remain unconstructed.",OQ,Gate Z3
+hopf_cole_covariance_identity,MD,Exact normalized universal-cover representation with epsilon=2 nu lambda; Hessian equals Cov(q)/epsilon.,MD,Convex-readout proposition; eq:hc-log-laplace and eq:hc-covariance
+hopf_cole_continuum_mass,MD,Strict convexity for a smooth periodic source and positive parameters; degree-one torus diffeomorphism conserves the chosen reference volume.,MD,prop:convex-conservation
+fixed_nu_selector_endpoints,MD,For fixed nu>0 the density tends uniformly to 1 as lambda tends to zero or infinity; no interchange with the sharp limit.,MD,Homogeneous/Uniform endpoint proposition
+power_regular_subdivision_duality,MD/ER,Exact finite-site power/regular-subdivision correspondence; weighted triangulation requires general position.,MD/ER,prop:power-duality
+finite_site_sharp_measure,MD,"Finite-site Alexandrov volume mass is nodal; the simplex/cell volume is the dual node weight, with declared boundary or periodic conventions.",MD,eq:sharp-ma-node-mass
+power_cell_conservation_geometry,MD,"Antisymmetric power-facet areas, closure and weighted cell-volume identity; median-dual formulas cannot be substituted unchanged.",MD,Conservative manuscript: prop:v9b-power-closure
+positive_same_dimension_scalar_remap,MD,Overlap matrices preserve nonnegative mass and constant densities on partitions of one registered carrier domain.,MD,Conservative manuscript: prop:v9b-positive-remap
+source_to_carrier_mass_registration,MAP/OQ,A nonnegative normalized kernel is a sufficient mathematical mass rule; its constitutive source derivation remains an input.,MAP/OQ,Conservative manuscript: eq:v9b-source-kernel
+algebraic_interior_flux_completion,MD,"A connected target graph admits a flux transfer for a column-conservative mass map; locality, refinement bounds and physical boundaries are additional requirements.",MD,Conservative manuscript: prop:v9b-flux-existence
+gate_C2_fixed_source_numerical_readout,NR,"Executed N=256 two-dimensional calculation at lambda=0.045,0.160,0.450 and nu=0.095; sampled Hessians and raw densities positive, largest mean residual approximately 2.0e-7.",NR,Gate-C2 section; convex_hull_shadow_foam_v9_results.json
+gate_C2_fixed_source_refinement,NR,"Same Fourier source evaluated at N=128,256,512 without source redraw or amplitude renormalization; resolved-grid positivity and numerical sensitivity reported without a certified convergence rate.",NR,data/refinement_v9.json
+gate_C2_independent_kernel_comparison,NR,Positive periodized Gaussian quadrature and analytic kernel derivatives compared with spectral log-potential derivatives; both are numerical evaluations.,NR,data/independent_verification.json and data/refinement_v9.json
+gate_C2_coarse_grid_failure,NR,Underresolved N=128 micro FFT has a negative sampled heat minimum near -8.64e-15 and is stopped; it is not a counterexample to continuum positivity.,NR,data/refinement_v9.json
+mass_residual_is_not_local_error_certificate,MD/NR,The periodic determinant identity does not require convexity; the Nyquist diagnostic changes pointwise density while yielding a unit numerical mean.,MD/NR,Gate-C2 conditioning discussion
+threshold_euler_density,NR,The legacy genus field means -chi/area of an occupied-vertex periodic cubical complex at specified standardized thresholds; it is not a foliation invariant.,NR,Euler diagnostic subsection; convex_hull_shadow_foam_v9_results.json
+radial_algebraic_response,NR,An imposed spherical algebraic relation uses a normalized two-dimensional enclosed-density surrogate; all sampled g_bar/a_star exceed 1.6 and no deep-regime test or AQUAL PDE solve is performed.,NR,Radial comparison subsection
+periodic_nonzero_mean_gravity_obstruction,MD,Periodic divergence integrates to zero; a positive mean source requires a density-contrast formulation or a nonperiodic boundary flux.,MD,Periodic gravitational compatibility condition
+display_blend_is_conservative_density,REJ,"The 0.65/0.35 weighted logarithmic image is a declared visualization, not a separately derived conservative density.",REJ,Figure panel (c) and caption
+varying_lambda_is_automatically_gauge_equivalent,REJ,Changing lambda changes the readout; gauge equivalence requires a specified comparison preserving the relevant observables.,REJ,Selector discussion
+asymptotic_fractal_spectrum,OQ,Finite-band multiscale input and three finite readouts do not establish an asymptotic fractal spectrum.,OQ,Cellular-result scope and gates
+power_wall_mechanical_registration,OQ,"Power geometry supplies candidate interfaces; registration with the retained phase-field stress, reciprocal traces and common boundary functional is not solved.",OQ,Mechanical registration and Gate C2
+full_four_dimensional_coupled_source_solution,OQ,"The executed calculation is two dimensional; source equilibrium, reciprocal fields, singular boundaries and gravitational coupling remain to be solved together.",OQ,Gate-C2 closure ledger
+empirical_gravitational_closure,OQ,No independently calibrated galaxy model or held-out empirical gravitational discriminator is supplied by the algebraic radial illustration.,OQ,Radial comparison and claim-closure ledger
+scalar_additive_input_gauge,MD,"Adding a constant to the prescribed scalar potential rescales the heat field and adds lambda times that constant to the convex potential; gradient, Hessian, density and power cells are unchanged.",MD,V9-B revised: eq:v9c-additive-input-gauge
+scalar_comparison_composition,MD,"At fixed nu>0 the forward Hopf-Cole comparison has identity and additive composition laws by the heat semigroup; this is an exact theoretical result, not a new numerical execution.",MD,Methods prop:v9c-meth-scalar-comparison; companion scalar-comparison subsection
+scalar_comparison_generator,MD,The Hopf-Cole gauge has generator nu Delta u + |grad u|^2/2; a subsequently imposed mean-zero gauge requires its stated constant correction.,MD,Methods eq:v9c-meth-hj-generator
+scalar_selector_relabeling,MD,"For a=h(lambda), both generator terms acquire d lambda/d a and the two-parameter comparison uses inverse-label differences; the same represented family is retained.",MD,Methods eq:v9c-meth-relabel-generator
+convex_potential_comparison_arrow,MD,The scalar comparison conjugates to a composing convex-potential arrow for lambda_1>0; the convex potential at lambda=0 alone loses the input potential.,MD,Methods eq:v9c-meth-convex-arrow
+reference_density_Q_transport,MD,Q_(2<-1)=T_2^(-1) composed with T_1 pushes rho_1 dx to rho_2 dx and satisfies the cocycle through the common reference measure; no physical-equivalence claim follows.,MD,Methods prop:v9c-meth-density-transport; eq:v9c-meth-density-arrow
+reference_density_transport_velocity,MD,b=-grad Phi-lambda nu H^(-1) grad Delta Phi gives the exact determinant-density continuity identity for the smooth positive-regularization family.,MD,Methods eq:v9c-meth-density-velocity; companion eq:v9c-cmp-density-transport
+burgers_determinant_mass_defect,MD,"Using v=-grad Phi instead leaves lambda nu div(cof(H) grad Delta Phi); it reduces to nu rho_xx in one dimension, not generally scalar diffusion in higher dimensions.",MD,Methods eq:v9c-meth-burgers-mass-defect
+sharp_first_global_maximizer_limit,MD,"For a continuous periodic input with maximum M and periodic maximizer set A, the centered sharp potential tends locally uniformly to |x|^2/2-dist(x,A)^2/2.",MD,Methods eq:v9c-sharp-maximizers
+noncommuting_selector_regularization_limits,MD,Exact cosine examples give uniform mass when the large-selector limit is taken first and singular mass when regularization is removed first; noncommutation is not universal.,MD,Methods eq:v9c-noncommuting-limits
+source_degeneracy_sharp_measure_examples,MD,"Separable cosine inputs give exact sheet, filament or nodal sharp-first measures according to the number of active coordinates; a constant input has commuting uniform limits.",MD,Methods eq:v9c-degenerate-maximizer-example
+gate_0R_U_candidate,MAP/OQ,"A frozen pullback of the existing source potential U with declared sign, scale and additive gauge defines a candidate scalar assignment; it has not been selected and executed for the Fourier datum.",MAP/OQ,Methods eq:v9c-U-candidate; Gate 0 convex-source registration
+gate_0R_source_registration,OQ,"The fixed assignment [Phi_0]=R_m0[Xi] requires source inputs, pullback, units, transformation and boundary rules independent of selector and map regularization; naming the assignment does not execute it.",OQ,Methods eq:v9c-source-reduction; Gate 0 convex-source registration
+viscosity_removal_numerical_study,OQ,The retained computation fixes nu=0.095; spatial refinement is not a nu-to-zero experiment. Registered observables need a declared convergence topology and resolved or justified joint limit.,OQ,Methods selector-and-regularization scope; companion regularization discussion
+full_gate_F1_physical_transfer,OQ,"Exact scalar and reference-mass comparisons do not supply admissible physical-equivalence maps, boundary pairing or transport of all reciprocal and gravitational fields.",OQ,Methods Gate F1; companion current closure ledger
+arithmetic_scope_preservation,PRESERVED,Companion arithmetic context and Appendix A are preserved verbatim in a separate nine-page supplement; methods Appendix E and all historical arithmetic statuses remain unchanged.,MD/NR/OQ,Companion reciprocal_fractal_foam_arithmetic_supplement.tex; methods Appendix E
+U_candidate_gravitational_sign,MAP/MD,"For the gravitational U-based candidate the convention -div(mu grad U)=positive source and Phi_N=-U fixes s_U=-1 with U_*>0; it is a required sign check, not an independently selectable parameter.",MAP/MD,Methods eq:v9c-U-candidate and source-assignment sign discussion; companion Gate-0 source assignment
+U_candidate_small_selector_sign_check,MD,"For fixed positive nu and frozen smooth input, the derivative of the determinant density at lambda=0 is Delta Phi_0. In the registered Euclidean constant-positive-mu density-contrast problem the negative U sign gives the source-consistent response; no numerical execution is reported.",MD,Methods source-assignment sign check; companion gravitational-sign discussion
+gate_0R_fixed_sign_registration,OQ,"Fixing s_U=-1 does not execute the source reduction: the admissible pullback, positive scale, boundary rules, source input and coupled solution remain to be registered and tested. The manufactured Fourier example is unchanged.",OQ,Both papers: convex-source registration at Gate 0; coupled equilibrium gate
+arithmetic_supplement_structure,CORRECTED,"The supplement has sections S1-S3 and Appendix SA, cites the companion bibliographically and removes stale chronological new wording. Mathematical content and original labels are preserved; prior wording remains in comments and baseline records. Methods Appendix E is unchanged.",PRESERVED/EDITORIAL,reciprocal_fractal_foam_arithmetic_supplement.tex and its two established input fragments
