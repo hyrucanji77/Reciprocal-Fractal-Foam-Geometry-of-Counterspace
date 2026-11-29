@@ -1,0 +1,995 @@
+{
+  "protocol": {
+    "revision": "V10.3",
+    "date": "2026-11-29",
+    "record_kind": "deterministic_mathematical_controls",
+    "independently_preregistered": false,
+    "engine": "tcgs_v10_complete_geometry_verification.py",
+    "engine_sha256": "93c19e7555d1765218efa49982c48073160d9547db3af5c2fc3b2f94c81e964e",
+    "A_star_code": 0.13270503772713213,
+    "U_star_code": 0.1706249626380529,
+    "G": 1.0,
+    "cube_length": 6.283185307179586,
+    "volume": 248.05021344239853,
+    "beta": 0.45,
+    "delta": 0.0001,
+    "grid_N": 33,
+    "source_relative_map": true,
+    "external_background_is_code_unit_control": true,
+    "external_y_total_gradient": 1.8,
+    "external_gradient_p_e": [
+      0.0,
+      0.0,
+      -0.23886906790883783
+    ],
+    "lambda_control": 0.4,
+    "nu_control": 0.2,
+    "epsilon_values": [
+      0.001,
+      0.0005,
+      0.00025
+    ],
+    "modes": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        2,
+        0,
+        0
+      ]
+    ],
+    "Gaussian_quadrature_orders": [
+      24,
+      32
+    ],
+    "fixed_input_and_scales": true,
+    "heat_floor_used": false,
+    "density_renormalization_used": false,
+    "numerical_scope": "Fixed-grid operator derivatives and independent analytic/kernel controls, not a nonlinear coupled solve or continuum regularization-limit study.",
+    "physical_scope": "No source wavelength, isolated reference measure, physical external field, acceleration-scale prior, or Cassini quadrupole is inferred."
+  },
+  "spectrum": {
+    "scope": "Linear unit-gain selectors of a constant-permeability periodic comparison. Spectral neutrality is not a proved nonlinear branch or physical temporal instability.",
+    "lambda_star_newtonian": 3.3680017643764684,
+    "nu_critical_q1_newtonian": 0.10922780535999788,
+    "fundamental_q1_real_mode_multiplicity_on_cubic_torus": 6,
+    "heuristic_source_width_sigma": 0.4,
+    "heuristic_wave_number_1_over_sigma": 2.5,
+    "heuristic_nu_bound_at_q6_25_newtonian": 0.01747644885759966,
+    "heuristic_bound_scope": "A Newtonian spectral-amplification condition only, not an actual AQUAL threshold or a sufficient grid-resolution prescription; 2.5 is a bandwidth heuristic, not an exact lattice wavevector magnitude.",
+    "regularized_zero_field_lambda_star": 0.00033680017643764683,
+    "regularized_zero_field_nu_critical_q1": 1092.2780535999786,
+    "zero_field_scope": "At fixed delta>0 the homogeneous tangent is uniformly elliptic; its singular degeneration concerns delta->0, not this fixed-delta linearization.",
+    "root_records": [
+      {
+        "nu": 0.02,
+        "squared_wave_number": 1,
+        "nu_critical": 0.10922780535999788,
+        "maximum_gain": 5.461390267999894,
+        "z": 0.06736003528752937,
+        "status": "two_real_selectors",
+        "roots": [
+          3.620958579826923,
+          205.57442589693574
+        ],
+        "gain_at_roots": [
+          1.0,
+          1.0000000000000002
+        ],
+        "maximum_root_residual": 2.220446049250313e-16
+      },
+      {
+        "nu": 0.02,
+        "squared_wave_number": 2,
+        "nu_critical": 0.05461390267999894,
+        "maximum_gain": 2.730695133999947,
+        "z": 0.13472007057505875,
+        "status": "two_real_selectors",
+        "roots": [
+          3.9434577044867143,
+          78.82172633968418
+        ],
+        "gain_at_roots": [
+          1.0,
+          1.0000000000000002
+        ],
+        "maximum_root_residual": 2.220446049250313e-16
+      },
+      {
+        "nu": 0.02,
+        "squared_wave_number": 4,
+        "nu_critical": 0.02730695133999947,
+        "maximum_gain": 1.3653475669999735,
+        "z": 0.2694401411501175,
+        "status": "two_real_selectors",
+        "roots": [
+          5.04095898719455,
+          25.113647580329424
+        ],
+        "gain_at_roots": [
+          0.9999999999999999,
+          0.9999999999999999
+        ],
+        "maximum_root_residual": 1.1102230246251565e-16
+      },
+      {
+        "nu": 0.02,
+        "squared_wave_number": 5,
+        "nu_critical": 0.021845561071999576,
+        "maximum_gain": 1.0922780535999788,
+        "z": 0.33680017643764687,
+        "status": "two_real_selectors",
+        "roots": [
+          6.3650943516289376,
+          14.809476797830849
+        ],
+        "gain_at_roots": [
+          1.0000000000000002,
+          1.0000000000000002
+        ],
+        "maximum_root_residual": 2.220446049250313e-16
+      },
+      {
+        "nu": 0.02,
+        "squared_wave_number": 6,
+        "nu_critical": 0.01820463422666631,
+        "maximum_gain": 0.9102317113333156,
+        "z": 0.4041602117251762,
+        "status": "no_real_unit_gain_selector",
+        "roots": [],
+        "gain_at_roots": [],
+        "maximum_root_residual": 0.0
+      },
+      {
+        "nu": 0.45,
+        "squared_wave_number": 1,
+        "nu_critical": 0.10922780535999788,
+        "maximum_gain": 0.24272845635555082,
+        "z": 1.5156007939694107,
+        "status": "no_real_unit_gain_selector",
+        "roots": [],
+        "gain_at_roots": [],
+        "maximum_root_residual": 0.0
+      },
+      {
+        "nu": 0.10922780535999788,
+        "squared_wave_number": 1,
+        "nu_critical": 0.10922780535999788,
+        "maximum_gain": 1.0000000000000002,
+        "z": 0.36787944117144233,
+        "status": "double_tangency",
+        "roots": [
+          9.155177994322557
+        ],
+        "gain_at_roots": [
+          1.0
+        ],
+        "maximum_root_residual": 0.0
+      }
+    ],
+    "lower_root_expansion": [
+      {
+        "z": 0.01,
+        "lower_root_over_lambda_star": 1.0101527198538753,
+        "cubic_series": 1.0101526666666667,
+        "absolute_remainder": 5.318720863733972e-08,
+        "remainder_over_z4": 5.318720863733972
+      },
+      {
+        "z": 0.005,
+        "lower_root_over_lambda_star": 1.0050378366226604,
+        "cubic_series": 1.0050378333333332,
+        "absolute_remainder": 3.289327255018293e-09,
+        "remainder_over_z4": 5.2629236080292685
+      },
+      {
+        "z": 0.0025,
+        "lower_root_over_lambda_star": 1.0025094168711777,
+        "cubic_series": 1.0025094166666666,
+        "absolute_remainder": 2.0451107474173114e-10,
+        "remainder_over_z4": 5.235483513388317
+      }
+    ],
+    "nonuniform_small_nu_limit": [
+      {
+        "nu": 0.01,
+        "fixed_k1_gain": 0.9668808399533128,
+        "moving_integer_mode": [
+          6,
+          0,
+          0
+        ],
+        "moving_mode_gain": 0.2974584774971722
+      },
+      {
+        "nu": 0.001,
+        "fixed_k1_gain": 0.9966376635914718,
+        "moving_integer_mode": [
+          18,
+          0,
+          0
+        ],
+        "moving_mode_gain": 0.33580233807632565
+      },
+      {
+        "nu": 0.0001,
+        "fixed_k1_gain": 0.9996632565343748,
+        "moving_integer_mode": [
+          55,
+          0,
+          0
+        ],
+        "moving_mode_gain": 0.3610205006621395
+      }
+    ],
+    "source_scale_inferred_from_box": false,
+    "physical_time_instability_claimed": false,
+    "nonlinear_feedback_branch_solved": false
+  },
+  "external_field_tangent": {
+    "scope": "Manufactured operator/readout derivatives about one nonzero constant potential gradient; no physical external field or nonlinear feedback solution inferred.",
+    "N": 33,
+    "external_y_total_gradient": 1.8,
+    "external_y_convention": "|p_e|/a_star, not the old algebraic Newtonian-reference convention y_e*mu(y_e)=1.8",
+    "potential_gradient_p_e": [
+      0.0,
+      0.0,
+      -0.23886906790883783
+    ],
+    "affine_Phi0_slope_b": [
+      -0.0,
+      -0.0,
+      1.39996553971737
+    ],
+    "translation_lambda_b": [
+      -0.0,
+      -0.0,
+      0.5599862158869481
+    ],
+    "source_relative_assignment": "U=p_e.x+u; Phi0=-u/U_star; full p_e+grad(u) retained in constitutive flux",
+    "total_affine_assignment": "Phi0=b.x-u/U_star on the universal cover, with b=-p_e/U_star; Hessian/density evaluated at x+lambda*b",
+    "mu_e": 0.9880198001564251,
+    "y_mu_prime_e": 0.11588686912686903,
+    "A_e": [
+      [
+        0.9880198001564251,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.9880198001564251,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.1039066692832942
+      ]
+    ],
+    "anisotropy_parallel_over_perpendicular": 1.1172920513420093,
+    "lambda": 0.4,
+    "nu": 0.2,
+    "epsilon_values": [
+      0.001,
+      0.0005,
+      0.00025
+    ],
+    "fixed_coordinate_unit_gain_condition": "For the total-affine comparison both m_k=1 and lambda*b.k in 2*pi*Z are necessary; residual-map comparison has no affine drift phase.",
+    "mode_controls": [
+      {
+        "mode": [
+          1,
+          0,
+          0
+        ],
+        "squared_wave_number": 1.0,
+        "cosine_squared_to_external_gradient": 0.0,
+        "anisotropic_operator_symbol": 0.9880198001564251,
+        "lambda_star_direction": 3.3276524301657253,
+        "nu_critical_for_this_mode": 0.11055224332822554,
+        "expected_residual_gain": 0.11096307270776622,
+        "expected_affine_phase_radians": 0.0,
+        "expected_total_affine_gain_real": 0.11096307270776622,
+        "expected_total_affine_gain_imag": 0.0,
+        "trials": [
+          {
+            "epsilon": 0.001,
+            "relative_flux_tangent_error": 1.090126980550548e-06,
+            "relative_readout_tangent_error": 4.317527739076366e-06,
+            "residual_map_measured_gain_real": 0.11096300761055591,
+            "residual_map_measured_gain_imag": -6.410870282479071e-17,
+            "relative_residual_mode_gain_error": 5.866565219785324e-07,
+            "total_affine_map_measured_gain_real": 0.11096300761055591,
+            "total_affine_map_measured_gain_imag": -6.992403251771311e-17,
+            "relative_total_affine_mode_gain_error": 5.866565219785324e-07,
+            "minimum_heat_both_signs": 0.9722765551632417,
+            "minimum_hessian_both_signs": 0.9978402370764623
+          },
+          {
+            "epsilon": 0.0005,
+            "relative_flux_tangent_error": 2.7254018346573096e-07,
+            "relative_readout_tangent_error": 1.0793839169444099e-06,
+            "residual_map_measured_gain_real": 0.11096305643345947,
+            "residual_map_measured_gain_imag": 1.065535860555572e-15,
+            "relative_residual_mode_gain_error": 1.4666416810845018e-07,
+            "total_affine_map_measured_gain_real": 0.11096305643345947,
+            "total_affine_map_measured_gain_imag": 1.06451989077015e-15,
+            "relative_total_affine_mode_gain_error": 1.4666416810845018e-07,
+            "minimum_heat_both_signs": 0.986040528629421,
+            "minimum_hessian_both_signs": 0.9989190395772097
+          },
+          {
+            "epsilon": 0.00025,
+            "relative_flux_tangent_error": 6.813557311888718e-08,
+            "relative_readout_tangent_error": 2.6984597407731347e-07,
+            "residual_map_measured_gain_real": 0.11096306863918788,
+            "residual_map_measured_gain_imag": -3.814497406604007e-16,
+            "relative_residual_mode_gain_error": 3.666605687878591e-08,
+            "total_affine_map_measured_gain_real": 0.11096306863918788,
+            "total_affine_map_measured_gain_imag": -3.8467174765242526e-16,
+            "relative_total_affine_mode_gain_error": 3.666605687878591e-08,
+            "minimum_heat_both_signs": 0.9929956539635567,
+            "minimum_hessian_both_signs": 0.9994592496750588
+          }
+        ]
+      },
+      {
+        "mode": [
+          0,
+          0,
+          1
+        ],
+        "squared_wave_number": 1.0,
+        "cosine_squared_to_external_gradient": 1.0,
+        "anisotropic_operator_symbol": 1.1039066692832942,
+        "lambda_star_direction": 3.7179596098530854,
+        "nu_critical_for_this_mode": 0.09894659430847852,
+        "expected_residual_gain": 0.0993142952860763,
+        "expected_affine_phase_radians": 0.5599862158869481,
+        "expected_total_affine_gain_real": 0.08414527144220797,
+        "expected_total_affine_gain_imag": 0.052753223049280075,
+        "trials": [
+          {
+            "epsilon": 0.001,
+            "relative_flux_tangent_error": 7.747872171361688e-06,
+            "relative_readout_tangent_error": 4.317527716114584e-06,
+            "residual_map_measured_gain_real": 0.09931423702269718,
+            "residual_map_measured_gain_imag": -1.0755160057406997e-16,
+            "relative_residual_mode_gain_error": 5.866565226432331e-07,
+            "total_affine_map_measured_gain_real": 0.08414522207783569,
+            "total_affine_map_measured_gain_imag": 0.05275319210125758,
+            "relative_total_affine_mode_gain_error": 5.866565226910521e-07,
+            "minimum_heat_both_signs": 0.9722765551632415,
+            "minimum_hessian_both_signs": 0.9978402370764642
+          },
+          {
+            "epsilon": 0.0005,
+            "relative_flux_tangent_error": 1.9370597981678333e-06,
+            "relative_readout_tangent_error": 1.0793839197718033e-06,
+            "residual_map_measured_gain_real": 0.0993142807202289,
+            "residual_map_measured_gain_imag": -3.1098999381796367e-16,
+            "relative_residual_mode_gain_error": 1.4666415707092266e-07,
+            "total_affine_map_measured_gain_real": 0.0841452591011128,
+            "total_affine_map_measured_gain_imag": 0.052753215312272804,
+            "relative_total_affine_mode_gain_error": 1.466641574234467e-07,
+            "minimum_heat_both_signs": 0.9860405286294204,
+            "minimum_hessian_both_signs": 0.9989190395772122
+          },
+          {
+            "epsilon": 0.00025,
+            "relative_flux_tangent_error": 4.842705434627053e-07,
+            "relative_readout_tangent_error": 2.6984617573372074e-07,
+            "residual_map_measured_gain_real": 0.09931429164461371,
+            "residual_map_measured_gain_imag": 3.1910761964328144e-15,
+            "relative_residual_mode_gain_error": 3.666604670868966e-08,
+            "total_affine_map_measured_gain_real": 0.0841452683569318,
+            "total_affine_map_measured_gain_imag": 0.05275322111503063,
+            "relative_total_affine_mode_gain_error": 3.666604698650654e-08,
+            "minimum_heat_both_signs": 0.9929956539635565,
+            "minimum_hessian_both_signs": 0.9994592496750545
+          }
+        ]
+      },
+      {
+        "mode": [
+          1,
+          0,
+          1
+        ],
+        "squared_wave_number": 2.0,
+        "cosine_squared_to_external_gradient": 0.5,
+        "anisotropic_operator_symbol": 2.091926469439719,
+        "lambda_star_direction": 3.522806020009405,
+        "nu_critical_for_this_mode": 0.052213979294048696,
+        "expected_residual_gain": 0.09675738989045289,
+        "expected_affine_phase_radians": 0.5599862158869481,
+        "expected_total_affine_gain_real": 0.0819789015561102,
+        "expected_total_affine_gain_imag": 0.05139506005509388,
+        "trials": [
+          {
+            "epsilon": 0.001,
+            "relative_flux_tangent_error": 3.6813818420317604e-06,
+            "relative_readout_tangent_error": 1.211986721540401e-05,
+            "residual_map_measured_gain_real": 0.09675719516756934,
+            "residual_map_measured_gain_imag": 5.410952317332912e-17,
+            "relative_residual_mode_gain_error": 2.012485907009911e-06,
+            "total_affine_map_measured_gain_real": 0.08197873657472611,
+            "total_affine_map_measured_gain_imag": 0.051394956623259866,
+            "relative_total_affine_mode_gain_error": 2.0124859071781514e-06,
+            "minimum_heat_both_signs": 0.9732864113916097,
+            "minimum_hessian_both_signs": 0.9960182211349821
+          },
+          {
+            "epsilon": 0.0005,
+            "relative_flux_tangent_error": 9.203225912191516e-07,
+            "relative_readout_tangent_error": 3.0299846636963883e-06,
+            "residual_map_measured_gain_real": 0.09675734120968248,
+            "residual_map_measured_gain_imag": 2.261902825596061e-16,
+            "relative_residual_mode_gain_error": 5.031219886136937e-07,
+            "total_affine_map_measured_gain_real": 0.08197886031072212,
+            "total_affine_map_measured_gain_imag": 0.05139503419710925,
+            "relative_total_affine_mode_gain_error": 5.031219885769085e-07,
+            "minimum_heat_both_signs": 0.986551748336234,
+            "minimum_hessian_both_signs": 0.9980057101484937
+          },
+          {
+            "epsilon": 0.00025,
+            "relative_flux_tangent_error": 2.3007924054696287e-07,
+            "relative_readout_tangent_error": 7.574972838898609e-07,
+            "residual_map_measured_gain_real": 0.09675737772025646,
+            "residual_map_measured_gain_imag": -1.071530439015615e-16,
+            "relative_residual_mode_gain_error": 1.2578053673974793e-07,
+            "total_affine_map_measured_gain_real": 0.08197889124476003,
+            "total_affine_map_measured_gain_imag": 0.051395053590595534,
+            "relative_total_affine_mode_gain_error": 1.2578053677833753e-07,
+            "minimum_heat_both_signs": 0.9932528516710828,
+            "minimum_hessian_both_signs": 0.9990020031158606
+          }
+        ]
+      },
+      {
+        "mode": [
+          2,
+          0,
+          0
+        ],
+        "squared_wave_number": 4.0,
+        "cosine_squared_to_external_gradient": 0.0,
+        "anisotropic_operator_symbol": 3.9520792006257004,
+        "lambda_star_direction": 3.3276524301657253,
+        "nu_critical_for_this_mode": 0.027638060832056385,
+        "expected_residual_gain": 0.08728664454148258,
+        "expected_affine_phase_radians": 0.0,
+        "expected_total_affine_gain_real": 0.08728664454148258,
+        "expected_total_affine_gain_imag": 0.0,
+        "trials": [
+          {
+            "epsilon": 0.001,
+            "relative_flux_tangent_error": 4.359967921456014e-06,
+            "relative_readout_tangent_error": 2.4710827190303988e-05,
+            "residual_map_measured_gain_real": 0.08728612113933468,
+            "residual_map_measured_gain_imag": -9.950081460614516e-17,
+            "relative_residual_mode_gain_error": 5.996360046259338e-06,
+            "total_affine_map_measured_gain_real": 0.08728612113933468,
+            "total_affine_map_measured_gain_imag": -9.981515675170853e-17,
+            "relative_total_affine_mode_gain_error": 5.996360046259338e-06,
+            "minimum_heat_both_signs": 0.9750845255358239,
+            "minimum_hessian_both_signs": 0.9932248134173097
+          },
+          {
+            "epsilon": 0.0005,
+            "relative_flux_tangent_error": 1.0901269801417706e-06,
+            "relative_readout_tangent_error": 6.1778041354872775e-06,
+            "residual_map_measured_gain_real": 0.08728651369042285,
+            "residual_map_measured_gain_imag": 1.2775509841623988e-16,
+            "relative_residual_mode_gain_error": 1.499096000436487e-06,
+            "total_affine_map_measured_gain_real": 0.08728651369042285,
+            "total_affine_map_measured_gain_imag": 1.2559117507166162e-16,
+            "relative_total_affine_mode_gain_error": 1.499096000436487e-06,
+            "minimum_heat_both_signs": 0.9874606493783119,
+            "minimum_hessian_both_signs": 0.9966038908226771
+          },
+          {
+            "epsilon": 0.00025,
+            "relative_flux_tangent_error": 2.725401831496468e-07,
+            "relative_readout_tangent_error": 1.544457081918884e-06,
+            "residual_map_measured_gain_real": 0.08728661182868587,
+            "residual_map_measured_gain_imag": -9.201389391853099e-17,
+            "relative_residual_mode_gain_error": 3.747743641586828e-07,
+            "total_affine_map_measured_gain_real": 0.08728661182868587,
+            "total_affine_map_measured_gain_imag": -9.637257009439329e-17,
+            "relative_total_affine_mode_gain_error": 3.747743641586828e-07,
+            "minimum_heat_both_signs": 0.993709784530988,
+            "minimum_hessian_both_signs": 0.9982998107225134
+          }
+        ]
+      }
+    ],
+    "anisotropy_regime_examples": [
+      {
+        "y": 1e-08,
+        "delta_over_y": 10000.0,
+        "mu_regularized": 0.00010000999899995001,
+        "anisotropy_ratio_regularized": 1.0000999800019998,
+        "anisotropy_ratio_unregularized": 1.9999999950000003
+      },
+      {
+        "y": 1e-06,
+        "delta_over_y": 100.00000000000001,
+        "mu_regularized": 0.00010099989950005062,
+        "anisotropy_ratio_regularized": 1.0098999999510034,
+        "anisotropy_ratio_unregularized": 1.9999995000009834
+      },
+      {
+        "y": 0.0001,
+        "delta_over_y": 1.0,
+        "mu_regularized": 0.00019998500111655587,
+        "anisotropy_ratio_regularized": 1.4999375067700589,
+        "anisotropy_ratio_unregularized": 1.9999500098326584
+      },
+      {
+        "y": 0.001,
+        "delta_over_y": 0.1,
+        "mu_regularized": 0.0010994006661136158,
+        "anisotropy_ratio_regularized": 1.9085877229643824,
+        "anisotropy_ratio_unregularized": 1.999500982658077
+      },
+      {
+        "y": 0.01,
+        "delta_over_y": 0.01,
+        "mu_regularized": 0.010049616711979577,
+        "anisotropy_ratio_regularized": 1.985195808920296,
+        "anisotropy_ratio_unregularized": 1.9950976557696734
+      },
+      {
+        "y": 0.1,
+        "delta_over_y": 0.001,
+        "mu_regularized": 0.0956601102343886,
+        "anisotropy_ratio_regularized": 1.9581302760698258,
+        "anisotropy_ratio_unregularized": 1.9591329227533842
+      },
+      {
+        "y": 1.8,
+        "delta_over_y": 5.555555555555556e-05,
+        "mu_regularized": 0.9880198001564251,
+        "anisotropy_ratio_regularized": 1.1172920513420093,
+        "anisotropy_ratio_unregularized": 1.1173039239708726
+      }
+    ]
+  },
+  "affine_Hopf_Cole_control": {
+    "scope": "Independent heat-kernel Gaussian quadrature on the universal cover versus periodic Fourier evaluation at translated coordinates. No globally periodic affine potential is assumed.",
+    "periodic_residual": "v(x,y,z)=0.04*cos(x)+0.03*sin(y)+0.02*cos(x+z)",
+    "lambda": 0.4,
+    "nu": 0.2,
+    "affine_slope_b": [
+      -0.0,
+      -0.0,
+      1.39996553971737
+    ],
+    "translation_lambda_b": [
+      -0.0,
+      -0.0,
+      0.5599862158869481
+    ],
+    "quadrature_orders": [
+      24,
+      32
+    ],
+    "Fourier_grid_N": 33,
+    "identity": "C_lambda^nu[b.x+v](x)=b.x+lambda*|b|^2/2+C_lambda^nu[v](x+lambda*b)",
+    "map_identity": "T_b(x)=T_0(x+lambda*b)",
+    "density_identity": "rho_b(x)=rho_0(x+lambda*b), generally not rho_0(x)",
+    "coordinates_compared": [
+      {
+        "point": [
+          0.2,
+          0.4,
+          0.7
+        ],
+        "Phi_cover_quadrature": 1.4211453795624824,
+        "Phi_tilt_identity": 1.4211453795624822,
+        "absolute_Phi_identity_error": 2.220446049250313e-16,
+        "maximum_map_identity_error": 4.440892098500626e-16,
+        "maximum_hessian_translation_error": 2.1510571102112408e-14,
+        "density_cover_quadrature": 0.9797040905565062,
+        "density_translated_periodic": 0.979704090556493,
+        "absolute_density_translation_error": 1.3211653993039363e-14,
+        "density_unshifted_periodic": 0.9730330879993343,
+        "density_change_at_same_coordinate": 0.006671002557171901,
+        "quadrature_Phi_refinement_difference": 2.220446049250313e-16,
+        "quadrature_hessian_refinement_difference": 2.0122792321330962e-16
+      },
+      {
+        "point": [
+          1.1,
+          0.3,
+          1.8
+        ],
+        "Phi_cover_quadrature": 2.920977531047424,
+        "Phi_tilt_identity": 2.9209775310474235,
+        "absolute_Phi_identity_error": 4.440892098500626e-16,
+        "maximum_map_identity_error": 4.440892098500626e-16,
+        "maximum_hessian_translation_error": 1.1052248526099984e-14,
+        "density_cover_quadrature": 1.0028320098182966,
+        "density_translated_periodic": 1.0028320098182884,
+        "absolute_density_translation_error": 8.215650382226158e-15,
+        "density_unshifted_periodic": 1.002986842658136,
+        "density_change_at_same_coordinate": -0.0001548328398395249,
+        "quadrature_Phi_refinement_difference": 0.0,
+        "quadrature_hessian_refinement_difference": 9.71445146547012e-17
+      },
+      {
+        "point": [
+          2.0,
+          1.7,
+          3.1
+        ],
+        "Phi_cover_quadrature": 4.757966302124719,
+        "Phi_tilt_identity": 4.757966302124719,
+        "absolute_Phi_identity_error": 0.0,
+        "maximum_map_identity_error": 8.881784197001252e-16,
+        "maximum_hessian_translation_error": 2.2812264230398505e-14,
+        "density_cover_quadrature": 0.9842291183964335,
+        "density_translated_periodic": 0.984229118396448,
+        "absolute_density_translation_error": 1.454392162258955e-14,
+        "density_unshifted_periodic": 0.9900583136518873,
+        "density_change_at_same_coordinate": -0.0058291952554538895,
+        "quadrature_Phi_refinement_difference": 0.0,
+        "quadrature_hessian_refinement_difference": 4.683753385137379e-17
+      },
+      {
+        "point": [
+          3.2,
+          2.8,
+          0.5
+        ],
+        "Phi_cover_quadrature": 1.0572120827640712,
+        "Phi_tilt_identity": 1.057212082764071,
+        "absolute_Phi_identity_error": 2.220446049250313e-16,
+        "maximum_map_identity_error": 4.440892098500626e-16,
+        "maximum_hessian_translation_error": 1.1329550976637038e-14,
+        "density_cover_quadrature": 1.0170348666193083,
+        "density_translated_periodic": 1.0170348666193123,
+        "absolute_density_translation_error": 3.9968028886505635e-15,
+        "density_unshifted_periodic": 1.022912515477951,
+        "density_change_at_same_coordinate": -0.005877648858642726,
+        "quadrature_Phi_refinement_difference": 2.220446049250313e-16,
+        "quadrature_hessian_refinement_difference": 4.85722573273506e-17
+      },
+      {
+        "point": [
+          4.3,
+          3.9,
+          4.8
+        ],
+        "Phi_cover_quadrature": 7.061806276483999,
+        "Phi_tilt_identity": 7.061806276483999,
+        "absolute_Phi_identity_error": 0.0,
+        "maximum_map_identity_error": 8.881784197001252e-16,
+        "maximum_hessian_translation_error": 1.0335482469869817e-14,
+        "density_cover_quadrature": 1.0269802683488325,
+        "density_translated_periodic": 1.0269802683488276,
+        "absolute_density_translation_error": 4.884981308350689e-15,
+        "density_unshifted_periodic": 1.0267764413102505,
+        "density_change_at_same_coordinate": 0.00020382703858201623,
+        "quadrature_Phi_refinement_difference": 0.0,
+        "quadrature_hessian_refinement_difference": 2.42861286636753e-16
+      },
+      {
+        "point": [
+          5.7,
+          5.1,
+          5.9
+        ],
+        "Phi_cover_quadrature": 8.672847306497392,
+        "Phi_tilt_identity": 8.672847306497392,
+        "absolute_Phi_identity_error": 0.0,
+        "maximum_map_identity_error": 0.0,
+        "maximum_hessian_translation_error": 8.849589622340176e-15,
+        "density_cover_quadrature": 0.985572163819219,
+        "density_translated_periodic": 0.9855721638192183,
+        "absolute_density_translation_error": 6.661338147750939e-16,
+        "density_unshifted_periodic": 0.9900884561057498,
+        "density_change_at_same_coordinate": -0.004516292286530832,
+        "quadrature_Phi_refinement_difference": 0.0,
+        "quadrature_hessian_refinement_difference": 1.249000902703301e-16
+      }
+    ],
+    "maximum_density_change_at_fixed_coordinate": 0.006671002557171901,
+    "periodic_heat_min": 0.8160532868388146,
+    "periodic_sampled_convex_hessian_min": 0.976268945508456,
+    "plot_line_z": [
+      0.0,
+      0.19039955476301776,
+      0.3807991095260355,
+      0.5711986642890533,
+      0.761598219052071,
+      0.9519977738150888,
+      1.1423973285781066,
+      1.3327968833411243,
+      1.523196438104142,
+      1.7135959928671598,
+      1.9039955476301775,
+      2.0943951023931953,
+      2.284794657156213,
+      2.4751942119192307,
+      2.6655937666822487,
+      2.855993321445266,
+      3.046392876208284,
+      3.236792430971302,
+      3.4271919857343196,
+      3.6175915404973376,
+      3.807991095260355,
+      3.998390650023373,
+      4.1887902047863905,
+      4.3791897595494085,
+      4.569589314312426,
+      4.759988869075444,
+      4.9503884238384614,
+      5.140787978601479,
+      5.331187533364497,
+      5.521587088127515,
+      5.711986642890532,
+      5.90238619765355,
+      6.092785752416568
+    ],
+    "plot_density_unshifted_x0_y0": [
+      0.9721124940632359,
+      0.9723430806006226,
+      0.973027616363549,
+      0.9741445449713296,
+      0.9756583358566361,
+      0.9775201225137172,
+      0.9796686758341188,
+      0.9820317771259905,
+      0.9845280523693988,
+      0.9870693110508123,
+      0.9895633982513474,
+      0.9919175185457005,
+      0.9940419287790594,
+      0.9958538313750226,
+      0.9972812408202293,
+      0.9982665550864372,
+      0.9987695516845102,
+      0.9987695516845159,
+      0.9982665550864395,
+      0.9972812408202274,
+      0.9958538313750295,
+      0.9940419287790584,
+      0.9919175185456947,
+      0.9895633982513631,
+      0.9870693110508112,
+      0.9845280523694028,
+      0.9820317771259947,
+      0.9796686758341133,
+      0.9775201225137173,
+      0.9756583358566312,
+      0.9741445449713356,
+      0.9730276163635485,
+      0.9723430806006256
+    ],
+    "plot_density_translated_x0_y0": [
+      0.974067360474467,
+      0.9755590081052413,
+      0.9774018830723186,
+      0.9795354504629394,
+      0.9818880926912925,
+      0.9843789151354936,
+      0.986920054600431,
+      0.9894195017740324,
+      0.9917843995562681,
+      0.9939247181464222,
+      0.995757142327851,
+      0.9972089466837525,
+      0.9982215922057309,
+      0.9987537637525444,
+      0.9987835892649847,
+      0.9983098396597027,
+      0.9973519967685828,
+      0.9959491828662169,
+      0.9941580525352265,
+      0.9920498389180047,
+      0.9897068084637022,
+      0.9872184041133042,
+      0.9846773467624699,
+      0.9821759253803849,
+      0.9798026478966986,
+      0.977639359621644,
+      0.9757588740051586,
+      0.9742231096082149,
+      0.9730816915254182,
+      0.9723709563379795,
+      0.9721132958036204,
+      0.9723167832596422,
+      0.9729750447404943
+    ]
+  },
+  "verification": {
+    "all_checks_passed": true,
+    "checks": [
+      {
+        "name": "Lambert_W_unit_gain_roots",
+        "maximum_absolute_error": 2.220446049250313e-16,
+        "passed": true
+      },
+      {
+        "name": "critical_double_tangency",
+        "passed": true
+      },
+      {
+        "name": "inadmissible_spectral_parameters",
+        "passed": true
+      },
+      {
+        "name": "lower_root_increases_with_q_at_fixed_nu",
+        "passed": true
+      },
+      {
+        "name": "lower_root_small_z_expansion",
+        "passed": true
+      },
+      {
+        "name": "small_nu_limit_is_not_uniform_over_modes",
+        "passed": true
+      },
+      {
+        "name": "flux_tangent_mode_(1, 0, 0)",
+        "finest_relative_error": 6.813557311888718e-08,
+        "central_difference_orders": [
+          1.9999553309078795,
+          1.999988835972024
+        ],
+        "passed": true
+      },
+      {
+        "name": "readout_tangent_mode_(1, 0, 0)",
+        "finest_relative_error": 2.6984597407731347e-07,
+        "central_difference_orders": [
+          1.999997350639487,
+          2.000000027580768
+        ],
+        "passed": true
+      },
+      {
+        "name": "affine_phase_mode_(1, 0, 0)",
+        "relative_complex_gain_error": 3.666605687878591e-08,
+        "passed": true
+      },
+      {
+        "name": "flux_tangent_mode_(0, 0, 1)",
+        "finest_relative_error": 4.842705434627053e-07,
+        "central_difference_orders": [
+          1.9999316602970918,
+          1.999983335000567
+        ],
+        "passed": true
+      },
+      {
+        "name": "readout_tangent_mode_(0, 0, 1)",
+        "finest_relative_error": 2.6984617573372074e-07,
+        "central_difference_orders": [
+          1.999997339187775,
+          1.999998953231505
+        ],
+        "passed": true
+      },
+      {
+        "name": "affine_phase_mode_(0, 0, 1)",
+        "relative_complex_gain_error": 3.666604698650654e-08,
+        "passed": true
+      },
+      {
+        "name": "flux_tangent_mode_(1, 0, 1)",
+        "finest_relative_error": 2.3007924054696287e-07,
+        "central_difference_orders": [
+          2.000035849385765,
+          2.0000088240802243
+        ],
+        "passed": true
+      },
+      {
+        "name": "readout_tangent_mode_(1, 0, 1)",
+        "finest_relative_error": 7.574972838898609e-07,
+        "central_difference_orders": [
+          1.9999914961991008,
+          1.9999978707714365
+        ],
+        "passed": true
+      },
+      {
+        "name": "affine_phase_mode_(1, 0, 1)",
+        "relative_complex_gain_error": 1.2578053677833753e-07,
+        "passed": true
+      },
+      {
+        "name": "flux_tangent_mode_(2, 0, 0)",
+        "finest_relative_error": 2.725401831496468e-07,
+        "central_difference_orders": [
+          1.9998213276305716,
+          1.9999553320400913
+        ],
+        "passed": true
+      },
+      {
+        "name": "readout_tangent_mode_(2, 0, 0)",
+        "finest_relative_error": 1.544457081918884e-06,
+        "central_difference_orders": [
+          1.9999772686175976,
+          1.9999943504389381
+        ],
+        "passed": true
+      },
+      {
+        "name": "affine_phase_mode_(2, 0, 0)",
+        "relative_complex_gain_error": 3.747743641586828e-07,
+        "passed": true
+      },
+      {
+        "name": "perpendicular_vs_parallel_same_wave_number",
+        "passed": true
+      },
+      {
+        "name": "regularization_floor_and_intermediate_anisotropy",
+        "passed": true
+      },
+      {
+        "name": "affine_Hopf_Cole_identity",
+        "maximum_absolute_error": 4.440892098500626e-16,
+        "passed": true
+      },
+      {
+        "name": "affine_map_translation",
+        "maximum_absolute_error": 8.881784197001252e-16,
+        "passed": true
+      },
+      {
+        "name": "affine_hessian_translation",
+        "maximum_absolute_error": 2.2812264230398505e-14,
+        "passed": true
+      },
+      {
+        "name": "affine_density_translation",
+        "maximum_absolute_error": 1.454392162258955e-14,
+        "passed": true
+      },
+      {
+        "name": "independent_Gaussian_quadrature_refinement",
+        "maximum_absolute_error": 2.42861286636753e-16,
+        "passed": true
+      },
+      {
+        "name": "affine_tilt_is_not_pointwise_density_invariance",
+        "maximum_density_change_at_same_coordinate": 0.006671002557171901,
+        "passed": true
+      },
+      {
+        "name": "unchanged_engine_after_execution",
+        "passed": true
+      }
+    ]
+  },
+  "environment": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "elapsed_seconds": 0.8859881730004417,
+    "supplement_script_sha256": "9afe3c1fb59b0ba276841aed9d536f6c3a4bd06eff13b25b611f857adeff8228"
+  }
+}

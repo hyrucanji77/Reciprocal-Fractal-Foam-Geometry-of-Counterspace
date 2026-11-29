@@ -204,8 +204,8 @@
     "floating_checks": 14,
     "reference_output_reproduced": true
   },
-  "release": "V10.2",
-  "scope": "V10 adds exact-form cochain and boundary-restriction verification, a corrected conditional common-boundary variation, and a prescribed-source three-dimensional regularized AQUAL-to-convex computation. The legacy two-dimensional numerical records and arithmetic statements retain their original scope. The new 3D calculation is sequential, with no density feedback or common phase/reciprocal/gravitational equilibrium. Analytic RAR-template comparisons and a prospective joint-testing design provide no empirical SPARC or Cassini acceptance. Production source registration, full reciprocal and singular-boundary closure, total traction, coupled source equilibrium, selector/physical transfer and Z2-Z3 arithmetic conditions remain open. V10.2 adds matched Newtonian and exterior controls, amplitude and shape decomposition, finite-selector response analysis, and a fixed-scale template-monotonicity result. It records beta=0.45 and fixed source normalization as prospective model choices. Nonuniform feedback, the physical external-field quadrupole and empirical joint fitting remain open; unreliable low-viscosity readouts are rejected.",
+  "release": "V10.3",
+  "scope": "V10 adds exact-form cochain and boundary-restriction verification, a corrected conditional common-boundary variation, and a prescribed-source three-dimensional regularized AQUAL-to-convex computation. The legacy two-dimensional numerical records and arithmetic statements retain their original scope. The new 3D calculation is sequential, with no density feedback or common phase/reciprocal/gravitational equilibrium. Analytic RAR-template comparisons and a prospective joint-testing design provide no empirical SPARC or Cassini acceptance. Production source registration, full reciprocal and singular-boundary closure, total traction, coupled source equilibrium, selector/physical transfer and Z2-Z3 arithmetic conditions remain open. V10.2 adds matched Newtonian and exterior controls, amplitude and shape decomposition, finite-selector response analysis, and a fixed-scale template-monotonicity result. It records beta=0.45 and fixed source normalization as prospective model choices. Nonuniform feedback, the physical external-field quadrupole and empirical joint fitting remain open; unreliable low-viscosity readouts are rejected. V10.3 derives the two linear critical selectors, their domain-dependent mode ordering, the external-field tangent, and the affine translation and phase law. Manufactured spectral and kernel controls verify these statements. The prospective physical choice uses a localized source with a nonzero external field and a source-derived acceleration scale; its reference measure and physical calibration remain unclosed, and physical execution is blocked until those requirements are supplied.",
   "unexecuted": [
     "production junction problem",
     "source-selected scale and boundary law",
@@ -454,7 +454,7 @@
     "empirical_gravity_validation": false,
     "figure_panel_c": "0.65*log1p(rho_macro)+0.35*log1p(rho_micro), a display-only blend."
   },
-  "version": "10.0.2-predeposit",
+  "version": "10.0.3-predeposit",
   "v9b_revised_review": {
     "release": "V9-B revised",
     "version": "9.0.1-predeposit",
@@ -1958,6 +1958,1240 @@
       "original_numerical_engine_and_baseline_outputs_unchanged": true,
       "no_new_arithmetic_execution": true,
       "no_new_physical_experiment_or_observational_fit": true
+    }
+  },
+  "v10_3": {
+    "release": "V10.3",
+    "version": "10.0.3-predeposit",
+    "revision_date": "2026-11-29",
+    "prior_top_level_metadata": {
+      "release": "V10.2",
+      "version": "10.0.2-predeposit",
+      "revision_date": "2026-11-29",
+      "scope": "V10 adds exact-form cochain and boundary-restriction verification, a corrected conditional common-boundary variation, and a prescribed-source three-dimensional regularized AQUAL-to-convex computation. The legacy two-dimensional numerical records and arithmetic statements retain their original scope. The new 3D calculation is sequential, with no density feedback or common phase/reciprocal/gravitational equilibrium. Analytic RAR-template comparisons and a prospective joint-testing design provide no empirical SPARC or Cassini acceptance. Production source registration, full reciprocal and singular-boundary closure, total traction, coupled source equilibrium, selector/physical transfer and Z2-Z3 arithmetic conditions remain open. V10.2 adds matched Newtonian and exterior controls, amplitude and shape decomposition, finite-selector response analysis, and a fixed-scale template-monotonicity result. It records beta=0.45 and fixed source normalization as prospective model choices. Nonuniform feedback, the physical external-field quadrupole and empirical joint fitting remain open; unreliable low-viscosity readouts are rejected."
+    },
+    "inherited_record_scope": "All preceding result blocks and lists retain their historical scope. The older unexecuted list is not the current gate ledger. The v10_3 policy and claim records govern these additions.",
+    "source_files": {
+      "numerical_artifacts": [
+        "tcgs_feedback_spectrum_external_field.py",
+        "tcgs_feedback_spectrum_external_field_protocol.json",
+        "tcgs_feedback_spectrum_external_field_results.json",
+        "tcgs_feedback_spectrum_external_field.png",
+        "tcgs_feedback_spectrum_external_field.pdf",
+        "SPECTRAL_EXTERNAL_FIELD_CONTROL_SUMMARY.md"
+      ],
+      "policy_artifacts": [
+        "feedback_boundary_background_registration_v10_3.json",
+        "FEEDBACK_BOUNDARY_BACKGROUND_POLICY_V10_3.md"
+      ],
+      "review": "GEOMETRY_SPECTRAL_EXTERNAL_FIELD_REVIEW_V10_3.md"
+    },
+    "numerical_report": {
+      "status": "NR",
+      "scope": "Fixed-grid operator derivatives and independent analytic/kernel controls, not a nonlinear coupled solve or continuum regularization-limit study.",
+      "verification_check_count": 27,
+      "all_checks_passed": true,
+      "verification": {
+        "all_checks_passed": true,
+        "checks": [
+          {
+            "name": "Lambert_W_unit_gain_roots",
+            "maximum_absolute_error": 2.220446049250313e-16,
+            "passed": true
+          },
+          {
+            "name": "critical_double_tangency",
+            "passed": true
+          },
+          {
+            "name": "inadmissible_spectral_parameters",
+            "passed": true
+          },
+          {
+            "name": "lower_root_increases_with_q_at_fixed_nu",
+            "passed": true
+          },
+          {
+            "name": "lower_root_small_z_expansion",
+            "passed": true
+          },
+          {
+            "name": "small_nu_limit_is_not_uniform_over_modes",
+            "passed": true
+          },
+          {
+            "name": "flux_tangent_mode_(1, 0, 0)",
+            "finest_relative_error": 6.813557311888718e-08,
+            "central_difference_orders": [
+              1.9999553309078795,
+              1.999988835972024
+            ],
+            "passed": true
+          },
+          {
+            "name": "readout_tangent_mode_(1, 0, 0)",
+            "finest_relative_error": 2.6984597407731347e-07,
+            "central_difference_orders": [
+              1.999997350639487,
+              2.000000027580768
+            ],
+            "passed": true
+          },
+          {
+            "name": "affine_phase_mode_(1, 0, 0)",
+            "relative_complex_gain_error": 3.666605687878591e-08,
+            "passed": true
+          },
+          {
+            "name": "flux_tangent_mode_(0, 0, 1)",
+            "finest_relative_error": 4.842705434627053e-07,
+            "central_difference_orders": [
+              1.9999316602970918,
+              1.999983335000567
+            ],
+            "passed": true
+          },
+          {
+            "name": "readout_tangent_mode_(0, 0, 1)",
+            "finest_relative_error": 2.6984617573372074e-07,
+            "central_difference_orders": [
+              1.999997339187775,
+              1.999998953231505
+            ],
+            "passed": true
+          },
+          {
+            "name": "affine_phase_mode_(0, 0, 1)",
+            "relative_complex_gain_error": 3.666604698650654e-08,
+            "passed": true
+          },
+          {
+            "name": "flux_tangent_mode_(1, 0, 1)",
+            "finest_relative_error": 2.3007924054696287e-07,
+            "central_difference_orders": [
+              2.000035849385765,
+              2.0000088240802243
+            ],
+            "passed": true
+          },
+          {
+            "name": "readout_tangent_mode_(1, 0, 1)",
+            "finest_relative_error": 7.574972838898609e-07,
+            "central_difference_orders": [
+              1.9999914961991008,
+              1.9999978707714365
+            ],
+            "passed": true
+          },
+          {
+            "name": "affine_phase_mode_(1, 0, 1)",
+            "relative_complex_gain_error": 1.2578053677833753e-07,
+            "passed": true
+          },
+          {
+            "name": "flux_tangent_mode_(2, 0, 0)",
+            "finest_relative_error": 2.725401831496468e-07,
+            "central_difference_orders": [
+              1.9998213276305716,
+              1.9999553320400913
+            ],
+            "passed": true
+          },
+          {
+            "name": "readout_tangent_mode_(2, 0, 0)",
+            "finest_relative_error": 1.544457081918884e-06,
+            "central_difference_orders": [
+              1.9999772686175976,
+              1.9999943504389381
+            ],
+            "passed": true
+          },
+          {
+            "name": "affine_phase_mode_(2, 0, 0)",
+            "relative_complex_gain_error": 3.747743641586828e-07,
+            "passed": true
+          },
+          {
+            "name": "perpendicular_vs_parallel_same_wave_number",
+            "passed": true
+          },
+          {
+            "name": "regularization_floor_and_intermediate_anisotropy",
+            "passed": true
+          },
+          {
+            "name": "affine_Hopf_Cole_identity",
+            "maximum_absolute_error": 4.440892098500626e-16,
+            "passed": true
+          },
+          {
+            "name": "affine_map_translation",
+            "maximum_absolute_error": 8.881784197001252e-16,
+            "passed": true
+          },
+          {
+            "name": "affine_hessian_translation",
+            "maximum_absolute_error": 2.2812264230398505e-14,
+            "passed": true
+          },
+          {
+            "name": "affine_density_translation",
+            "maximum_absolute_error": 1.454392162258955e-14,
+            "passed": true
+          },
+          {
+            "name": "independent_Gaussian_quadrature_refinement",
+            "maximum_absolute_error": 2.42861286636753e-16,
+            "passed": true
+          },
+          {
+            "name": "affine_tilt_is_not_pointwise_density_invariance",
+            "maximum_density_change_at_same_coordinate": 0.006671002557171901,
+            "passed": true
+          },
+          {
+            "name": "unchanged_engine_after_execution",
+            "passed": true
+          }
+        ]
+      },
+      "protocol": {
+        "revision": "V10.3",
+        "date": "2026-11-29",
+        "record_kind": "deterministic_mathematical_controls",
+        "independently_preregistered": false,
+        "engine": "tcgs_v10_complete_geometry_verification.py",
+        "engine_sha256": "93c19e7555d1765218efa49982c48073160d9547db3af5c2fc3b2f94c81e964e",
+        "A_star_code": 0.13270503772713213,
+        "U_star_code": 0.1706249626380529,
+        "G": 1.0,
+        "cube_length": 6.283185307179586,
+        "volume": 248.05021344239853,
+        "beta": 0.45,
+        "delta": 0.0001,
+        "grid_N": 33,
+        "source_relative_map": true,
+        "external_background_is_code_unit_control": true,
+        "external_y_total_gradient": 1.8,
+        "external_gradient_p_e": [
+          0.0,
+          0.0,
+          -0.23886906790883783
+        ],
+        "lambda_control": 0.4,
+        "nu_control": 0.2,
+        "epsilon_values": [
+          0.001,
+          0.0005,
+          0.00025
+        ],
+        "modes": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            2,
+            0,
+            0
+          ]
+        ],
+        "Gaussian_quadrature_orders": [
+          24,
+          32
+        ],
+        "fixed_input_and_scales": true,
+        "heat_floor_used": false,
+        "density_renormalization_used": false,
+        "numerical_scope": "Fixed-grid operator derivatives and independent analytic/kernel controls, not a nonlinear coupled solve or continuum regularization-limit study.",
+        "physical_scope": "No source wavelength, isolated reference measure, physical external field, acceleration-scale prior, or Cassini quadrupole is inferred."
+      },
+      "spectrum": {
+        "scope": "Linear unit-gain selectors of a constant-permeability periodic comparison. Spectral neutrality is not a proved nonlinear branch or physical temporal instability.",
+        "lambda_star_newtonian": 3.3680017643764684,
+        "nu_critical_q1_newtonian": 0.10922780535999788,
+        "fundamental_q1_real_mode_multiplicity_on_cubic_torus": 6,
+        "heuristic_source_width_sigma": 0.4,
+        "heuristic_wave_number_1_over_sigma": 2.5,
+        "heuristic_nu_bound_at_q6_25_newtonian": 0.01747644885759966,
+        "heuristic_bound_scope": "A Newtonian spectral-amplification condition only, not an actual AQUAL threshold or a sufficient grid-resolution prescription; 2.5 is a bandwidth heuristic, not an exact lattice wavevector magnitude.",
+        "regularized_zero_field_lambda_star": 0.00033680017643764683,
+        "regularized_zero_field_nu_critical_q1": 1092.2780535999786,
+        "zero_field_scope": "At fixed delta>0 the homogeneous tangent is uniformly elliptic; its singular degeneration concerns delta->0, not this fixed-delta linearization.",
+        "root_records": [
+          {
+            "nu": 0.02,
+            "squared_wave_number": 1,
+            "nu_critical": 0.10922780535999788,
+            "maximum_gain": 5.461390267999894,
+            "z": 0.06736003528752937,
+            "status": "two_real_selectors",
+            "roots": [
+              3.620958579826923,
+              205.57442589693574
+            ],
+            "gain_at_roots": [
+              1.0,
+              1.0000000000000002
+            ],
+            "maximum_root_residual": 2.220446049250313e-16
+          },
+          {
+            "nu": 0.02,
+            "squared_wave_number": 2,
+            "nu_critical": 0.05461390267999894,
+            "maximum_gain": 2.730695133999947,
+            "z": 0.13472007057505875,
+            "status": "two_real_selectors",
+            "roots": [
+              3.9434577044867143,
+              78.82172633968418
+            ],
+            "gain_at_roots": [
+              1.0,
+              1.0000000000000002
+            ],
+            "maximum_root_residual": 2.220446049250313e-16
+          },
+          {
+            "nu": 0.02,
+            "squared_wave_number": 4,
+            "nu_critical": 0.02730695133999947,
+            "maximum_gain": 1.3653475669999735,
+            "z": 0.2694401411501175,
+            "status": "two_real_selectors",
+            "roots": [
+              5.04095898719455,
+              25.113647580329424
+            ],
+            "gain_at_roots": [
+              0.9999999999999999,
+              0.9999999999999999
+            ],
+            "maximum_root_residual": 1.1102230246251565e-16
+          },
+          {
+            "nu": 0.02,
+            "squared_wave_number": 5,
+            "nu_critical": 0.021845561071999576,
+            "maximum_gain": 1.0922780535999788,
+            "z": 0.33680017643764687,
+            "status": "two_real_selectors",
+            "roots": [
+              6.3650943516289376,
+              14.809476797830849
+            ],
+            "gain_at_roots": [
+              1.0000000000000002,
+              1.0000000000000002
+            ],
+            "maximum_root_residual": 2.220446049250313e-16
+          },
+          {
+            "nu": 0.02,
+            "squared_wave_number": 6,
+            "nu_critical": 0.01820463422666631,
+            "maximum_gain": 0.9102317113333156,
+            "z": 0.4041602117251762,
+            "status": "no_real_unit_gain_selector",
+            "roots": [],
+            "gain_at_roots": [],
+            "maximum_root_residual": 0.0
+          },
+          {
+            "nu": 0.45,
+            "squared_wave_number": 1,
+            "nu_critical": 0.10922780535999788,
+            "maximum_gain": 0.24272845635555082,
+            "z": 1.5156007939694107,
+            "status": "no_real_unit_gain_selector",
+            "roots": [],
+            "gain_at_roots": [],
+            "maximum_root_residual": 0.0
+          },
+          {
+            "nu": 0.10922780535999788,
+            "squared_wave_number": 1,
+            "nu_critical": 0.10922780535999788,
+            "maximum_gain": 1.0000000000000002,
+            "z": 0.36787944117144233,
+            "status": "double_tangency",
+            "roots": [
+              9.155177994322557
+            ],
+            "gain_at_roots": [
+              1.0
+            ],
+            "maximum_root_residual": 0.0
+          }
+        ],
+        "lower_root_expansion": [
+          {
+            "z": 0.01,
+            "lower_root_over_lambda_star": 1.0101527198538753,
+            "cubic_series": 1.0101526666666667,
+            "absolute_remainder": 5.318720863733972e-08,
+            "remainder_over_z4": 5.318720863733972
+          },
+          {
+            "z": 0.005,
+            "lower_root_over_lambda_star": 1.0050378366226604,
+            "cubic_series": 1.0050378333333332,
+            "absolute_remainder": 3.289327255018293e-09,
+            "remainder_over_z4": 5.2629236080292685
+          },
+          {
+            "z": 0.0025,
+            "lower_root_over_lambda_star": 1.0025094168711777,
+            "cubic_series": 1.0025094166666666,
+            "absolute_remainder": 2.0451107474173114e-10,
+            "remainder_over_z4": 5.235483513388317
+          }
+        ],
+        "nonuniform_small_nu_limit": [
+          {
+            "nu": 0.01,
+            "fixed_k1_gain": 0.9668808399533128,
+            "moving_integer_mode": [
+              6,
+              0,
+              0
+            ],
+            "moving_mode_gain": 0.2974584774971722
+          },
+          {
+            "nu": 0.001,
+            "fixed_k1_gain": 0.9966376635914718,
+            "moving_integer_mode": [
+              18,
+              0,
+              0
+            ],
+            "moving_mode_gain": 0.33580233807632565
+          },
+          {
+            "nu": 0.0001,
+            "fixed_k1_gain": 0.9996632565343748,
+            "moving_integer_mode": [
+              55,
+              0,
+              0
+            ],
+            "moving_mode_gain": 0.3610205006621395
+          }
+        ],
+        "source_scale_inferred_from_box": false,
+        "physical_time_instability_claimed": false,
+        "nonlinear_feedback_branch_solved": false
+      },
+      "external_field_tensor": [
+        [
+          0.9880198001564251,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.9880198001564251,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.1039066692832942
+        ]
+      ],
+      "external_field_anisotropy_ratio": 1.1172920513420093,
+      "external_field_mode_controls": [
+        {
+          "mode": [
+            1,
+            0,
+            0
+          ],
+          "squared_wave_number": 1.0,
+          "cosine_squared_to_external_gradient": 0.0,
+          "anisotropic_operator_symbol": 0.9880198001564251,
+          "lambda_star_direction": 3.3276524301657253,
+          "nu_critical_for_this_mode": 0.11055224332822554,
+          "expected_residual_gain": 0.11096307270776622,
+          "expected_affine_phase_radians": 0.0,
+          "expected_total_affine_gain_real": 0.11096307270776622,
+          "expected_total_affine_gain_imag": 0.0,
+          "trials": [
+            {
+              "epsilon": 0.001,
+              "relative_flux_tangent_error": 1.090126980550548e-06,
+              "relative_readout_tangent_error": 4.317527739076366e-06,
+              "residual_map_measured_gain_real": 0.11096300761055591,
+              "residual_map_measured_gain_imag": -6.410870282479071e-17,
+              "relative_residual_mode_gain_error": 5.866565219785324e-07,
+              "total_affine_map_measured_gain_real": 0.11096300761055591,
+              "total_affine_map_measured_gain_imag": -6.992403251771311e-17,
+              "relative_total_affine_mode_gain_error": 5.866565219785324e-07,
+              "minimum_heat_both_signs": 0.9722765551632417,
+              "minimum_hessian_both_signs": 0.9978402370764623
+            },
+            {
+              "epsilon": 0.0005,
+              "relative_flux_tangent_error": 2.7254018346573096e-07,
+              "relative_readout_tangent_error": 1.0793839169444099e-06,
+              "residual_map_measured_gain_real": 0.11096305643345947,
+              "residual_map_measured_gain_imag": 1.065535860555572e-15,
+              "relative_residual_mode_gain_error": 1.4666416810845018e-07,
+              "total_affine_map_measured_gain_real": 0.11096305643345947,
+              "total_affine_map_measured_gain_imag": 1.06451989077015e-15,
+              "relative_total_affine_mode_gain_error": 1.4666416810845018e-07,
+              "minimum_heat_both_signs": 0.986040528629421,
+              "minimum_hessian_both_signs": 0.9989190395772097
+            },
+            {
+              "epsilon": 0.00025,
+              "relative_flux_tangent_error": 6.813557311888718e-08,
+              "relative_readout_tangent_error": 2.6984597407731347e-07,
+              "residual_map_measured_gain_real": 0.11096306863918788,
+              "residual_map_measured_gain_imag": -3.814497406604007e-16,
+              "relative_residual_mode_gain_error": 3.666605687878591e-08,
+              "total_affine_map_measured_gain_real": 0.11096306863918788,
+              "total_affine_map_measured_gain_imag": -3.8467174765242526e-16,
+              "relative_total_affine_mode_gain_error": 3.666605687878591e-08,
+              "minimum_heat_both_signs": 0.9929956539635567,
+              "minimum_hessian_both_signs": 0.9994592496750588
+            }
+          ]
+        },
+        {
+          "mode": [
+            0,
+            0,
+            1
+          ],
+          "squared_wave_number": 1.0,
+          "cosine_squared_to_external_gradient": 1.0,
+          "anisotropic_operator_symbol": 1.1039066692832942,
+          "lambda_star_direction": 3.7179596098530854,
+          "nu_critical_for_this_mode": 0.09894659430847852,
+          "expected_residual_gain": 0.0993142952860763,
+          "expected_affine_phase_radians": 0.5599862158869481,
+          "expected_total_affine_gain_real": 0.08414527144220797,
+          "expected_total_affine_gain_imag": 0.052753223049280075,
+          "trials": [
+            {
+              "epsilon": 0.001,
+              "relative_flux_tangent_error": 7.747872171361688e-06,
+              "relative_readout_tangent_error": 4.317527716114584e-06,
+              "residual_map_measured_gain_real": 0.09931423702269718,
+              "residual_map_measured_gain_imag": -1.0755160057406997e-16,
+              "relative_residual_mode_gain_error": 5.866565226432331e-07,
+              "total_affine_map_measured_gain_real": 0.08414522207783569,
+              "total_affine_map_measured_gain_imag": 0.05275319210125758,
+              "relative_total_affine_mode_gain_error": 5.866565226910521e-07,
+              "minimum_heat_both_signs": 0.9722765551632415,
+              "minimum_hessian_both_signs": 0.9978402370764642
+            },
+            {
+              "epsilon": 0.0005,
+              "relative_flux_tangent_error": 1.9370597981678333e-06,
+              "relative_readout_tangent_error": 1.0793839197718033e-06,
+              "residual_map_measured_gain_real": 0.0993142807202289,
+              "residual_map_measured_gain_imag": -3.1098999381796367e-16,
+              "relative_residual_mode_gain_error": 1.4666415707092266e-07,
+              "total_affine_map_measured_gain_real": 0.0841452591011128,
+              "total_affine_map_measured_gain_imag": 0.052753215312272804,
+              "relative_total_affine_mode_gain_error": 1.466641574234467e-07,
+              "minimum_heat_both_signs": 0.9860405286294204,
+              "minimum_hessian_both_signs": 0.9989190395772122
+            },
+            {
+              "epsilon": 0.00025,
+              "relative_flux_tangent_error": 4.842705434627053e-07,
+              "relative_readout_tangent_error": 2.6984617573372074e-07,
+              "residual_map_measured_gain_real": 0.09931429164461371,
+              "residual_map_measured_gain_imag": 3.1910761964328144e-15,
+              "relative_residual_mode_gain_error": 3.666604670868966e-08,
+              "total_affine_map_measured_gain_real": 0.0841452683569318,
+              "total_affine_map_measured_gain_imag": 0.05275322111503063,
+              "relative_total_affine_mode_gain_error": 3.666604698650654e-08,
+              "minimum_heat_both_signs": 0.9929956539635565,
+              "minimum_hessian_both_signs": 0.9994592496750545
+            }
+          ]
+        },
+        {
+          "mode": [
+            1,
+            0,
+            1
+          ],
+          "squared_wave_number": 2.0,
+          "cosine_squared_to_external_gradient": 0.5,
+          "anisotropic_operator_symbol": 2.091926469439719,
+          "lambda_star_direction": 3.522806020009405,
+          "nu_critical_for_this_mode": 0.052213979294048696,
+          "expected_residual_gain": 0.09675738989045289,
+          "expected_affine_phase_radians": 0.5599862158869481,
+          "expected_total_affine_gain_real": 0.0819789015561102,
+          "expected_total_affine_gain_imag": 0.05139506005509388,
+          "trials": [
+            {
+              "epsilon": 0.001,
+              "relative_flux_tangent_error": 3.6813818420317604e-06,
+              "relative_readout_tangent_error": 1.211986721540401e-05,
+              "residual_map_measured_gain_real": 0.09675719516756934,
+              "residual_map_measured_gain_imag": 5.410952317332912e-17,
+              "relative_residual_mode_gain_error": 2.012485907009911e-06,
+              "total_affine_map_measured_gain_real": 0.08197873657472611,
+              "total_affine_map_measured_gain_imag": 0.051394956623259866,
+              "relative_total_affine_mode_gain_error": 2.0124859071781514e-06,
+              "minimum_heat_both_signs": 0.9732864113916097,
+              "minimum_hessian_both_signs": 0.9960182211349821
+            },
+            {
+              "epsilon": 0.0005,
+              "relative_flux_tangent_error": 9.203225912191516e-07,
+              "relative_readout_tangent_error": 3.0299846636963883e-06,
+              "residual_map_measured_gain_real": 0.09675734120968248,
+              "residual_map_measured_gain_imag": 2.261902825596061e-16,
+              "relative_residual_mode_gain_error": 5.031219886136937e-07,
+              "total_affine_map_measured_gain_real": 0.08197886031072212,
+              "total_affine_map_measured_gain_imag": 0.05139503419710925,
+              "relative_total_affine_mode_gain_error": 5.031219885769085e-07,
+              "minimum_heat_both_signs": 0.986551748336234,
+              "minimum_hessian_both_signs": 0.9980057101484937
+            },
+            {
+              "epsilon": 0.00025,
+              "relative_flux_tangent_error": 2.3007924054696287e-07,
+              "relative_readout_tangent_error": 7.574972838898609e-07,
+              "residual_map_measured_gain_real": 0.09675737772025646,
+              "residual_map_measured_gain_imag": -1.071530439015615e-16,
+              "relative_residual_mode_gain_error": 1.2578053673974793e-07,
+              "total_affine_map_measured_gain_real": 0.08197889124476003,
+              "total_affine_map_measured_gain_imag": 0.051395053590595534,
+              "relative_total_affine_mode_gain_error": 1.2578053677833753e-07,
+              "minimum_heat_both_signs": 0.9932528516710828,
+              "minimum_hessian_both_signs": 0.9990020031158606
+            }
+          ]
+        },
+        {
+          "mode": [
+            2,
+            0,
+            0
+          ],
+          "squared_wave_number": 4.0,
+          "cosine_squared_to_external_gradient": 0.0,
+          "anisotropic_operator_symbol": 3.9520792006257004,
+          "lambda_star_direction": 3.3276524301657253,
+          "nu_critical_for_this_mode": 0.027638060832056385,
+          "expected_residual_gain": 0.08728664454148258,
+          "expected_affine_phase_radians": 0.0,
+          "expected_total_affine_gain_real": 0.08728664454148258,
+          "expected_total_affine_gain_imag": 0.0,
+          "trials": [
+            {
+              "epsilon": 0.001,
+              "relative_flux_tangent_error": 4.359967921456014e-06,
+              "relative_readout_tangent_error": 2.4710827190303988e-05,
+              "residual_map_measured_gain_real": 0.08728612113933468,
+              "residual_map_measured_gain_imag": -9.950081460614516e-17,
+              "relative_residual_mode_gain_error": 5.996360046259338e-06,
+              "total_affine_map_measured_gain_real": 0.08728612113933468,
+              "total_affine_map_measured_gain_imag": -9.981515675170853e-17,
+              "relative_total_affine_mode_gain_error": 5.996360046259338e-06,
+              "minimum_heat_both_signs": 0.9750845255358239,
+              "minimum_hessian_both_signs": 0.9932248134173097
+            },
+            {
+              "epsilon": 0.0005,
+              "relative_flux_tangent_error": 1.0901269801417706e-06,
+              "relative_readout_tangent_error": 6.1778041354872775e-06,
+              "residual_map_measured_gain_real": 0.08728651369042285,
+              "residual_map_measured_gain_imag": 1.2775509841623988e-16,
+              "relative_residual_mode_gain_error": 1.499096000436487e-06,
+              "total_affine_map_measured_gain_real": 0.08728651369042285,
+              "total_affine_map_measured_gain_imag": 1.2559117507166162e-16,
+              "relative_total_affine_mode_gain_error": 1.499096000436487e-06,
+              "minimum_heat_both_signs": 0.9874606493783119,
+              "minimum_hessian_both_signs": 0.9966038908226771
+            },
+            {
+              "epsilon": 0.00025,
+              "relative_flux_tangent_error": 2.725401831496468e-07,
+              "relative_readout_tangent_error": 1.544457081918884e-06,
+              "residual_map_measured_gain_real": 0.08728661182868587,
+              "residual_map_measured_gain_imag": -9.201389391853099e-17,
+              "relative_residual_mode_gain_error": 3.747743641586828e-07,
+              "total_affine_map_measured_gain_real": 0.08728661182868587,
+              "total_affine_map_measured_gain_imag": -9.637257009439329e-17,
+              "relative_total_affine_mode_gain_error": 3.747743641586828e-07,
+              "minimum_heat_both_signs": 0.993709784530988,
+              "minimum_hessian_both_signs": 0.9982998107225134
+            }
+          ]
+        }
+      ],
+      "anisotropy_regime_examples": [
+        {
+          "y": 1e-08,
+          "delta_over_y": 10000.0,
+          "mu_regularized": 0.00010000999899995001,
+          "anisotropy_ratio_regularized": 1.0000999800019998,
+          "anisotropy_ratio_unregularized": 1.9999999950000003
+        },
+        {
+          "y": 1e-06,
+          "delta_over_y": 100.00000000000001,
+          "mu_regularized": 0.00010099989950005062,
+          "anisotropy_ratio_regularized": 1.0098999999510034,
+          "anisotropy_ratio_unregularized": 1.9999995000009834
+        },
+        {
+          "y": 0.0001,
+          "delta_over_y": 1.0,
+          "mu_regularized": 0.00019998500111655587,
+          "anisotropy_ratio_regularized": 1.4999375067700589,
+          "anisotropy_ratio_unregularized": 1.9999500098326584
+        },
+        {
+          "y": 0.001,
+          "delta_over_y": 0.1,
+          "mu_regularized": 0.0010994006661136158,
+          "anisotropy_ratio_regularized": 1.9085877229643824,
+          "anisotropy_ratio_unregularized": 1.999500982658077
+        },
+        {
+          "y": 0.01,
+          "delta_over_y": 0.01,
+          "mu_regularized": 0.010049616711979577,
+          "anisotropy_ratio_regularized": 1.985195808920296,
+          "anisotropy_ratio_unregularized": 1.9950976557696734
+        },
+        {
+          "y": 0.1,
+          "delta_over_y": 0.001,
+          "mu_regularized": 0.0956601102343886,
+          "anisotropy_ratio_regularized": 1.9581302760698258,
+          "anisotropy_ratio_unregularized": 1.9591329227533842
+        },
+        {
+          "y": 1.8,
+          "delta_over_y": 5.555555555555556e-05,
+          "mu_regularized": 0.9880198001564251,
+          "anisotropy_ratio_regularized": 1.1172920513420093,
+          "anisotropy_ratio_unregularized": 1.1173039239708726
+        }
+      ],
+      "affine_scope": "Independent heat-kernel Gaussian quadrature on the universal cover versus periodic Fourier evaluation at translated coordinates. No globally periodic affine potential is assumed.",
+      "affine_coordinates_compared": [
+        {
+          "point": [
+            0.2,
+            0.4,
+            0.7
+          ],
+          "Phi_cover_quadrature": 1.4211453795624824,
+          "Phi_tilt_identity": 1.4211453795624822,
+          "absolute_Phi_identity_error": 2.220446049250313e-16,
+          "maximum_map_identity_error": 4.440892098500626e-16,
+          "maximum_hessian_translation_error": 2.1510571102112408e-14,
+          "density_cover_quadrature": 0.9797040905565062,
+          "density_translated_periodic": 0.979704090556493,
+          "absolute_density_translation_error": 1.3211653993039363e-14,
+          "density_unshifted_periodic": 0.9730330879993343,
+          "density_change_at_same_coordinate": 0.006671002557171901,
+          "quadrature_Phi_refinement_difference": 2.220446049250313e-16,
+          "quadrature_hessian_refinement_difference": 2.0122792321330962e-16
+        },
+        {
+          "point": [
+            1.1,
+            0.3,
+            1.8
+          ],
+          "Phi_cover_quadrature": 2.920977531047424,
+          "Phi_tilt_identity": 2.9209775310474235,
+          "absolute_Phi_identity_error": 4.440892098500626e-16,
+          "maximum_map_identity_error": 4.440892098500626e-16,
+          "maximum_hessian_translation_error": 1.1052248526099984e-14,
+          "density_cover_quadrature": 1.0028320098182966,
+          "density_translated_periodic": 1.0028320098182884,
+          "absolute_density_translation_error": 8.215650382226158e-15,
+          "density_unshifted_periodic": 1.002986842658136,
+          "density_change_at_same_coordinate": -0.0001548328398395249,
+          "quadrature_Phi_refinement_difference": 0.0,
+          "quadrature_hessian_refinement_difference": 9.71445146547012e-17
+        },
+        {
+          "point": [
+            2.0,
+            1.7,
+            3.1
+          ],
+          "Phi_cover_quadrature": 4.757966302124719,
+          "Phi_tilt_identity": 4.757966302124719,
+          "absolute_Phi_identity_error": 0.0,
+          "maximum_map_identity_error": 8.881784197001252e-16,
+          "maximum_hessian_translation_error": 2.2812264230398505e-14,
+          "density_cover_quadrature": 0.9842291183964335,
+          "density_translated_periodic": 0.984229118396448,
+          "absolute_density_translation_error": 1.454392162258955e-14,
+          "density_unshifted_periodic": 0.9900583136518873,
+          "density_change_at_same_coordinate": -0.0058291952554538895,
+          "quadrature_Phi_refinement_difference": 0.0,
+          "quadrature_hessian_refinement_difference": 4.683753385137379e-17
+        },
+        {
+          "point": [
+            3.2,
+            2.8,
+            0.5
+          ],
+          "Phi_cover_quadrature": 1.0572120827640712,
+          "Phi_tilt_identity": 1.057212082764071,
+          "absolute_Phi_identity_error": 2.220446049250313e-16,
+          "maximum_map_identity_error": 4.440892098500626e-16,
+          "maximum_hessian_translation_error": 1.1329550976637038e-14,
+          "density_cover_quadrature": 1.0170348666193083,
+          "density_translated_periodic": 1.0170348666193123,
+          "absolute_density_translation_error": 3.9968028886505635e-15,
+          "density_unshifted_periodic": 1.022912515477951,
+          "density_change_at_same_coordinate": -0.005877648858642726,
+          "quadrature_Phi_refinement_difference": 2.220446049250313e-16,
+          "quadrature_hessian_refinement_difference": 4.85722573273506e-17
+        },
+        {
+          "point": [
+            4.3,
+            3.9,
+            4.8
+          ],
+          "Phi_cover_quadrature": 7.061806276483999,
+          "Phi_tilt_identity": 7.061806276483999,
+          "absolute_Phi_identity_error": 0.0,
+          "maximum_map_identity_error": 8.881784197001252e-16,
+          "maximum_hessian_translation_error": 1.0335482469869817e-14,
+          "density_cover_quadrature": 1.0269802683488325,
+          "density_translated_periodic": 1.0269802683488276,
+          "absolute_density_translation_error": 4.884981308350689e-15,
+          "density_unshifted_periodic": 1.0267764413102505,
+          "density_change_at_same_coordinate": 0.00020382703858201623,
+          "quadrature_Phi_refinement_difference": 0.0,
+          "quadrature_hessian_refinement_difference": 2.42861286636753e-16
+        },
+        {
+          "point": [
+            5.7,
+            5.1,
+            5.9
+          ],
+          "Phi_cover_quadrature": 8.672847306497392,
+          "Phi_tilt_identity": 8.672847306497392,
+          "absolute_Phi_identity_error": 0.0,
+          "maximum_map_identity_error": 0.0,
+          "maximum_hessian_translation_error": 8.849589622340176e-15,
+          "density_cover_quadrature": 0.985572163819219,
+          "density_translated_periodic": 0.9855721638192183,
+          "absolute_density_translation_error": 6.661338147750939e-16,
+          "density_unshifted_periodic": 0.9900884561057498,
+          "density_change_at_same_coordinate": -0.004516292286530832,
+          "quadrature_Phi_refinement_difference": 0.0,
+          "quadrature_hessian_refinement_difference": 1.249000902703301e-16
+        }
+      ],
+      "affine_maximum_density_change_at_fixed_coordinate": 0.006671002557171901,
+      "baseline_engine_unchanged": true,
+      "baseline_engine_sha256": "93c19e7555d1765218efa49982c48073160d9547db3af5c2fc3b2f94c81e964e",
+      "supplement_driver_sha256": "9afe3c1fb59b0ba276841aed9d536f6c3a4bd06eff13b25b611f857adeff8228",
+      "supplement_results_sha256": "b14d94046ffa41eb8fa1bf751d2c9ea77631945265c8196cb277d6ee03d97db2"
+    },
+    "prospective_policy": {
+      "record_id": "tcgs-feedback-boundary-background-v10.3",
+      "schema_version": "1.0",
+      "model_revision": "V10.3",
+      "record_kind": "prospective_design_record",
+      "recorded_on": "2026-11-29",
+      "date_provenance": "session date; not independent timestamping",
+      "extends": "constitutive_feedback_registration_v10_2.json",
+      "independently_timestamped_preregistration": false,
+      "complete_prefit_protocol": false,
+      "complete_physical_feedback_model": false,
+      "physical_execution_ready": false,
+      "nonuniform_physical_feedback_solved": false,
+      "physical_Q2_computed": false,
+      "observational_joint_fit_executed": false,
+      "scientific_status_vocabulary": {
+        "MAP": "Declared cartographic proposal or prospective design choice",
+        "MD": "Mathematical derivation under explicit hypotheses",
+        "NR": "Numerical report with finite computational scope",
+        "OQ": "Open requirement",
+        "REJ": "Rejected inference or prohibited unregistered substitution"
+      },
+      "primary_boundary_and_background": {
+        "status": "MAP",
+        "boundary_choice": "localized isolated perturbation in an independently declared nonzero external field",
+        "potential_decomposition": "U(x)=p_e dot x + u(x), with p_e the declared constant potential gradient",
+        "far_field_condition": "grad u(x) -> 0 as |x| -> infinity in the adopted isolated formulation",
+        "source_scope": "A localized source with independently registered physical mass, source scale, external environment and boundary data.",
+        "computational_truncation": "Any finite outer boundary approximates the isolated perturbation problem; its location is a numerical parameter and must be varied independently of the source scale.",
+        "periodic_box_role": "auxiliary operator, manufactured-mode and implementation verification only",
+        "periodic_box_is_primary_physical_boundary": false,
+        "periodic_fundamental_wavelength_is_source_structure": false,
+        "source_scale_may_be_set_from_box_size": false,
+        "background_registration": {
+          "status": "OQ",
+          "target_kinematics_independent": true,
+          "nonzero_background_required_for_primary_tangent": true,
+          "numerical_physical_value": null,
+          "value_provenance": null,
+          "canonical_flux_variable": "p_e=grad U_e",
+          "physical_vs_newtonian_convention": "Declare whether the environmental input is a physical or Newtonian-reference acceleration and the model-dependent conversion; do not exchange them by notation.",
+          "sign_convention": "State the sign relating the measured acceleration to grad U. If U_e=-g_e dot x is used, p_e=-g_e and the readout tilt is b=g_e/U_star=-p_e/U_star.",
+          "orientation": "Register p_e/|p_e| relative to source geometry and, for periodic verification, the reciprocal lattice.",
+          "physical_units": "Register acceleration, potential, length, gravitational constant and source-mass units together.",
+          "independent_environmental_data_required": true,
+          "target_by_target_background_retuning": false
+        }
+      },
+      "constitutive_choice_retained": {
+        "status": "MAP",
+        "law": "mu_beta(y)=1-exp(-y-beta*y^3)",
+        "primary_beta": 0.45,
+        "primary_beta_support": [
+          0.45
+        ],
+        "fit_beta": false,
+        "new_softening_parameter": false,
+        "sensitivity_beta_values": [
+          0.0,
+          0.05,
+          0.1,
+          0.2,
+          0.45,
+          1.0
+        ],
+        "sensitivity_role": "descriptive analytical sensitivity, not selection from later observational outcomes",
+        "regularized_control_law": "mu_beta_delta(y)=delta+(1-delta)*mu_beta(y)",
+        "retained_control_delta": 0.0001,
+        "physical_regularization_or_limit_policy": "OQ; a numerical floor is not a physical calibration",
+        "zero_field_tangent": "At every fixed delta>0 the tangent delta*I is uniformly elliptic; degeneracy occurs only in the unregularized limit.",
+        "external_field_tangent": "A_e=mu_e*I+y_e*mu_e_prime*e_hat tensor e_hat, y_e=|p_e|/a_star and e_hat=p_e/|p_e|.",
+        "anisotropy_scope": "The eigenvalue ratio is 1+y_e*mu_e_prime/mu_e. The factor-two asymptote requires delta << y_e << 1 at fixed beta; at fixed delta with y_e/delta -> 0 the ratio tends to one."
+      },
+      "source_assignment_and_transport": {
+        "status": "MAP",
+        "periodic_external_field_control": {
+          "field_equation_uses_total_gradient": true,
+          "total_gradient": "p_e+grad u",
+          "readout_input": "Phi_0=-(u-mean(u))/U_star",
+          "input_scope": "periodic perturbation u in the auxiliary external-field control",
+          "background_subtraction_is_an_explicit_new_assignment": true,
+          "background_subtraction_is_only_an_additive_constant_gauge": false,
+          "automatic_physical_extension_to_isolated_readout": false
+        },
+        "total_affine_input": {
+          "status": "MD",
+          "identity": "C_lambda^nu[b dot x+v](x)=b dot x+(lambda/2)*|b|^2+C_lambda^nu[v](x+lambda*b)",
+          "map_identity": "T_b(x)=T_0(x+lambda*b)",
+          "density_identity": "rho_b(x)=rho_0(x+lambda*b)",
+          "pointwise_density_invariance_at_fixed_coordinates": false,
+          "ordinary_periodic_FFT_of_affine_exponential_is_valid": false,
+          "universal_cover_or_equivalent_quasiperiodic_treatment_required": true,
+          "fixed_coordinate_linear_multiplier": "m_e,k*exp(i*lambda*k dot b)",
+          "unit_eigenvalue_condition": "m_e,k=1 and lambda*k dot b in 2*pi*Z",
+          "transported_source_comparison": "Translating the source by the same amount removes the phase but requires explicit registration; it is not equality at fixed source coordinates.",
+          "total_affine_and_perturbation_assignments_silently_interchangeable": false
+        },
+        "isolated_reference_measure": {
+          "status": "OQ",
+          "selected_measure": null,
+          "physical_mass_normalization": null,
+          "stationary_background": null,
+          "blocks_physical_feedback_execution": true,
+          "uniform_probability_measure_on_R3_available": false,
+          "blind_V_to_infinity_transfer_allowed": false,
+          "reason": "The torus contrast uses uniform reference density 1/V. Increasing V changes that density and lambda_star; an isolated finite-mass measure and its physical background have not been derived.",
+          "possible_construction_not_yet_selected": "A weighted pullback r_0(T(x))*det DT(x) is available once r_0, its mass and its physical background are independently specified.",
+          "weighted_pullback_has_uniform_torus_Fourier_gain_automatically": false,
+          "weighted_linear_response": "For a smooth fixed r_0 and the perturbation readout near the identity, the first density variation is -(lambda/U_star)*div[r_0*grad(exp(nu*lambda*Delta)u)]; gradients of r_0 generally destroy Fourier diagonality."
+        }
+      },
+      "normalization_and_selector_policy": {
+        "status": "MAP",
+        "U_star_positive": true,
+        "U_star_independent_of_lambda": true,
+        "U_star_independent_of_nu": true,
+        "U_star_independent_of_feedback_iterates": true,
+        "retained_fixture_U_star": 0.1706249626380529,
+        "retained_fixture_U_star_is_physical_calibration": false,
+        "physical_U_star_registration": "OQ; fix from independently declared source/reference data before closure evaluation.",
+        "selector_admissibility": "The common equations and independently registered source, boundary, mass and branch conditions constrain the admissible selector subset.",
+        "selector_subset_may_be_empty_or_nonunique": true,
+        "unique_universal_lambda_claimed": false,
+        "semigroup_scope": "One fixed initial perturbation readout and one fixed nu; separately solved coupled fields need additional source comparison structure."
+      },
+      "physical_acceleration_scale": {
+        "status": "MAP/OQ",
+        "primary_route": "SOURCE_RULE_ONLY",
+        "formula": "a_star=xi*c^2*mean_Sigma(|H|)=kappa*c^2/L_src",
+        "parameter_identity": "kappa=xi*L_src*mean_Sigma(|H|)",
+        "physical_a_star_value": null,
+        "physical_a_star_value_provenance": null,
+        "numerical_value_derived_by_framework": false,
+        "complete_kappa_L_src_calibration": false,
+        "fit_a_star_to_target_kinematics": false,
+        "a_star_prior_for_primary_fit": null,
+        "invent_or_adopt_a_star_prior_without_registration": false,
+        "indirect_retuning_of_xi_kappa_L_src_or_averaging_to_absorb_deficit": false,
+        "must_be_registered_before_target_kinematics": [
+          "admissible source geometry and immersion X",
+          "definition, sign and normalization of the curvature scalar H",
+          "carrier Sigma and the averaging measure/domain",
+          "dimensionless coefficient xi and its independent provenance",
+          "source length L_src and the associated kappa rule",
+          "physical length, potential, acceleration, mass and G conventions",
+          "a common transferable rule across all tested domains"
+        ],
+        "xi_value": null,
+        "xi_provenance": null,
+        "kappa_value": null,
+        "L_src_value": null,
+        "curvature_average_value": null,
+        "missing_calibration_blocks_observational_fit": true,
+        "legacy_algebraic_plot_scale": {
+          "value_m_s_minus2": 1.2e-10,
+          "role": "retained illustrative algebraic plotting convention",
+          "is_primary_physical_calibration": false
+        },
+        "legacy_code_unit_fixture_scale": {
+          "value": 0.13270503772713213,
+          "role": "retained frozen numerical fixture value",
+          "is_physical_acceleration_in_SI": false
+        },
+        "normative_source": {
+          "bib_key": "Arellano2026Counterduction",
+          "doi": "10.20944/preprints202511.1472.v2",
+          "section": "8.2",
+          "printed_page": 13,
+          "equations": [
+            30,
+            31
+          ],
+          "scope": "The embedding rule explains the scale in kind but does not yet derive its measured numerical value; geometry, curvature, averaging and coefficient must be fixed independently of galaxy kinematics."
+        }
+      },
+      "analytical_scale_sensitivity": {
+        "status": "MD",
+        "assumptions": "Unregularized mu_beta, fixed beta>=0, g_bar>0 held fixed, a_star>0, and the algebraic comparison x=y*mu_beta(y), nu_beta=y/x.",
+        "logarithmic_slope": "L_mu=y*mu_beta_prime(y)/mu_beta(y)>0",
+        "derivative": "d ln nu_beta(g_bar/a_star) / d ln a_star = L_mu/(1+L_mu)>0",
+        "derivation": "d ln x/d ln y=1+L_mu and ln nu_beta=ln y-ln x, while d ln x/d ln a_star=-1.",
+        "interpretation": "Increasing a_star raises the algebraic boost and can partially compensate the fixed-scale deficit identified by Proposition14.2.",
+        "implies_exact_match_to_all_template_points": false,
+        "licenses_acceleration_scale_fit": false,
+        "is_a_global_external_field_AQUAL_response_formula": false
+      },
+      "spectral_and_numerical_scope": {
+        "neutral_criticality_is_nonlinear_branch_proof": false,
+        "iteration_instability_is_physical_time_evolution": false,
+        "directional_scale_on_uniform_periodic_reference": "lambda_star,e(k_hat)=U_star*V*[mu_e+y_e*mu_e_prime*(k_hat dot e_hat)^2]/(4*pi*G)",
+        "directional_scale_transfers_to_isolated_weighted_measure_automatically": false,
+        "transverse_preference_scope": "At fixed |k| the transverse direction minimizes the directional scale, if that direction is in the reciprocal lattice. The first lattice mode requires minimizing the full root over admissible wave vectors.",
+        "nonlinear_wall_orientation_proved": false,
+        "unit_gain_bound_is_grid_size_rule": false,
+        "separate_numerical_requirements": [
+          "representation of the declared modal band",
+          "convergence of nonlinear harmonic content and Hessian fields",
+          "heat-field positivity with an adequate finite-precision margin",
+          "appropriate positive-kernel or higher-precision evaluation when FFT cancellation dominates",
+          "raw mass residual and density refinement",
+          "boundary-truncation convergence independent of source and regularization scales"
+        ],
+        "legacy_nu_0p02_failure_is_resolved_by_larger_N_alone": false,
+        "numerical_screens_are_independently_preregistered": false,
+        "smoothing_and_spatial_limits_automatically_interchangeable": false
+      },
+      "relation_to_gate_F2": {
+        "shared_ingredients": "Constitutive law, declared external-field convention, units and independently registered physical scale can be shared.",
+        "one_periodic_background_cube_solves_Cassini": false,
+        "tangent_anisotropy_is_physical_Q2_prediction": false,
+        "global_solar_system_boundary_problem_still_required": true,
+        "source_geometry_and_matching_conditions_are_application_specific": true,
+        "measurement_release_and_likelihood_must_be_declared": true,
+        "overlapping_Cassini_measurements_are_independent_factors": false
+      },
+      "open_before_physical_execution": [
+        "independent physical curvature/scale calibration and complete transferable source rule",
+        "external-field magnitude, sign, physical-versus-Newtonian convention, orientation and provenance",
+        "isolated reference measure, mass normalization and stationary background",
+        "compatible isolated source-to-readout assignment and its nonlinear equations",
+        "nonuniform branch admissibility, existence and numerical resolution",
+        "global Solar-System external-field solution and signed quadrupole prediction",
+        "complete observational sample, likelihood, nuisance rules and held-out assessment protocol"
+      ],
+      "failure_and_amendment_policy": {
+        "preserve_prior_results_and_scope": true,
+        "unregistered_target_specific_retuning": false,
+        "new_parameters_or_family_changes_require_separate_prospective_record": true,
+        "candidate_failure_scope": "A valid failure rejects the registered candidate and boundary/source realization under its declared assumptions; it does not establish a general failure of all admissible maps."
+      }
+    },
+    "claim_records": [
+      {
+        "claim": "v10_3_two_unit_gain_selectors",
+        "status": "MD",
+        "basis_or_requirement": "For z=nu*|k|^2*lambda_star in (0,1/e), two positive linear unit-gain selectors are -W_0(-z)/(nu*|k|^2) and -W_-1(-z)/(nu*|k|^2). They merge at a double tangency when z=1/e; no real unit-gain selector exists above that threshold.",
+        "paper_status": "MD",
+        "paper_location": "V10.3 spectral threshold analysis; tcgs_feedback_spectrum_external_field_results.json"
+      },
+      {
+        "claim": "v10_3_periodic_fundamental_shell",
+        "status": "MD",
+        "basis_or_requirement": "For the isotropic constant-permeability comparison at fixed positive nu, the lower root increases with |k|^2. The first available neutral shell on a cubic torus is fundamental and has six real modes. Its wavelength is set by the box, not independently selected from the source.",
+        "paper_status": "MD",
+        "paper_location": "V10.3 periodic spectrum and boundary registration"
+      },
+      {
+        "claim": "v10_3_nonuniform_small_nu_limit",
+        "status": "MD",
+        "basis_or_requirement": "Fixed Fourier modes approach lambda/lambda_star as nu tends to zero, but this convergence is not uniform over the unbounded spectrum. Formal infinite-dimensional neutrality at lambda=lambda_star and nu=0 is not an established nonlinear branch.",
+        "paper_status": "MD",
+        "paper_location": "V10.3 spectral limit analysis"
+      },
+      {
+        "claim": "v10_3_external_field_tangent",
+        "status": "MD",
+        "basis_or_requirement": "At nonzero p_e=grad U_e the tensor is A_e=mu_e I+y_e mu_prime_e e tensor e. For the explicitly background-subtracted periodic readout, lambda_star,e(khat)=U_star V[khat^T A_e khat]/(4 pi G). Directional ordering is conditional on wavelength and lattice availability; no nonlinear wall morphology follows. The retained positive-delta zero-field tangent is uniformly elliptic.",
+        "paper_status": "MD",
+        "paper_location": "V10.3 external-field tangent; tcgs_feedback_spectrum_external_field_results.json"
+      },
+      {
+        "claim": "v10_3_affine_Hopf_Cole_translation",
+        "status": "MD",
+        "basis_or_requirement": "The total-affine heat map satisfies C_lambda[b.x+v](x)=b.x+lambda|b|^2/2+C_lambda[v](x+lambda b). Map, Hessian and density translate. A fixed-coordinate linear feedback multiplier has phase exp(i lambda k.b), so unit gain also requires phase one.",
+        "paper_status": "MD",
+        "paper_location": "V10.3 affine input analysis; external-field control summary"
+      },
+      {
+        "claim": "v10_3_weighted_reference_derivative",
+        "status": "MD",
+        "basis_or_requirement": "At the identity map a fixed smooth reference measure r0(T)detDT has derivative -(lambda/U_star)div[r0 grad(exp(nu lambda Delta)u)]. A variable r0 changes the tangent and generally removes Fourier diagonalization. The uniform-torus formula does not automatically apply to an isolated weighted readout.",
+        "paper_status": "MD",
+        "paper_location": "V10.3 isolated reference-measure requirement"
+      },
+      {
+        "claim": "v10_3_acceleration_scale_compensation",
+        "status": "MD",
+        "basis_or_requirement": "At fixed baryonic acceleration, implicit x=y mu(y) with x=g_bar/a_star gives d log nu_mu/d log a_star=y mu_prime/(mu+y mu_prime)>0 for the stated monotone law. An increased scale can partly compensate fixed-scale underprediction, so the beta-ordering theorem cannot supply an unrestricted fitted-scale bound.",
+        "paper_status": "MD",
+        "paper_location": "V10.3 acceleration-scale sensitivity and source-rule registration"
+      },
+      {
+        "claim": "v10_3_manufactured_spectral_external_controls",
+        "status": "NR",
+        "basis_or_requirement": "All 27 controls pass: Lambert-W roots and tangency, fixed-mode expansion and nonuniform limit, centered flux/readout derivatives for four modes, directional and floor-regime checks, independent whole-space Gaussian quadrature for the affine identity, translated density, and unchanged engine hash. These are mathematical and manufactured operator controls, not a nonlinear field or feedback solution.",
+        "paper_status": "NR",
+        "paper_location": "tcgs_feedback_spectrum_external_field_results.json; verification block"
+      },
+      {
+        "claim": "v10_3_boundary_background_choice",
+        "status": "MAP",
+        "basis_or_requirement": "The prospective physical choice is a localized source embedded in an independently registered nonzero external field, with an isolated perturbation boundary condition. Periodic boxes serve auxiliary numerical controls; box and truncation scales cannot be promoted to source invariants.",
+        "paper_status": "MAP",
+        "paper_location": "feedback_boundary_background_registration_v10_3.json"
+      },
+      {
+        "claim": "v10_3_periodic_residual_assignment",
+        "status": "MAP",
+        "basis_or_requirement": "For the auxiliary external-field control, U=p_e.x+u and Phi0=-(u-mean u)/U_star, while total p_e+grad u remains in the constitutive flux. This background-subtracted assignment is explicit and distinct from a total-affine or transported-source comparison.",
+        "paper_status": "MAP",
+        "paper_location": "FEEDBACK_BOUNDARY_BACKGROUND_POLICY_V10_3.md"
+      },
+      {
+        "claim": "v10_3_source_only_acceleration_policy",
+        "status": "MAP",
+        "basis_or_requirement": "The primary physical a_star must come from the independently registered source/embedding curvature rule. No free a_star fit or empirical prior is introduced. The coefficient, carrier, averaging, physical value and provenance remain unprovided, so physical execution is blocked. Beta=0.45 and U_star independence from lambda, nu and iterates remain unchanged.",
+        "paper_status": "MAP",
+        "paper_location": "feedback_boundary_background_registration_v10_3.json; physical_acceleration_scale"
+      },
+      {
+        "claim": "v10_3_nonuniform_feedback_branch",
+        "status": "OQ",
+        "basis_or_requirement": "No nonuniform nonlinear feedback branch, existence or stability result is constructed. Linear neutrality alone is insufficient, including at the double tangency and formal zero-viscosity degeneracy.",
+        "paper_status": "OQ",
+        "paper_location": "V10.3 spectral analysis; Gate E"
+      },
+      {
+        "claim": "v10_3_isolated_reference_measure",
+        "status": "OQ",
+        "basis_or_requirement": "The torus unit-mass reference density 1/V has no normalized uniform infinite-volume continuation. An isolated coupled readout still requires independently registered reference measure, mass normalization and stationary background, followed by its own derivative and convergence analysis.",
+        "paper_status": "OQ",
+        "paper_location": "V10.3 boundary and reference-measure registration"
+      },
+      {
+        "claim": "v10_3_physical_scale_registration",
+        "status": "OQ",
+        "basis_or_requirement": "The physical acceleration scale and source-derived coefficient, embedding, curvature averaging and provenance are undetermined. Code-unit a_star and a general cosmological dimensional expression do not fill this requirement. The physical test remains blocked.",
+        "paper_status": "OQ",
+        "paper_location": "FEEDBACK_BOUNDARY_BACKGROUND_POLICY_V10_3.md"
+      },
+      {
+        "claim": "v10_3_global_Q2_and_joint_fit",
+        "status": "OQ",
+        "basis_or_requirement": "A common constitutive routine and external-field convention do not replace the global Solar-System boundary-value calculation. Physical Q2 and the joint observational likelihood remain uncomputed; the prospective record is incomplete and not independently timestamped.",
+        "paper_status": "OQ",
+        "paper_location": "Gate F2; feedback_boundary_background_registration_v10_3.json"
+      },
+      {
+        "claim": "v10_3_branch_or_instability_from_neutrality",
+        "status": "REJ",
+        "basis_or_requirement": "A unit linear multiplier does not prove a nonlinear feedback branch, selected morphology, nonlinear stability, or physical-time Jeans instability. Selector comparison and algorithmic iteration are not ontic time evolution.",
+        "paper_status": "REJ",
+        "paper_location": "V10.3 spectral interpretation"
+      },
+      {
+        "claim": "v10_3_grid_resolution_from_nu_bound",
+        "status": "REJ",
+        "basis_or_requirement": "The heuristic Newtonian bound nu<=0.01747645 for |k|~1/sigma_b=2.5 is an amplification condition, not an actual AQUAL threshold, an exact lattice mode, or a sufficient grid-resolution prescription. Spatial, heat and Hessian accuracy still require separate verification.",
+        "paper_status": "REJ",
+        "paper_location": "V10.3 resolution scope; spectral control summary"
+      },
+      {
+        "claim": "v10_3_pointwise_affine_density_invariance",
+        "status": "REJ",
+        "basis_or_requirement": "An affine initial slope generally translates the determinant density; it does not leave it unchanged at fixed coordinates. Treating an affine exponential as an ordinary periodic scalar or dropping its feedback phase is not an accepted implementation.",
+        "paper_status": "REJ",
+        "paper_location": "V10.3 affine identity and independent Gaussian-quadrature control"
+      }
+    ],
+    "preservation": {
+      "historical_ledger_rows_preserved_in_original_order": 108,
+      "current_rows_appended": 18,
+      "historical_json_blocks_and_lists_preserved": true,
+      "superseded_metadata_directory": "baseline/v10_2_before_spectral_review/",
+      "superseded_metadata_files": [
+        "README.md",
+        "VERSION",
+        "CITATION.cff",
+        "zenodo.json",
+        "CLAIM_STATUS_LEDGER.csv",
+        "NUMERICAL_RESULTS_SUMMARY.json"
+      ],
+      "previous_numerical_engines_and_outputs_unchanged": true,
+      "new_physical_experiment_or_observational_fit": false,
+      "arithmetic_execution_added": false
     }
   }
 }

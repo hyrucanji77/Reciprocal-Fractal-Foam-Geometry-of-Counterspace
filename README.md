@@ -8,7 +8,7 @@
 NUEVO ESTANDAR BIOTROPICAL NEBIOT, Colombia  
 [harellano@unal.edu.co](mailto:harellano@unal.edu.co)
 
-**Version:** `10.0.2-predeposit` · **Main manuscripts:** V10.2, 29 November 2026 · **Arithmetic supplement:** V10 revised, retained unchanged · **License:** [CC BY 4.0](LICENSE.txt)
+**Version:** `10.0.3-predeposit` · **Main manuscripts:** V10.3, 29 November 2026 · **Arithmetic supplement:** V10 revised, retained unchanged · **License:** [CC BY 4.0](LICENSE.txt)
 
 This repository accompanies two papers on reciprocal-foam geometry, conservative four-dimensional discretization, and conditional convex scalar readouts, together with a separate arithmetic supplement. It contains the compiled PDFs, Python programs, numerical records, figures, bibliographies, and the claim-status ledger. **LaTeX source documents are not included.**
 
@@ -22,7 +22,38 @@ This repository accompanies two papers on reciprocal-foam geometry, conservative
 
 The preceding **V9-B revised / 9.0.2-predeposit** release fixed the sign of the gravitational candidate to $s_U=-1$, supplied its local sign checks, and made the arithmetic supplement self-contained. No numerical program or physical experiment was rerun for that release. **V10 adds separately executed cochain and three-dimensional scalar calculations**, while preserving the V9-B numerical files and the arithmetic mathematics. The established paper filenames are retained for compatibility; the PDFs and citation metadata identify their respective revisions.
 
-## V10.2 constitutive controls and feedback registration
+## V10.3 spectral thresholds and external-field registration
+
+The methods paper is now **113 pages with 44 numbered references** and the companion **41 pages with 51 numbered references**. The revision adds both Lambert-W unit-gain selectors, the tangency and mode-degeneracy qualifications, the anisotropic external-field tangent, and an exact affine Hopf–Cole translation identity. All prior manuscript lines, equation numbers, labels, section order, external links and reference order are preserved. The arithmetic material and established numerical engines remain unchanged.
+
+Run the additional deterministic controls from the repository root:
+
+```sh
+python tcgs_feedback_spectrum_external_field.py --output-dir .
+```
+
+All **27 verification checks pass**. The program imports the unchanged V10 engine and writes separately named results, protocol and figures. Centered amplitude differences test the directional flux and readout derivatives. Independent Gaussian heat-kernel quadrature tests the affine identity, including its Hessian and density consequences. These manufactured controls do not solve a nonuniform nonlinear feedback branch or a physical external-field boundary problem.
+
+| Control or derivation | Result and scope |
+|---|---|
+| Spectral unit gain, $z=\nu |k|^2\lambda_*$ | Two positive selectors for $0<z<1/e$, one double tangency at $z=1/e$, none above; neutrality is not a nonlinear-branch proof. |
+| Newtonian fundamental threshold | $\nu_{\mathrm{crit}}=0.1092278054$ for the retained unit-mass periodic normalization. |
+| Heuristic source bandwidth $|k|\sim2.5$ | $\nu\lesssim0.01747644886$ is a modal condition, not a grid-size rule or a threshold for the degenerate unregularized zero-field law. |
+| Manufactured external field | $p_e=-1.8a_*e_3$; $1.8$ means $|p_e|/a_*$, not the earlier Newtonian-reference convention. |
+| Tangent eigenvalues | $A_\perp=0.9880198002$, $A_\parallel=1.1039066693$ at $\beta=0.45$, $\delta=10^{-4}$. |
+| Unit-wave-number gains | Transverse $0.1109631$ and parallel $0.0993143$ at $\lambda=0.4$, $\nu=0.2$. |
+| Total-affine comparison | Parallel phase $0.5599862$ radians. The determinant is translated, not invariant at the same coordinate. |
+| Independent density-translation identity | Maximum absolute discrepancy $1.4544\times10^{-14}$; untranslated densities differ by up to $0.0066710$. |
+
+The **prospective physical boundary is an isolated localized perturbation in an independently declared nonzero external field**. Periodic boxes are auxiliary verification domains; their fundamental wavelengths are not identified with source structure. The new periodic control maps the background-subtracted perturbation while retaining the total field in the constitutive flux. The total-affine map is a distinct assignment whose fixed-coordinate feedback includes a phase condition.
+
+The **primary physical acceleration-scale route is source geometry only**: $a_*=\xi c^2\langle|H|\rangle_\Sigma=\kappa c^2/L_{\rm src}$. There is no free $a_*$ fit or invented prior. The actual geometry, curvature convention, averaging measure, coefficient, source length, physical value and provenance remain open and must be registered independently of target kinematics. The isolated reference measure, physical mass normalization and stationary background are also unresolved. The torus uniform reference $1/V$ has no normalized uniform continuation to all of $\mathbb R^3$.
+
+Primary $\beta=0.45$ and independence of $U_*$ from $\lambda$, $\nu$ and feedback iterates remain in force. Physical execution and complete preregistration are explicitly incomplete; no physical quadrupole or joint observational fit is claimed. The 108 historical ledger rows are retained with 18 new scoped rows.
+
+Read the [numerical summary](SPECTRAL_EXTERNAL_FIELD_CONTROL_SUMMARY.md), [results JSON](tcgs_feedback_spectrum_external_field_results.json), [numerical protocol](tcgs_feedback_spectrum_external_field_protocol.json), [boundary/background policy](FEEDBACK_BOUNDARY_BACKGROUND_POLICY_V10_3.md), [machine-readable registration](feedback_boundary_background_registration_v10_3.json), and [revision review](GEOMETRY_SPECTRAL_EXTERNAL_FIELD_REVIEW_V10_3.md). The [new figure](tcgs_feedback_spectrum_external_field.pdf) compares the two selector roots, regularized anisotropy and translated density.
+
+## Historical V10.2 constitutive controls and feedback registration
 
 The full methods and companion papers now include matched Newtonian controls, exterior-sensitive field/readout diagnostics, amplitude and profile decomposition, a finite-selector feedback linearization, and a proof of the exponential family's fixed-scale template ordering. The methods paper is 108 pages with 44 references; the companion is 39 pages with 51 references. All pre-existing manuscript lines, equation numbers, labels, section order, external links and reference order are preserved. The arithmetic supplement is unchanged.
 

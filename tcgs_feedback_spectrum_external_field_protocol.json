@@ -1,0 +1,62 @@
+{
+  "revision": "V10.3",
+  "date": "2026-11-29",
+  "record_kind": "deterministic_mathematical_controls",
+  "independently_preregistered": false,
+  "engine": "tcgs_v10_complete_geometry_verification.py",
+  "engine_sha256": "93c19e7555d1765218efa49982c48073160d9547db3af5c2fc3b2f94c81e964e",
+  "A_star_code": 0.13270503772713213,
+  "U_star_code": 0.1706249626380529,
+  "G": 1.0,
+  "cube_length": 6.283185307179586,
+  "volume": 248.05021344239853,
+  "beta": 0.45,
+  "delta": 0.0001,
+  "grid_N": 33,
+  "source_relative_map": true,
+  "external_background_is_code_unit_control": true,
+  "external_y_total_gradient": 1.8,
+  "external_gradient_p_e": [
+    0.0,
+    0.0,
+    -0.23886906790883783
+  ],
+  "lambda_control": 0.4,
+  "nu_control": 0.2,
+  "epsilon_values": [
+    0.001,
+    0.0005,
+    0.00025
+  ],
+  "modes": [
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      1
+    ],
+    [
+      2,
+      0,
+      0
+    ]
+  ],
+  "Gaussian_quadrature_orders": [
+    24,
+    32
+  ],
+  "fixed_input_and_scales": true,
+  "heat_floor_used": false,
+  "density_renormalization_used": false,
+  "numerical_scope": "Fixed-grid operator derivatives and independent analytic/kernel controls, not a nonlinear coupled solve or continuum regularization-limit study.",
+  "physical_scope": "No source wavelength, isolated reference measure, physical external field, acceleration-scale prior, or Cassini quadrupole is inferred."
+}

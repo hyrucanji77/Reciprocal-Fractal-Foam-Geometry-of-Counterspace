@@ -1,8 +1,8 @@
 {
   "repository": "https://github.com/hyrucanji77/Reciprocal-Fractal-Foam-Geometry-of-Counterspace",
-  "version": "10.0.2-predeposit",
-  "manuscript_revision": "V10.2, 29 November 2026",
-  "numerical_record_scope": "Established V10 numerical engine and outputs preserved; separate matched constitutive controls, exterior diagnostics, guarded selector comparisons and fixed-scale beta-template scan added.",
+  "version": "10.0.3-predeposit",
+  "manuscript_revision": "V10.3, 29 November 2026",
+  "numerical_record_scope": "Established engines and outputs preserved; separately executed manufactured spectral, external-field tangent and affine-translation controls added.",
   "density_feedback_solved": false,
   "held_out_observational_likelihood_executed": false,
   "excluded": "LaTeX source documents, source-bearing Overleaf archives, internal revision artifacts, and third-party publication PDFs.",
@@ -15,13 +15,13 @@
     },
     {
       "path": "CITATION.cff",
-      "bytes": 4079,
-      "sha256": "9f2c5ece8cead47c1bee8cd00423d4c911526f3dcfd56e5c5b07074469781424"
+      "bytes": 4618,
+      "sha256": "4c89f8419ff8935a3ae81f7fb5df8ec8ef30d6de7bb4c13a1da735c564bcd960"
     },
     {
       "path": "CLAIM_STATUS_LEDGER.csv",
-      "bytes": 26033,
-      "sha256": "e17580b557b18486a12afc1fe9d15eb53792ccdf45bd852680653e6c612deaa4"
+      "bytes": 32867,
+      "sha256": "ebcf03173b32dc938073c83b22d4f61fb2eb6b29aeb7f647e4007fb6066a91a5"
     },
     {
       "path": "CLAIM_STATUS_VOCABULARY.csv",
@@ -32,6 +32,11 @@
       "path": "CONSTITUTIVE_FEEDBACK_POLICY_V10_2.md",
       "bytes": 4921,
       "sha256": "6ad3a72e62dbdf62509602529eaf48ba7cb9bf0ae43bf78d51966d0559c7e8e6"
+    },
+    {
+      "path": "FEEDBACK_BOUNDARY_BACKGROUND_POLICY_V10_3.md",
+      "bytes": 8327,
+      "sha256": "3cc5d131a28787c53dd2287ff5cd8e423ea3198deb7ec02b72f16db22e3b6011"
     },
     {
       "path": "GATE_M_LIQUID_LENS_PROTOCOL.md",
@@ -49,6 +54,11 @@
       "sha256": "997a394bb1d2d52d6009530153670e297c7fc97dd9760b9b2e5940d77e8302a5"
     },
     {
+      "path": "GEOMETRY_SPECTRAL_EXTERNAL_FIELD_REVIEW_V10_3.md",
+      "bytes": 5111,
+      "sha256": "07e25192a8d075d8e97b6ebd39a3471154953cfe5a9b45833e044b092a431023"
+    },
+    {
       "path": "LICENSE.txt",
       "bytes": 511,
       "sha256": "cfc982d61f31bddfab5bba1648c21d91a61b4d09a473e765839cc68c79a829d6"
@@ -60,18 +70,23 @@
     },
     {
       "path": "NUMERICAL_RESULTS_SUMMARY.json",
-      "bytes": 98060,
-      "sha256": "2626f9c9d57bf297a920a2c5a35df620b784bb02923bd1c15fe2a2c5391d0aa2"
+      "bytes": 158790,
+      "sha256": "4db9ffd4485dd5abf538a50d6dc92acc1b091d0ebe5663ec668f4b36c19026c9"
     },
     {
       "path": "README.md",
-      "bytes": 26444,
-      "sha256": "b54f44c4375dd18793b98d28cd4a066703cfe626a9a99c6ff585dece81300fe0"
+      "bytes": 30790,
+      "sha256": "bb39cfc79fbd5852233a4bb23a0c5c16f01f5f830315d5af35c81625639f4d33"
+    },
+    {
+      "path": "SPECTRAL_EXTERNAL_FIELD_CONTROL_SUMMARY.md",
+      "bytes": 8947,
+      "sha256": "bca8be9e4767b760abc6ef7d0dba4cea51da80e37c27753d0b236b4186873f6a"
     },
     {
       "path": "VERSION",
-      "bytes": 59,
-      "sha256": "2fb3e1a128e0ecab3a5b6b37cd2921e7407bb2990991d045c03f4f0075b44563"
+      "bytes": 76,
+      "sha256": "63ce2d94ebda8af63ffdcdf13f06c0ba820ea075a3ae8e4b195497e1eb5f60a7"
     },
     {
       "path": "code/consistency_recipe_audit.py",
@@ -244,6 +259,11 @@
       "sha256": "e6355945f8b99e6723dd64902c712fa5766cae9157e9913ed702af7363aba4fc"
     },
     {
+      "path": "feedback_boundary_background_registration_v10_3.json",
+      "bytes": 13454,
+      "sha256": "aeee899005f2eff69d2b9286c45f8cc1d95d618128340a917022eaf32fdba030"
+    },
+    {
       "path": "figures/manufactured_circle_curvature.png",
       "bytes": 96255,
       "sha256": "3908b9ced337e008e4552610a3c97739260e1d92cff2ddbd7804fa2fc74513e8"
@@ -265,28 +285,28 @@
     },
     {
       "path": "metadata/methods/CITATION.cff",
-      "bytes": 4231,
-      "sha256": "40d3b3124fa153516b7f0996b785988d66ca4f800d727206896ebea78809dcb0"
+      "bytes": 4770,
+      "sha256": "9244dc99c7e582e5ddbf689c031993c762b865bc021edd8ac3bd2a2f608b7e6f"
     },
     {
       "path": "metadata/methods/CLAIM_STATUS_LEDGER.csv",
-      "bytes": 26108,
-      "sha256": "acc05011e1d809a8d4de4e232de8b796cb58c2d4907ccc268eb03af6a10b855a"
+      "bytes": 32942,
+      "sha256": "efaa00702379cab8699eb3dec6618c2c68a78014070ad179af3612e6ffffdb7b"
     },
     {
       "path": "metadata/methods/NUMERICAL_RESULTS_SUMMARY.json",
-      "bytes": 101998,
-      "sha256": "3cef0c531afcb0dc3e6fc6305bf2d9ec06896570b743d01869cb68d1a4ab5a7b"
+      "bytes": 162728,
+      "sha256": "0d28d8cf7fa078730e2796df1bcaea3fd1ee92d379701de21a45260f821f3dc3"
     },
     {
       "path": "metadata/methods/zenodo.json",
-      "bytes": 3874,
-      "sha256": "cde6dfb023962c1fd24f295f9a38f4e668fd8fb6167c7d9c2e3ad0ce131d3a35"
+      "bytes": 4362,
+      "sha256": "b41da82c269481f58018237e8b888dbb1c12f62d3586297b4961c6ea81b80449"
     },
     {
       "path": "papers/TCGS_conservative_discrete_source_to_readout_FINAL_AMENDED_V9B.pdf",
-      "bytes": 2977679,
-      "sha256": "9d42398fe1d2103b849d4943d7564b84d763db6e7492668b2c86a3ff239372db"
+      "bytes": 2999614,
+      "sha256": "60ad489e4f395afe5003c37c28a2fd409fd72b83d927b32c967fe6a8ef000aaa"
     },
     {
       "path": "papers/reciprocal_fractal_foam_arithmetic_supplement.pdf",
@@ -295,8 +315,8 @@
     },
     {
       "path": "papers/reciprocal_fractal_foam_core_companion_FINAL_AMENDED_V9B.pdf",
-      "bytes": 3591903,
-      "sha256": "3a0e5c0bd17546ac9f215f78db7e44f0defa0d84e96073fa1b8437286324e7e7"
+      "bytes": 3602756,
+      "sha256": "a5524deda8a4558e7642bc07eaebb14b0f94a2eede6faba4e8313ad7ebb72070"
     },
     {
       "path": "reference_papers/README.txt",
@@ -359,6 +379,31 @@
       "sha256": "0328e8e170687eeff2a1aff20f5ee3d06508dfba1ccb02641171dded0611f922"
     },
     {
+      "path": "tcgs_feedback_spectrum_external_field.pdf",
+      "bytes": 34055,
+      "sha256": "f72bda22acc775c1d32cca75a2b16a86af061fa82a2bacd95f7e19efc0460e19"
+    },
+    {
+      "path": "tcgs_feedback_spectrum_external_field.png",
+      "bytes": 232168,
+      "sha256": "617f7c8e64c7bddfaa49a3169d344f1bee18d2f7b590a8cfee7fc057d620f76e"
+    },
+    {
+      "path": "tcgs_feedback_spectrum_external_field.py",
+      "bytes": 27310,
+      "sha256": "9afe3c1fb59b0ba276841aed9d536f6c3a4bd06eff13b25b611f857adeff8228"
+    },
+    {
+      "path": "tcgs_feedback_spectrum_external_field_protocol.json",
+      "bytes": 1459,
+      "sha256": "22ec7220043915f621fee45889d800919fe81a37bee028f053a25e0f6c9a7201"
+    },
+    {
+      "path": "tcgs_feedback_spectrum_external_field_results.json",
+      "bytes": 35201,
+      "sha256": "b14d94046ffa41eb8fa1bf751d2c9ea77631945265c8196cb277d6ee03d97db2"
+    },
+    {
       "path": "tcgs_v10_complete_geometry_verification.py",
       "bytes": 25690,
       "sha256": "93c19e7555d1765218efa49982c48073160d9547db3af5c2fc3b2f94c81e964e"
@@ -380,20 +425,26 @@
     },
     {
       "path": "zenodo.json",
-      "bytes": 3771,
-      "sha256": "1da293a84282eb856c73524ff054e737503dcafdbbc0f715f5efef758ec22dd4"
+      "bytes": 4259,
+      "sha256": "159d3ff67038551fac8f4b55ce73ad9a71a355b1e063420bf370c15e67a29d41"
     }
   ],
-  "review_record": "GEOMETRY_CONTROLS_REVIEW_V10_2.md",
+  "review_record": "GEOMETRY_SPECTRAL_EXTERNAL_FIELD_REVIEW_V10_3.md",
   "numerical_model_program_unchanged": true,
   "independent_numeric_values_reproduced_exactly": 304,
   "physical_Q2_computed": false,
   "independently_timestamped_preregistration": false,
-  "previous_review_record": "GEOMETRY_REVIEW_2026-11-29.md",
+  "previous_review_record": "GEOMETRY_CONTROLS_REVIEW_V10_2.md",
   "supplemental_control_program_added": true,
-  "supplement_verification_checks_passed": 15,
-  "methods_pdf_pages": 108,
-  "companion_pdf_pages": 39,
+  "supplement_verification_checks_passed": 27,
+  "methods_pdf_pages": 113,
+  "companion_pdf_pages": 41,
   "prospective_primary_beta": 0.45,
-  "normalization_independent_of_lambda_nu_and_iterates": true
+  "normalization_independent_of_lambda_nu_and_iterates": true,
+  "physical_execution_ready": false,
+  "complete_prefit_protocol": false,
+  "complete_kappa_L_src_calibration": false,
+  "nonlinear_branch_proved": false,
+  "primary_physical_boundary": "isolated perturbation in an independently declared nonzero external field",
+  "primary_acceleration_scale_route": "SOURCE_RULE_ONLY"
 }

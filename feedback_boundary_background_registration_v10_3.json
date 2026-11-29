@@ -1,0 +1,219 @@
+{
+  "record_id": "tcgs-feedback-boundary-background-v10.3",
+  "schema_version": "1.0",
+  "model_revision": "V10.3",
+  "record_kind": "prospective_design_record",
+  "recorded_on": "2026-11-29",
+  "date_provenance": "session date; not independent timestamping",
+  "extends": "constitutive_feedback_registration_v10_2.json",
+  "independently_timestamped_preregistration": false,
+  "complete_prefit_protocol": false,
+  "complete_physical_feedback_model": false,
+  "physical_execution_ready": false,
+  "nonuniform_physical_feedback_solved": false,
+  "physical_Q2_computed": false,
+  "observational_joint_fit_executed": false,
+  "scientific_status_vocabulary": {
+    "MAP": "Declared cartographic proposal or prospective design choice",
+    "MD": "Mathematical derivation under explicit hypotheses",
+    "NR": "Numerical report with finite computational scope",
+    "OQ": "Open requirement",
+    "REJ": "Rejected inference or prohibited unregistered substitution"
+  },
+  "primary_boundary_and_background": {
+    "status": "MAP",
+    "boundary_choice": "localized isolated perturbation in an independently declared nonzero external field",
+    "potential_decomposition": "U(x)=p_e dot x + u(x), with p_e the declared constant potential gradient",
+    "far_field_condition": "grad u(x) -> 0 as |x| -> infinity in the adopted isolated formulation",
+    "source_scope": "A localized source with independently registered physical mass, source scale, external environment and boundary data.",
+    "computational_truncation": "Any finite outer boundary approximates the isolated perturbation problem; its location is a numerical parameter and must be varied independently of the source scale.",
+    "periodic_box_role": "auxiliary operator, manufactured-mode and implementation verification only",
+    "periodic_box_is_primary_physical_boundary": false,
+    "periodic_fundamental_wavelength_is_source_structure": false,
+    "source_scale_may_be_set_from_box_size": false,
+    "background_registration": {
+      "status": "OQ",
+      "target_kinematics_independent": true,
+      "nonzero_background_required_for_primary_tangent": true,
+      "numerical_physical_value": null,
+      "value_provenance": null,
+      "canonical_flux_variable": "p_e=grad U_e",
+      "physical_vs_newtonian_convention": "Declare whether the environmental input is a physical or Newtonian-reference acceleration and the model-dependent conversion; do not exchange them by notation.",
+      "sign_convention": "State the sign relating the measured acceleration to grad U. If U_e=-g_e dot x is used, p_e=-g_e and the readout tilt is b=g_e/U_star=-p_e/U_star.",
+      "orientation": "Register p_e/|p_e| relative to source geometry and, for periodic verification, the reciprocal lattice.",
+      "physical_units": "Register acceleration, potential, length, gravitational constant and source-mass units together.",
+      "independent_environmental_data_required": true,
+      "target_by_target_background_retuning": false
+    }
+  },
+  "constitutive_choice_retained": {
+    "status": "MAP",
+    "law": "mu_beta(y)=1-exp(-y-beta*y^3)",
+    "primary_beta": 0.45,
+    "primary_beta_support": [0.45],
+    "fit_beta": false,
+    "new_softening_parameter": false,
+    "sensitivity_beta_values": [0.0, 0.05, 0.1, 0.2, 0.45, 1.0],
+    "sensitivity_role": "descriptive analytical sensitivity, not selection from later observational outcomes",
+    "regularized_control_law": "mu_beta_delta(y)=delta+(1-delta)*mu_beta(y)",
+    "retained_control_delta": 0.0001,
+    "physical_regularization_or_limit_policy": "OQ; a numerical floor is not a physical calibration",
+    "zero_field_tangent": "At every fixed delta>0 the tangent delta*I is uniformly elliptic; degeneracy occurs only in the unregularized limit.",
+    "external_field_tangent": "A_e=mu_e*I+y_e*mu_e_prime*e_hat tensor e_hat, y_e=|p_e|/a_star and e_hat=p_e/|p_e|.",
+    "anisotropy_scope": "The eigenvalue ratio is 1+y_e*mu_e_prime/mu_e. The factor-two asymptote requires delta << y_e << 1 at fixed beta; at fixed delta with y_e/delta -> 0 the ratio tends to one."
+  },
+  "source_assignment_and_transport": {
+    "status": "MAP",
+    "periodic_external_field_control": {
+      "field_equation_uses_total_gradient": true,
+      "total_gradient": "p_e+grad u",
+      "readout_input": "Phi_0=-(u-mean(u))/U_star",
+      "input_scope": "periodic perturbation u in the auxiliary external-field control",
+      "background_subtraction_is_an_explicit_new_assignment": true,
+      "background_subtraction_is_only_an_additive_constant_gauge": false,
+      "automatic_physical_extension_to_isolated_readout": false
+    },
+    "total_affine_input": {
+      "status": "MD",
+      "identity": "C_lambda^nu[b dot x+v](x)=b dot x+(lambda/2)*|b|^2+C_lambda^nu[v](x+lambda*b)",
+      "map_identity": "T_b(x)=T_0(x+lambda*b)",
+      "density_identity": "rho_b(x)=rho_0(x+lambda*b)",
+      "pointwise_density_invariance_at_fixed_coordinates": false,
+      "ordinary_periodic_FFT_of_affine_exponential_is_valid": false,
+      "universal_cover_or_equivalent_quasiperiodic_treatment_required": true,
+      "fixed_coordinate_linear_multiplier": "m_e,k*exp(i*lambda*k dot b)",
+      "unit_eigenvalue_condition": "m_e,k=1 and lambda*k dot b in 2*pi*Z",
+      "transported_source_comparison": "Translating the source by the same amount removes the phase but requires explicit registration; it is not equality at fixed source coordinates.",
+      "total_affine_and_perturbation_assignments_silently_interchangeable": false
+    },
+    "isolated_reference_measure": {
+      "status": "OQ",
+      "selected_measure": null,
+      "physical_mass_normalization": null,
+      "stationary_background": null,
+      "blocks_physical_feedback_execution": true,
+      "uniform_probability_measure_on_R3_available": false,
+      "blind_V_to_infinity_transfer_allowed": false,
+      "reason": "The torus contrast uses uniform reference density 1/V. Increasing V changes that density and lambda_star; an isolated finite-mass measure and its physical background have not been derived.",
+      "possible_construction_not_yet_selected": "A weighted pullback r_0(T(x))*det DT(x) is available once r_0, its mass and its physical background are independently specified.",
+      "weighted_pullback_has_uniform_torus_Fourier_gain_automatically": false,
+      "weighted_linear_response": "For a smooth fixed r_0 and the perturbation readout near the identity, the first density variation is -(lambda/U_star)*div[r_0*grad(exp(nu*lambda*Delta)u)]; gradients of r_0 generally destroy Fourier diagonality."
+    }
+  },
+  "normalization_and_selector_policy": {
+    "status": "MAP",
+    "U_star_positive": true,
+    "U_star_independent_of_lambda": true,
+    "U_star_independent_of_nu": true,
+    "U_star_independent_of_feedback_iterates": true,
+    "retained_fixture_U_star": 0.1706249626380529,
+    "retained_fixture_U_star_is_physical_calibration": false,
+    "physical_U_star_registration": "OQ; fix from independently declared source/reference data before closure evaluation.",
+    "selector_admissibility": "The common equations and independently registered source, boundary, mass and branch conditions constrain the admissible selector subset.",
+    "selector_subset_may_be_empty_or_nonunique": true,
+    "unique_universal_lambda_claimed": false,
+    "semigroup_scope": "One fixed initial perturbation readout and one fixed nu; separately solved coupled fields need additional source comparison structure."
+  },
+  "physical_acceleration_scale": {
+    "status": "MAP/OQ",
+    "primary_route": "SOURCE_RULE_ONLY",
+    "formula": "a_star=xi*c^2*mean_Sigma(|H|)=kappa*c^2/L_src",
+    "parameter_identity": "kappa=xi*L_src*mean_Sigma(|H|)",
+    "physical_a_star_value": null,
+    "physical_a_star_value_provenance": null,
+    "numerical_value_derived_by_framework": false,
+    "complete_kappa_L_src_calibration": false,
+    "fit_a_star_to_target_kinematics": false,
+    "a_star_prior_for_primary_fit": null,
+    "invent_or_adopt_a_star_prior_without_registration": false,
+    "indirect_retuning_of_xi_kappa_L_src_or_averaging_to_absorb_deficit": false,
+    "must_be_registered_before_target_kinematics": [
+      "admissible source geometry and immersion X",
+      "definition, sign and normalization of the curvature scalar H",
+      "carrier Sigma and the averaging measure/domain",
+      "dimensionless coefficient xi and its independent provenance",
+      "source length L_src and the associated kappa rule",
+      "physical length, potential, acceleration, mass and G conventions",
+      "a common transferable rule across all tested domains"
+    ],
+    "xi_value": null,
+    "xi_provenance": null,
+    "kappa_value": null,
+    "L_src_value": null,
+    "curvature_average_value": null,
+    "missing_calibration_blocks_observational_fit": true,
+    "legacy_algebraic_plot_scale": {
+      "value_m_s_minus2": 1.2e-10,
+      "role": "retained illustrative algebraic plotting convention",
+      "is_primary_physical_calibration": false
+    },
+    "legacy_code_unit_fixture_scale": {
+      "value": 0.13270503772713213,
+      "role": "retained frozen numerical fixture value",
+      "is_physical_acceleration_in_SI": false
+    },
+    "normative_source": {
+      "bib_key": "Arellano2026Counterduction",
+      "doi": "10.20944/preprints202511.1472.v2",
+      "section": "8.2",
+      "printed_page": 13,
+      "equations": [30, 31],
+      "scope": "The embedding rule explains the scale in kind but does not yet derive its measured numerical value; geometry, curvature, averaging and coefficient must be fixed independently of galaxy kinematics."
+    }
+  },
+  "analytical_scale_sensitivity": {
+    "status": "MD",
+    "assumptions": "Unregularized mu_beta, fixed beta>=0, g_bar>0 held fixed, a_star>0, and the algebraic comparison x=y*mu_beta(y), nu_beta=y/x.",
+    "logarithmic_slope": "L_mu=y*mu_beta_prime(y)/mu_beta(y)>0",
+    "derivative": "d ln nu_beta(g_bar/a_star) / d ln a_star = L_mu/(1+L_mu)>0",
+    "derivation": "d ln x/d ln y=1+L_mu and ln nu_beta=ln y-ln x, while d ln x/d ln a_star=-1.",
+    "interpretation": "Increasing a_star raises the algebraic boost and can partially compensate the fixed-scale deficit identified by Proposition14.2.",
+    "implies_exact_match_to_all_template_points": false,
+    "licenses_acceleration_scale_fit": false,
+    "is_a_global_external_field_AQUAL_response_formula": false
+  },
+  "spectral_and_numerical_scope": {
+    "neutral_criticality_is_nonlinear_branch_proof": false,
+    "iteration_instability_is_physical_time_evolution": false,
+    "directional_scale_on_uniform_periodic_reference": "lambda_star,e(k_hat)=U_star*V*[mu_e+y_e*mu_e_prime*(k_hat dot e_hat)^2]/(4*pi*G)",
+    "directional_scale_transfers_to_isolated_weighted_measure_automatically": false,
+    "transverse_preference_scope": "At fixed |k| the transverse direction minimizes the directional scale, if that direction is in the reciprocal lattice. The first lattice mode requires minimizing the full root over admissible wave vectors.",
+    "nonlinear_wall_orientation_proved": false,
+    "unit_gain_bound_is_grid_size_rule": false,
+    "separate_numerical_requirements": [
+      "representation of the declared modal band",
+      "convergence of nonlinear harmonic content and Hessian fields",
+      "heat-field positivity with an adequate finite-precision margin",
+      "appropriate positive-kernel or higher-precision evaluation when FFT cancellation dominates",
+      "raw mass residual and density refinement",
+      "boundary-truncation convergence independent of source and regularization scales"
+    ],
+    "legacy_nu_0p02_failure_is_resolved_by_larger_N_alone": false,
+    "numerical_screens_are_independently_preregistered": false,
+    "smoothing_and_spatial_limits_automatically_interchangeable": false
+  },
+  "relation_to_gate_F2": {
+    "shared_ingredients": "Constitutive law, declared external-field convention, units and independently registered physical scale can be shared.",
+    "one_periodic_background_cube_solves_Cassini": false,
+    "tangent_anisotropy_is_physical_Q2_prediction": false,
+    "global_solar_system_boundary_problem_still_required": true,
+    "source_geometry_and_matching_conditions_are_application_specific": true,
+    "measurement_release_and_likelihood_must_be_declared": true,
+    "overlapping_Cassini_measurements_are_independent_factors": false
+  },
+  "open_before_physical_execution": [
+    "independent physical curvature/scale calibration and complete transferable source rule",
+    "external-field magnitude, sign, physical-versus-Newtonian convention, orientation and provenance",
+    "isolated reference measure, mass normalization and stationary background",
+    "compatible isolated source-to-readout assignment and its nonlinear equations",
+    "nonuniform branch admissibility, existence and numerical resolution",
+    "global Solar-System external-field solution and signed quadrupole prediction",
+    "complete observational sample, likelihood, nuisance rules and held-out assessment protocol"
+  ],
+  "failure_and_amendment_policy": {
+    "preserve_prior_results_and_scope": true,
+    "unregistered_target_specific_retuning": false,
+    "new_parameters_or_family_changes_require_separate_prospective_record": true,
+    "candidate_failure_scope": "A valid failure rejects the registered candidate and boundary/source realization under its declared assumptions; it does not establish a general failure of all admissible maps."
+  }
+}
