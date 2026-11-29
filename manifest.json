@@ -1,7 +1,7 @@
 {
   "repository": "https://github.com/hyrucanji77/Reciprocal-Fractal-Foam-Geometry-of-Counterspace",
-  "version": "10.0.0-predeposit",
-  "manuscript_revision": "V10 revised, 28 November 2026",
+  "version": "10.0.1-predeposit",
+  "manuscript_revision": "V10.1 reviewed, 29 November 2026",
   "numerical_record_scope": "Verified exact-form 4D cochain subtests and converged prescribed-source regularized 3D AQUAL-to-convex execution with one fixed-parameter spatial comparison; earlier V9-B and arithmetic records retained unchanged.",
   "density_feedback_solved": false,
   "held_out_observational_likelihood_executed": false,
@@ -15,13 +15,13 @@
     },
     {
       "path": "CITATION.cff",
-      "bytes": 3899,
-      "sha256": "2a82caf67779725921779c742da88241ffe49f80101855c7a5db7c5677a546d2"
+      "bytes": 4165,
+      "sha256": "e96881aabab5d30115ac73a4b040e2f2889f91ef3db7f6552dd53d541e8e1171"
     },
     {
       "path": "CLAIM_STATUS_LEDGER.csv",
-      "bytes": 20328,
-      "sha256": "e321de2da6f6071256e5d3a434ab7370e8a4dc614d5b4f51932136745c39a7d9"
+      "bytes": 21172,
+      "sha256": "c753d21da0f475c5fb565729909c4e0ce72865da1a011ff32115931611eeec48"
     },
     {
       "path": "CLAIM_STATUS_VOCABULARY.csv",
@@ -34,24 +34,29 @@
       "sha256": "6fa6983eac50c0a0deec142b02db3ca5a2a723652e01906d60423fb8c570374b"
     },
     {
+      "path": "GEOMETRY_REVIEW_2026-11-29.md",
+      "bytes": 4230,
+      "sha256": "997a394bb1d2d52d6009530153670e297c7fc97dd9760b9b2e5940d77e8302a5"
+    },
+    {
       "path": "LICENSE.txt",
       "bytes": 511,
       "sha256": "cfc982d61f31bddfab5bba1648c21d91a61b4d09a473e765839cc68c79a829d6"
     },
     {
       "path": "NUMERICAL_RESULTS_SUMMARY.json",
-      "bytes": 41702,
-      "sha256": "934998717c728f49e7a7c2660ef106cf4f9d8732291b1590724ac9e4fd3463b9"
+      "bytes": 43174,
+      "sha256": "7bd2a7c7e9aeea0f581727bd70b0c57e1de344985fe6b61ff91cc401f904df34"
     },
     {
       "path": "README.md",
-      "bytes": 21214,
-      "sha256": "a1c52fd4b4455f6bbaf95e1b8b9492fd9e0e88321a01d100fdb80462a2bb2608"
+      "bytes": 23014,
+      "sha256": "df88e65d648fdc2e7a0384d6f8233e597534ea441a1f92bf0f7e5113c31fa1b2"
     },
     {
       "path": "VERSION",
-      "bytes": 47,
-      "sha256": "581d87fa102c888239fcec14ed1345cb06ad5752b0ba8c9f32fb6123462b3300"
+      "bytes": 50,
+      "sha256": "61b40440f781f530d8d9eab0b3b938087ec6ed82faf7646fea7d2b05eafb8f07"
     },
     {
       "path": "code/consistency_recipe_audit.py",
@@ -129,6 +134,11 @@
       "sha256": "7c21c4c44d6e5ea58f7a049d7bffe64d1b6775a3fb7d2c5e8a88d209f751e702"
     },
     {
+      "path": "data/gate_f2_cassini_measurements.json",
+      "bytes": 1671,
+      "sha256": "f480ec4a7e627277f567bed13e16eb33d998e72505799be709dbbd279e0cc51f"
+    },
+    {
       "path": "data/gate_m_observable_manifest.csv",
       "bytes": 817,
       "sha256": "ffe2e54b28003980d6b26648c2d66958ba898de6c157e2dd3d71bb21fd4845fe"
@@ -137,6 +147,11 @@
       "path": "data/independent_verification.json",
       "bytes": 4666,
       "sha256": "32112781cbc3f711f02e8b3e6d2db460112ea0e4af1f71605371538a40559ec7"
+    },
+    {
+      "path": "data/independent_verification_20261129.json",
+      "bytes": 15166,
+      "sha256": "43ad31b034e767d682fedfe5b4f2499e9bd0b508a9fcfb2a3ed0fcaed8310c48"
     },
     {
       "path": "data/manufactured_circle_curvature.csv",
@@ -230,28 +245,28 @@
     },
     {
       "path": "metadata/methods/CITATION.cff",
-      "bytes": 4091,
-      "sha256": "e3af876ef8af96daa2df804720f84a660f3ca011c1f6cd912db7d9abe5908ec0"
+      "bytes": 4357,
+      "sha256": "832d000e7460b5ed7e03b987ac75ef2f57e5ef0c809b8bd5f799a5af83f6432f"
     },
     {
       "path": "metadata/methods/CLAIM_STATUS_LEDGER.csv",
-      "bytes": 20403,
-      "sha256": "4f7b075876f2ff655720fa16ce1e27bbfc1280ae9e00095a7928f8eea6b1674d"
+      "bytes": 21247,
+      "sha256": "7f471f74f0261c8ec6d566809bd26afbbc8a9b1a73f645d8fa90abed2294a036"
     },
     {
       "path": "metadata/methods/NUMERICAL_RESULTS_SUMMARY.json",
-      "bytes": 45640,
-      "sha256": "ff9d34ea6fe8fe95bde4f63c59e6cf1e45639edc21c825883a736883a950c4ed"
+      "bytes": 47112,
+      "sha256": "cba371751a0a5385a8b2d3afa040c2f644074a01f9d3b4dc4874b52c039a6e52"
     },
     {
       "path": "metadata/methods/zenodo.json",
-      "bytes": 3752,
-      "sha256": "b3c31817e3646a785435f13da78dc63732f449dd5ab79767ae053d1cea4cd344"
+      "bytes": 4098,
+      "sha256": "b06d78e145997a831ffb78fae1121bda3eb58054237bc645ece72fd85e1b44a5"
     },
     {
       "path": "papers/TCGS_conservative_discrete_source_to_readout_FINAL_AMENDED_V9B.pdf",
-      "bytes": 2949796,
-      "sha256": "4657e1d1afe4812ac282df3ed25eaf982bed7488b2f2e8758e58133db5cdee63"
+      "bytes": 2953101,
+      "sha256": "0a1e6279568268162b99454a48333c3a08f24faf8dc077784723e02db2f90289"
     },
     {
       "path": "papers/reciprocal_fractal_foam_arithmetic_supplement.pdf",
@@ -260,8 +275,8 @@
     },
     {
       "path": "papers/reciprocal_fractal_foam_core_companion_FINAL_AMENDED_V9B.pdf",
-      "bytes": 3579655,
-      "sha256": "8698f72b0e97bd5062d114241edaee7c37159893bdd224a42c4eee902cfd26a7"
+      "bytes": 3580960,
+      "sha256": "5c95b85389e32aad2d5e589a1d93b1772f5cbafc80393b0d1163cecfb927d8f2"
     },
     {
       "path": "reference_papers/README.txt",
@@ -280,13 +295,13 @@
     },
     {
       "path": "references/TCGS_conservative_discrete_source_to_readout_FINAL_AMENDED_V9B_references.bib",
-      "bytes": 18914,
-      "sha256": "dc97b21e1593de5484f8994ac2826d5fe3931ef3c19b1ffd7e0785ed6db3a5e2"
+      "bytes": 19347,
+      "sha256": "194722a618ec602a67ce210075f72fa0d2c045ca7ae85368d679597d24faa2be"
     },
     {
       "path": "references/reciprocal_fractal_foam_core_companion_FINAL_AMENDED_V9B_references.bib",
-      "bytes": 39048,
-      "sha256": "beb7dae7b53e87bb94a13a7eeea2969bfec8451ba34496e1b72cf68f86b3ca44"
+      "bytes": 39552,
+      "sha256": "f4a103e47caa53d80939b4e60f612a6d51b50cd6aeedffdb87c08afb6b92f922"
     },
     {
       "path": "requirements-arithmetic.txt",
@@ -320,8 +335,11 @@
     },
     {
       "path": "zenodo.json",
-      "bytes": 3649,
-      "sha256": "45712aff8bd06968870aa4e93514fff9461d3360f25458306904ab427a749c62"
+      "bytes": 3995,
+      "sha256": "15a6e5bdf0e0008ac2f314c794fba3222f8426e862b2b384eb47ca68ae665a19"
     }
-  ]
+  ],
+  "review_record": "GEOMETRY_REVIEW_2026-11-29.md",
+  "numerical_model_program_unchanged": true,
+  "independent_numeric_values_reproduced_exactly": 304
 }

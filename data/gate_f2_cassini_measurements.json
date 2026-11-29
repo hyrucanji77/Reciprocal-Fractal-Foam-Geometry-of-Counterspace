@@ -1,0 +1,40 @@
+{
+  "record_type": "prospective_external_measurement_registration",
+  "status": "No model quadrupole computed; no observational likelihood executed; no timestamped preregistration claimed.",
+  "preferred_release_for_new_comparison": "Park2026",
+  "units": "s^-2",
+  "measurements": {
+    "Hees2014": {
+      "role": "historical_reproduction_comparator",
+      "mean": 3e-27,
+      "standard_uncertainty": 3e-27,
+      "uncertainty_level": "1 sigma",
+      "doi": "10.1103/PhysRevD.89.102002",
+      "url": "https://arxiv.org/abs/1402.6950"
+    },
+    "Park2026": {
+      "role": "updated_prospective_comparator",
+      "mean": 1.6e-27,
+      "standard_uncertainty": 1.8e-27,
+      "uncertainty_level": "1 sigma",
+      "publication_date": "2026-07-28",
+      "doi": "10.1103/r7n8-kw38",
+      "url": "https://journals.aps.org/prd/abstract/10.1103/r7n8-kw38"
+    }
+  },
+  "gaussian_summary_minus2logL_up_to_constant": "((Q2_model - mean) / standard_uncertainty)**2",
+  "model_requirement": "A signed quadrupole obtained from the declared global Solar-System external-field model in the observational convention. A local permeability-slope proxy is not a valid input.",
+  "dependence_rule": "The two tracking-data analyses overlap. Select and register the measurement release; do not multiply them as independent likelihood factors.",
+  "governing_model_status": {
+    "gravitational_readout_sign": -1,
+    "prescribed_source_scalar_solver_verified": true,
+    "source_density_feedback_solved": false,
+    "physical_Q2_computed": false,
+    "held_out_SPARC_likelihood_executed": false
+  },
+  "references": [
+    "V10Hees2014",
+    "V10Park2026",
+    "V10Desmond2024"
+  ]
+}

@@ -1,12 +1,12 @@
 cff-version: 1.2.0
-message: Please cite the relevant manuscript, V10 revised. This preprint revision has no assigned DOI.
+message: Please cite the relevant manuscript, V10.1 reviewed. This preprint revision has no assigned DOI.
   CC BY 4.0 applies to authored material; cited publications retain their own rights.
 title: 'Conservative Discrete Source-to-Readout Maps in Four Dimensions: Accountability Conditions, Median-Dual
   Geometry, Convex-Hull Cellular Readouts, Singular-Orbit Topology, and Boundary Completion, with a TCGS–SEQUENTION
   Application'
 type: software
-version: 10.0.0-predeposit
-date-released: '2026-11-28'
+version: 10.0.1-predeposit
+date-released: '2026-11-29'
 authors:
 - family-names: Arellano-Peña
   given-names: Henry
@@ -25,7 +25,7 @@ abstract: 'Conservative four-dimensional source-to-readout maps are developed th
   boundary and junction compatibility, source-selected boundary data, total traction, coupled source equilibrium
   and held-out physical transfer remain open. The accepted two-dimensional numerical results and arithmetic
   mathematics are retained. Exact source-selected arithmetic identification remains open. The repository
-  distributes compiled manuscripts, code, data, figures and references; manuscript LaTeX sources are excluded.'
+  distributes compiled manuscripts, code, data, figures and references; manuscript LaTeX sources are excluded. V10.1 independently reproduces the established numerical records, clarifies the executed scope, and adds the 2026 Cassini comparison measurement. The numerical implementation and arithmetic supplement are unchanged; no observational likelihood is executed.'
 keywords:
 - TCGS-SEQUENTION
 - 4D-Counterduction
@@ -71,8 +71,8 @@ preferred-citation:
     email: harellano@unal.edu.co
   year: 2026
   month: 11
-  version: V10 revised
-  notes: V10 revised, 28 November 2026; package 10.0.0-predeposit. No DOI assigned to this revision. The
+  version: V10.1 reviewed
+  notes: V10.1 reviewed, 29 November 2026; package 10.0.1-predeposit. No DOI assigned to this revision. The
     new exact-form and prescribed-source three-dimensional computations have their own numerical records;
     earlier V9-B and arithmetic records retain their original scope. Full bibliography and public publication
     links accompany the manuscript.

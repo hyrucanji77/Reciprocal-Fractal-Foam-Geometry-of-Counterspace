@@ -1,11 +1,11 @@
 cff-version: 1.2.0
-message: Please cite the relevant V10 revised manuscript and this repository. This preprint revision has
+message: Please cite the relevant V10.1 reviewed manuscript and this repository. This preprint revision has
   no assigned DOI.
 title: 'Reciprocal Fractal-Foam Geometry of Counterspace: Core Geometry, Conservative Discretization,
   Domain-Merger Benchmark, and Falsification Guide — Convex-Hull and Hopf–Cole Shadow Readouts'
 type: software
-version: 10.0.0-predeposit
-date-released: '2026-11-28'
+version: 10.0.1-predeposit
+date-released: '2026-11-29'
 authors:
 - family-names: Arellano-Peña
   given-names: Henry
@@ -24,7 +24,7 @@ abstract: 'A conditional scalar readout within TCGS–SEQUENTION combines Hopf�
   total traction, coupled source equilibrium and held-out physical transfer remain open. The accepted
   two-dimensional numerical results and arithmetic mathematics are retained. Exact source-selected arithmetic
   identification remains open. The repository distributes compiled manuscripts, code, data, figures and
-  references; manuscript LaTeX sources are excluded.'
+  references; manuscript LaTeX sources are excluded. V10.1 independently reproduces the established numerical records, clarifies the executed scope, and adds the 2026 Cassini comparison measurement. The numerical implementation and arithmetic supplement are unchanged; no observational likelihood is executed.'
 keywords:
 - TCGS-SEQUENTION
 - 4D-Counterduction
@@ -69,8 +69,8 @@ preferred-citation:
     email: harellano@unal.edu.co
   year: 2026
   month: 11
-  version: V10 revised
-  notes: 'V10 revised, 28 November 2026; repository version 10.0.0-predeposit. No DOI assigned to this
+  version: V10.1 reviewed
+  notes: 'V10.1 reviewed, 29 November 2026; repository version 10.0.1-predeposit. No DOI assigned to this
     revision. Exact-form and prescribed-source three-dimensional computations have distinct V10 numerical
     records; earlier V9-B and arithmetic records retain their original scope. Bibliography: references/reciprocal_fractal_foam_core_companion_FINAL_AMENDED_V9B_references.bib.'
   url: https://github.com/hyrucanji77/Reciprocal-Fractal-Foam-Geometry-of-Counterspace/blob/main/papers/reciprocal_fractal_foam_core_companion_FINAL_AMENDED_V9B.pdf

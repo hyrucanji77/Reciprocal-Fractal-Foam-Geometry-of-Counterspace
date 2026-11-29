@@ -1034,5 +1034,33 @@
       "density_feedback_solved": false,
       "observational_likelihood_executed": false
     }
+  },
+  "v10_1_geometry_review": {
+    "release": "V10.1 reviewed",
+    "version": "10.0.1-predeposit",
+    "revision_date": "2026-11-29",
+    "scope": "Independent reproduction and manuscript-scope reconciliation of established V10 results; prospective external-measurement registration only.",
+    "historical_records_preserved": true,
+    "preceding_top_level_release_fields": "Historical V10 metadata retained; this appended block records the V10.1 review.",
+    "numerical_program_changed": false,
+    "existing_numerical_outputs_changed": false,
+    "arithmetic_supplement_changed": false,
+    "independent_rerun_executed": true,
+    "numeric_fields_compared": 304,
+    "max_abs_numeric_difference": 0.0,
+    "max_abs_saved_array_difference": 0.0,
+    "new_physical_experiment": false,
+    "source_density_feedback_solved": false,
+    "physical_Q2_computed": false,
+    "observational_likelihood_executed": false,
+    "timestamped_preregistration_claimed": false,
+    "verification_record": "data/independent_verification_20261129.json",
+    "measurement_record": "data/gate_f2_cassini_measurements.json",
+    "review_notice": "GEOMETRY_REVIEW_2026-11-29.md",
+    "measurement_release": "Park2026",
+    "measurement_Q2_s_minus2": 1.6e-27,
+    "measurement_standard_uncertainty_s_minus2": 1.8e-27,
+    "measurement_doi": "10.1103/r7n8-kw38",
+    "historical_measurement": "Hees2014 retained; overlapping analyses are not multiplied as independent likelihood factors."
   }
 }

@@ -1,0 +1,520 @@
+{
+  "review_date": "2026-11-29",
+  "review_type": "Independent rerun of the recovered established V10 numerical implementation, compared against its archived output; original short submission independently reproduced separately.",
+  "scope": "Finite exact-form cochain fixtures and a dimensionless, prescribed-source, regularized periodic AQUAL solve followed by a one-way convex readout. No empirical likelihood or coupled source closure.",
+  "existing_code_preserved": true,
+  "code_changes_recommended": false,
+  "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 tcgs_v10_complete_geometry_verification.py",
+  "runtime": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "matplotlib": "3.10.8"
+  },
+  "verification_program_sha256": "93c19e7555d1765218efa49982c48073160d9547db3af5c2fc3b2f94c81e964e",
+  "archived_program_hash_verified": true,
+  "archived_field_hash_verified": true,
+  "comparison": {
+    "numeric_fields_compared": 304,
+    "max_abs_numeric_difference": 0.0,
+    "differences": []
+  },
+  "field_comparison": {
+    "Phi0": {
+      "shape": [
+        33,
+        33,
+        33
+      ],
+      "max_abs_difference": 0.0,
+      "all_finite": true
+    },
+    "Phi": {
+      "shape": [
+        33,
+        33,
+        33
+      ],
+      "max_abs_difference": 0.0,
+      "all_finite": true
+    },
+    "psi": {
+      "shape": [
+        33,
+        33,
+        33
+      ],
+      "max_abs_difference": 0.0,
+      "all_finite": true
+    },
+    "hessian": {
+      "shape": [
+        33,
+        33,
+        33,
+        3,
+        3
+      ],
+      "max_abs_difference": 0.0,
+      "all_finite": true
+    },
+    "rho_shadow": {
+      "shape": [
+        33,
+        33,
+        33
+      ],
+      "max_abs_difference": 0.0,
+      "all_finite": true
+    },
+    "U": {
+      "shape": [
+        33,
+        33,
+        33
+      ],
+      "max_abs_difference": 0.0,
+      "all_finite": true
+    },
+    "U_Newton": {
+      "shape": [
+        33,
+        33,
+        33
+      ],
+      "max_abs_difference": 0.0,
+      "all_finite": true
+    },
+    "rho_raw": {
+      "shape": [
+        33,
+        33,
+        33
+      ],
+      "max_abs_difference": 0.0,
+      "all_finite": true
+    },
+    "rho_contrast": {
+      "shape": [
+        33,
+        33,
+        33
+      ],
+      "max_abs_difference": 0.0,
+      "all_finite": true
+    },
+    "rhs": {
+      "shape": [
+        33,
+        33,
+        33
+      ],
+      "max_abs_difference": 0.0,
+      "all_finite": true
+    },
+    "radius": {
+      "shape": [
+        33,
+        33,
+        33
+      ],
+      "max_abs_difference": 0.0,
+      "all_finite": true
+    },
+    "grad_magnitude_Newton": {
+      "shape": [
+        33,
+        33,
+        33
+      ],
+      "max_abs_difference": 0.0,
+      "all_finite": true
+    },
+    "grad_magnitude_AQUAL": {
+      "shape": [
+        33,
+        33,
+        33
+      ],
+      "max_abs_difference": 0.0,
+      "all_finite": true
+    }
+  },
+  "original_short_submission": {
+    "N3": 32,
+    "iterations": 350,
+    "relative_pde_residual": 1.0941055162109376e-05,
+    "periodic_compat_err": 2.168404344971009e-19,
+    "global_flux_conservation_err": 1.734723475976807e-18,
+    "inner_gN_over_a0": 9.3469,
+    "inner_gA_over_a0": 9.3469,
+    "outer_gN_over_a0": 0.9839,
+    "outer_gA_over_a0": 1.1637,
+    "outer_v_boost": 1.0875,
+    "3d_convex_mass_err": 1.6844533683446627e-06,
+    "3d_convex_min_rho": 0.9086091503648989,
+    "3d_convex_max_rho": 20.821840302414532,
+    "3d_peak_aligned": true
+  },
+  "established_primary_solver": {
+    "converged": true,
+    "updates": 33,
+    "target_relative_residual": 1e-07,
+    "final_relative_residual": 8.521398885571479e-08,
+    "absolute_residual_rms": 4.003532142167255e-08,
+    "rhs_mean": 7.908759615550548e-18,
+    "mu_min": 0.00010000000000176441,
+    "mu_max": 1.0,
+    "global_divergence_mean": -3.1635038462202195e-18,
+    "solution_mean": 0.0,
+    "history": [
+      {
+        "updates": 0,
+        "relative_residual": 0.08354405388456128
+      },
+      {
+        "updates": 33,
+        "relative_residual": 8.521398885571479e-08
+      }
+    ],
+    "residual_evaluated_at_returned_iterate": true
+  },
+  "established_primary_convex_readout": {
+    "lambda": 0.08,
+    "nu": 0.45,
+    "s_U": -1,
+    "U_star": 0.1706249626380529,
+    "normalization": "U_star=std(U) on the primary fixture, then held fixed for refinement; no production source registration",
+    "heat_min": 0.00033344223962394307,
+    "hessian_eigenvalue_min": 0.7680207030722939,
+    "density_min": 0.9086190327743029,
+    "density_max": 12.71931534047085,
+    "density_mean": 0.9999996031876321,
+    "mass_residual": 3.96812367853272e-07,
+    "density_renormalized": false,
+    "viscosity_removal_tested": false,
+    "center_density_from_potential_fourier_interpolant": 19.800032149791214,
+    "source_peak_index": [
+      16,
+      16,
+      16
+    ],
+    "shadow_peak_index": [
+      17,
+      16,
+      17
+    ],
+    "single_argmax_equal": false,
+    "peak_set_relative_tolerance": 1e-10,
+    "source_peak_gridpoint_count": 8,
+    "shadow_peak_gridpoint_count": 8,
+    "peak_sets_equal_on_this_symmetric_fixture": true
+  },
+  "established_refinement": {
+    "executed": true,
+    "N": 65,
+    "a0_code_frozen": 0.13270503772713213,
+    "U_star_frozen": 0.1706249626380529,
+    "source_rule": "Same analytically normalized periodic minimum-image Gaussian; only the sampled mean is removed for compatibility.",
+    "raw_source_mass": 0.9999999999999964,
+    "relative_U_l2_difference": 0.00012048792753223198,
+    "relative_density_l2_difference": 0.01047057831902604,
+    "aqual_solver": {
+      "converged": true,
+      "updates": 42,
+      "target_relative_residual": 1e-07,
+      "final_relative_residual": 8.408410155663314e-08,
+      "absolute_residual_rms": 3.950447664141479e-08,
+      "rhs_mean": 4.967654265487091e-18,
+      "mu_min": 0.00010000000000493045,
+      "mu_max": 1.0,
+      "global_divergence_mean": -8.279423775811818e-18,
+      "solution_mean": 0.0,
+      "history": [
+        {
+          "updates": 0,
+          "relative_residual": 0.0835461838111458
+        },
+        {
+          "updates": 42,
+          "relative_residual": 8.408410155663314e-08
+        }
+      ],
+      "residual_evaluated_at_returned_iterate": true
+    },
+    "convex_readout_3d": {
+      "lambda": 0.08,
+      "nu": 0.45,
+      "s_U": -1,
+      "U_star": 0.1706249626380529,
+      "normalization": "U_star=std(U) on the primary fixture, then held fixed for refinement; no production source registration",
+      "heat_min": 0.00026649174643797766,
+      "hessian_eigenvalue_min": 0.7655899872113864,
+      "density_min": 0.9085565368686053,
+      "density_max": 18.256706019739614,
+      "density_mean": 0.9999999999534178,
+      "mass_residual": 4.6582182555710006e-11,
+      "density_renormalized": false,
+      "viscosity_removal_tested": false,
+      "center_density_from_potential_fourier_interpolant": 21.230113284797845
+    },
+    "scope": "One fixed-parameter spatial comparison, not an asymptotic error estimate, zero-mu-floor limit or viscosity-removal study."
+  },
+  "manufactured_controls": {
+    "scope": "Independent analytic manufactured PDEs. The fixed background gradient is a solver control, not a Solar-System or galactic external-field solution.",
+    "nonlinear_beta": 0.45,
+    "nonlinear_delta": 0.0001,
+    "nonlinear_a0": 1.3,
+    "nonlinear_background_gradient": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "nonlinear": [
+      {
+        "N": 9,
+        "relative_solution_l2_error": 2.1273077717232716e-06,
+        "analytic_rhs_discrete_mean_removed": -3.268847713468419e-11,
+        "minimum_total_gradient": 0.9312966093729526,
+        "converged": true,
+        "updates": 23,
+        "target_relative_residual": 1e-11,
+        "final_relative_residual": 8.179786063207273e-12,
+        "absolute_residual_rms": 8.377465506818573e-13,
+        "rhs_mean": 2.436703483402264e-18,
+        "mu_min": 0.5860144848821716,
+        "mu_max": 0.6662795557404974,
+        "global_divergence_mean": 0.0,
+        "solution_mean": -2.436703483402264e-18,
+        "history": [
+          {
+            "updates": 0,
+            "relative_residual": 0.3236448473056704
+          },
+          {
+            "updates": 23,
+            "relative_residual": 8.179786063207273e-12
+          }
+        ],
+        "residual_evaluated_at_returned_iterate": true
+      },
+      {
+        "N": 17,
+        "relative_solution_l2_error": 9.82540791611249e-12,
+        "analytic_rhs_discrete_mean_removed": -5.785000901771628e-18,
+        "minimum_total_gradient": 0.9303644947520281,
+        "converged": true,
+        "updates": 23,
+        "target_relative_residual": 1e-11,
+        "final_relative_residual": 8.20249237573122e-12,
+        "absolute_residual_rms": 8.400720558782833e-13,
+        "rhs_mean": -4.338750676328721e-18,
+        "mu_min": 0.585511902921499,
+        "mu_max": 0.666766349741952,
+        "global_divergence_mean": -5.785000901771628e-18,
+        "solution_mean": 0.0,
+        "history": [
+          {
+            "updates": 0,
+            "relative_residual": 0.3236448479256861
+          },
+          {
+            "updates": 23,
+            "relative_residual": 8.20249237573122e-12
+          }
+        ],
+        "residual_evaluated_at_returned_iterate": true
+      },
+      {
+        "N": 33,
+        "relative_solution_l2_error": 5.438802946400959e-12,
+        "analytic_rhs_discrete_mean_removed": -1.1072263461770769e-17,
+        "minimum_total_gradient": 0.9300968126394997,
+        "converged": true,
+        "updates": 23,
+        "target_relative_residual": 1e-11,
+        "final_relative_residual": 8.202564119088209e-12,
+        "absolute_residual_rms": 8.400794035948846e-13,
+        "rhs_mean": 1.5817519231101097e-18,
+        "mu_min": 0.5853675356592576,
+        "mu_max": 0.6669061032622271,
+        "global_divergence_mean": -1.5817519231101097e-18,
+        "solution_mean": 0.0,
+        "history": [
+          {
+            "updates": 0,
+            "relative_residual": 0.3236448479256858
+          },
+          {
+            "updates": 23,
+            "relative_residual": 8.202564119088209e-12
+          }
+        ],
+        "residual_evaluated_at_returned_iterate": true
+      }
+    ],
+    "constant_mu": {
+      "converged": true,
+      "updates": 26,
+      "target_relative_residual": 1e-12,
+      "final_relative_residual": 4.201104861609875e-13,
+      "absolute_residual_rms": 2.277913283056048e-13,
+      "rhs_mean": -1.1570001803543256e-17,
+      "mu_min": 0.7,
+      "mu_max": 0.7,
+      "global_divergence_mean": 0.0,
+      "solution_mean": 0.0,
+      "history": [
+        {
+          "updates": 0,
+          "relative_residual": 0.3000000000000006
+        },
+        {
+          "updates": 26,
+          "relative_residual": 4.201104861609875e-13
+        }
+      ],
+      "residual_evaluated_at_returned_iterate": true,
+      "relative_solution_l2_error": 4.1940796666710365e-13
+    },
+    "incompatible_constant_rhs_rejected": true,
+    "all_controls_converged": true
+  },
+  "cochain_checks": {
+    "regular_16cell_ball": {
+      "scope": "Manufactured exact two-form on a cone ball and its boundary; no weighted codifferential, junction solve, nontrivial period sector, or production source topology.",
+      "incidence_storage": "dense integer arrays",
+      "cochain_ranks_exact": [
+        8,
+        24,
+        32,
+        16
+      ],
+      "boundary_cochain_ranks_exact": [
+        7,
+        17,
+        15
+      ],
+      "betti_exact": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "boundary_betti_exact": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "analytic_triangle_flux_error": 0.0,
+      "counts": {
+        "C0": 9,
+        "C1": 32,
+        "C2": 56,
+        "C3": 48,
+        "C4": 16
+      },
+      "bdy_3D_counts": {
+        "C0": 8,
+        "C1": 24,
+        "C2": 32,
+        "C3": 16
+      },
+      "dd_norms": {
+        "d1_d0": 0.0,
+        "d2_d1": 0.0,
+        "d3_d2": 0.0
+      },
+      "d2_F_err": 0.0,
+      "gauge_invariance_err": 2.220446049250313e-16,
+      "pullback_commutation_errs": {
+        "comm_deg_0": 0.0,
+        "comm_deg_1": 0.0,
+        "comm_deg_2": 0.0
+      },
+      "bianchi_3d_pullback_err": 0.0,
+      "F_bdy_l2_norm": 4.47213595499958
+    },
+    "affine_skew_ball": {
+      "scope": "Manufactured exact two-form on a cone ball and its boundary; no weighted codifferential, junction solve, nontrivial period sector, or production source topology.",
+      "incidence_storage": "dense integer arrays",
+      "cochain_ranks_exact": [
+        8,
+        24,
+        32,
+        16
+      ],
+      "boundary_cochain_ranks_exact": [
+        7,
+        17,
+        15
+      ],
+      "betti_exact": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "boundary_betti_exact": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "analytic_triangle_flux_error": 2.220446049250313e-16,
+      "counts": {
+        "C0": 9,
+        "C1": 32,
+        "C2": 56,
+        "C3": 48,
+        "C4": 16
+      },
+      "bdy_3D_counts": {
+        "C0": 8,
+        "C1": 24,
+        "C2": 32,
+        "C3": 16
+      },
+      "dd_norms": {
+        "d1_d0": 0.0,
+        "d2_d1": 0.0,
+        "d3_d2": 0.0
+      },
+      "d2_F_err": 2.220446049250313e-16,
+      "gauge_invariance_err": 6.661338147750939e-16,
+      "pullback_commutation_errs": {
+        "comm_deg_0": 0.0,
+        "comm_deg_1": 0.0,
+        "comm_deg_2": 0.0
+      },
+      "bianchi_3d_pullback_err": 2.220446049250313e-16,
+      "F_bdy_l2_norm": 4.510585491928958
+    }
+  },
+  "feedback_diagnostic": {
+    "scope": "Diagnostic under the declared matching-unit-total-mass conversion, not a physical source identification.",
+    "matching_total_mass": 1.0,
+    "reference_density": 0.004031441804149937,
+    "relative_l2_contrast_mismatch": 0.9774666393156551,
+    "mean_zero_projected_relative_l2_contrast_mismatch": 0.977466639315654,
+    "raw_feedback_mean": -1.5997259678118797e-09,
+    "density_fed_back_into_AQUAL": false,
+    "fixed_point_solved": false
+  },
+  "claims_supported": [
+    "Exact integer incidence nilpotency and boundary restriction commutation on the specified cone-ball fixtures.",
+    "Roundoff closure, gauge invariance and analytic triangle-flux agreement for the manufactured exact two-form.",
+    "Declared regularized periodic AQUAL residual tolerances reached at both grid sizes.",
+    "Sampled Hessians positive definite; unrenormalized mass defect substantially smaller under the single frozen-parameter refinement.",
+    "Eight-point peak sets coincide for this symmetric odd-grid Gaussian fixture."
+  ],
+  "claims_not_supported": [
+    "Global physical source geometry closure or production pullback registration.",
+    "Independent derivation of prescribed beta, a0, U_star, lambda, viscosity or source density from Xi.",
+    "A self-consistent feedback fixed point.",
+    "SPARC catalog fit, Cassini quadrupole prediction, empirical significance or preregistration.",
+    "Asymptotic discretization error estimate, viscosity-removal limit or zero-permeability-floor limit."
+  ]
+}

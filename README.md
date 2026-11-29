@@ -8,7 +8,7 @@
 NUEVO ESTANDAR BIOTROPICAL NEBIOT, Colombia  
 [harellano@unal.edu.co](mailto:harellano@unal.edu.co)
 
-**Version:** `10.0.0-predeposit` · **Manuscripts:** V10 revised, 28 November 2026 · **License:** [CC BY 4.0](LICENSE.txt)
+**Version:** `10.0.1-predeposit` · **Main manuscripts:** V10.1 reviewed, 29 November 2026 · **Arithmetic supplement:** V10 revised, retained unchanged · **License:** [CC BY 4.0](LICENSE.txt)
 
 This repository accompanies two papers on reciprocal-foam geometry, conservative four-dimensional discretization, and conditional convex scalar readouts, together with a separate arithmetic supplement. It contains the compiled PDFs, Python programs, numerical records, figures, bibliographies, and the claim-status ledger. **LaTeX source documents are not included.**
 
@@ -20,7 +20,7 @@ This repository accompanies two papers on reciprocal-foam geometry, conservative
 | [Methods paper — PDF](papers/TCGS_conservative_discrete_source_to_readout_FINAL_AMENDED_V9B.pdf) | **Conservative Discrete Source-to-Readout Maps in Four Dimensions: Accountability Conditions, Median-Dual Geometry, Convex-Hull Cellular Readouts, Singular-Orbit Topology, and Boundary Completion, with a TCGS–SEQUENTION Application.** Conservative geometry, source-to-readout registration, exact scalar comparisons, transport, and boundary obligations. |
 | [Arithmetic supplement — PDF](papers/reciprocal_fractal_foam_arithmetic_supplement.pdf) | **Reciprocal Fractal-Foam Geometry of Counterspace: Supplementary Material: Primitive-Scale and Spectral Readouts.** Standalone context in Sections S1–S3 and arithmetic material in Appendix SA. Finite algebraic checks are distinguished from open source-selected continuum constructions. |
 
-The preceding **V9-B revised / 9.0.2-predeposit** release fixed the sign of the gravitational candidate to $s_U=-1$, supplied its local sign checks, and made the arithmetic supplement self-contained. No numerical program or physical experiment was rerun for that release. **V10 adds separately executed cochain and three-dimensional scalar calculations**, while preserving the V9-B numerical files and the arithmetic mathematics. The established paper filenames are retained for compatibility; the PDFs and citation metadata identify the current V10 revision.
+The preceding **V9-B revised / 9.0.2-predeposit** release fixed the sign of the gravitational candidate to $s_U=-1$, supplied its local sign checks, and made the arithmetic supplement self-contained. No numerical program or physical experiment was rerun for that release. **V10 adds separately executed cochain and three-dimensional scalar calculations**, while preserving the V9-B numerical files and the arithmetic mathematics. The established paper filenames are retained for compatibility; the PDFs and citation metadata identify their respective revisions.
 
 ## V10 results and reproduction
 
@@ -159,6 +159,16 @@ The manuscripts state the correspondence between the adhesion growth factor and 
 
 ## Citation and license
 
-Please cite the relevant manuscript, its **V10 revised, 28 November 2026** version, and this repository when using its code or numerical records. The [CITATION.cff](CITATION.cff) file provides machine-readable citation metadata. **No DOI has been assigned to this revision.**
+Please cite the relevant main manuscript, its **V10.1 reviewed, 29 November 2026** version, and this repository when using its code or numerical records. The arithmetic supplement retains its **V10 revised, 28 November 2026** version. The [CITATION.cff](CITATION.cff) file provides machine-readable citation metadata. **No DOI has been assigned to this revision.**
 
 Copyright © 2026 Henry Arellano-Peña. The authored manuscript material and supporting material are distributed under the [Creative Commons Attribution 4.0 International License](LICENSE.txt). Cited third-party works retain their own authorship and rights.
+
+## V10.1 review — 29 November 2026
+
+The [geometry review](GEOMETRY_REVIEW_2026-11-29.md) reconciles the complete methods and companion papers with the verified V10 implementation. It preserves the established derivations, labels and earlier numerical records. The short submitted V10-FINAL documents do not replace the full manuscripts.
+
+An [independent rerun](data/independent_verification_20261129.json) reproduced all 304 numerical fields and every saved field array exactly in the recorded runtime. The numerical program, existing output files, figures and arithmetic supplement are unchanged. This verification adds no source-equilibrium solution or physical experiment. The source/readout feedback condition and the global model quadrupole remain open.
+
+The prospective Cassini comparison now records both the historical Hees et al. estimate, $Q_2=(3\pm3)\times10^{-27}\,\mathrm{s}^{-2}$, and the Park et al. 2026 estimate, $Q_2=(1.6\pm1.8)\times10^{-27}\,\mathrm{s}^{-2}$, with one-standard-deviation uncertainties. The [measurement record](data/gate_f2_cassini_measurements.json) requires a signed residual about the selected observational mean and a model quadrupole computed in the matching convention. These overlapping tracking-data analyses must not be multiplied as independent likelihood factors. No model likelihood or timestamped preregistration is claimed.
+
+Sources: [Hees et al. (2014)](https://doi.org/10.1103/PhysRevD.89.102002) and [Park et al. (2026)](https://doi.org/10.1103/r7n8-kw38). The existing bibliographies are retained and the new comparator is appended. No DOI is assigned to this manuscript revision.
