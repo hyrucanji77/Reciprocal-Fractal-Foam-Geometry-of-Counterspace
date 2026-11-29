@@ -1,8 +1,10 @@
 {
   "repository": "https://github.com/hyrucanji77/Reciprocal-Fractal-Foam-Geometry-of-Counterspace",
-  "version": "9.0.2-predeposit",
-  "manuscript_revision": "V9-B revised, 28 November 2026",
-  "numerical_record_scope": "Previously executed V9-B records retained unchanged; no numerical experiment rerun for 9.0.2-predeposit.",
+  "version": "10.0.0-predeposit",
+  "manuscript_revision": "V10 revised, 28 November 2026",
+  "numerical_record_scope": "Verified exact-form 4D cochain subtests and converged prescribed-source regularized 3D AQUAL-to-convex execution with one fixed-parameter spatial comparison; earlier V9-B and arithmetic records retained unchanged.",
+  "density_feedback_solved": false,
+  "held_out_observational_likelihood_executed": false,
   "excluded": "LaTeX source documents, source-bearing Overleaf archives, internal revision artifacts, and third-party publication PDFs.",
   "integrity_note": "This manifest lists all publication files other than manifest.json and SHA256SUMS. SHA256SUMS also includes this manifest.",
   "files": [
@@ -13,13 +15,13 @@
     },
     {
       "path": "CITATION.cff",
-      "bytes": 3384,
-      "sha256": "89334adfa60d9cf427b40e6ea61071eaa92479a42beb65cc0213bed80b1c40c4"
+      "bytes": 3899,
+      "sha256": "2a82caf67779725921779c742da88241ffe49f80101855c7a5db7c5677a546d2"
     },
     {
       "path": "CLAIM_STATUS_LEDGER.csv",
-      "bytes": 15445,
-      "sha256": "d16ff94bfe074627f3975177122454b23b7b5a665cb57665ecfc7f3412c47459"
+      "bytes": 20328,
+      "sha256": "e321de2da6f6071256e5d3a434ab7370e8a4dc614d5b4f51932136745c39a7d9"
     },
     {
       "path": "CLAIM_STATUS_VOCABULARY.csv",
@@ -38,18 +40,18 @@
     },
     {
       "path": "NUMERICAL_RESULTS_SUMMARY.json",
-      "bytes": 28442,
-      "sha256": "48bfc28815f97deabc67e6a1d8678fdb7643168c99fc2cd75ae60739818fa398"
+      "bytes": 41702,
+      "sha256": "934998717c728f49e7a7c2660ef106cf4f9d8732291b1590724ac9e4fd3463b9"
     },
     {
       "path": "README.md",
-      "bytes": 15192,
-      "sha256": "372375bb690df3f4bb84dc2d3042c3cd56c3c5351ce9e3806417c855748f58e1"
+      "bytes": 21214,
+      "sha256": "a1c52fd4b4455f6bbaf95e1b8b9492fd9e0e88321a01d100fdb80462a2bb2608"
     },
     {
       "path": "VERSION",
       "bytes": 47,
-      "sha256": "c98057d4adf719702ec82362c8b74ef28372aac02f94e57f8d96c57a48b9276b"
+      "sha256": "581d87fa102c888239fcec14ed1345cb06ad5752b0ba8c9f32fb6123462b3300"
     },
     {
       "path": "code/consistency_recipe_audit.py",
@@ -182,6 +184,21 @@
       "sha256": "c3751648cbaea5b12acfbf58a0a61b0b65188a0c9c6f03b0a486410ffe56739b"
     },
     {
+      "path": "data/v10_submitted/README.txt",
+      "bytes": 465,
+      "sha256": "cc8ccd848bd69f4dd43975e42922073eea8157e1c3d2581f6f3a1f28fb566552"
+    },
+    {
+      "path": "data/v10_submitted/tcgs_v10_complete_geometry_verification.py",
+      "bytes": 14975,
+      "sha256": "9d7f0ff7b8087caae20eae234fdbf4840bd6ae681c5b4a70c6cfeb4eb08de091"
+    },
+    {
+      "path": "data/v10_submitted/tcgs_v10_geometry_closure_results.json",
+      "bytes": 3859,
+      "sha256": "add5ed7890d3d283539e107d59260931886f76ee68b923c4d52efdd96da43da5"
+    },
+    {
       "path": "data/z1_fixture_summary.csv",
       "bytes": 876,
       "sha256": "68a66c90c128cb8dbd8ab4fbbdd027b4c870a8c531223e3d96bb140f332f03f1"
@@ -213,38 +230,38 @@
     },
     {
       "path": "metadata/methods/CITATION.cff",
-      "bytes": 3348,
-      "sha256": "d11f0cc45b8f5cb72828e41f340f9b8f6bceaacb444b13c1bd5bb9ae668c8d56"
+      "bytes": 4091,
+      "sha256": "e3af876ef8af96daa2df804720f84a660f3ca011c1f6cd912db7d9abe5908ec0"
     },
     {
       "path": "metadata/methods/CLAIM_STATUS_LEDGER.csv",
-      "bytes": 15520,
-      "sha256": "c0fadd599b0d3fbc6ac0fb5da871bf0d4d1ebcc376a308f700ee3829af5c356f"
+      "bytes": 20403,
+      "sha256": "4f7b075876f2ff655720fa16ce1e27bbfc1280ae9e00095a7928f8eea6b1674d"
     },
     {
       "path": "metadata/methods/NUMERICAL_RESULTS_SUMMARY.json",
-      "bytes": 32380,
-      "sha256": "b6286f1d12ce1c0beee0c51fb9e2410fa2a67fbc4ef9d494b1541b1b4f3c0d08"
+      "bytes": 45640,
+      "sha256": "ff9d34ea6fe8fe95bde4f63c59e6cf1e45639edc21c825883a736883a950c4ed"
     },
     {
       "path": "metadata/methods/zenodo.json",
-      "bytes": 3026,
-      "sha256": "4c3babef1cc3ee97521701740e879134c81236566d1dc632401380bd3a80381c"
+      "bytes": 3752,
+      "sha256": "b3c31817e3646a785435f13da78dc63732f449dd5ab79767ae053d1cea4cd344"
     },
     {
       "path": "papers/TCGS_conservative_discrete_source_to_readout_FINAL_AMENDED_V9B.pdf",
-      "bytes": 2688046,
-      "sha256": "dff02df3291f1ae2b8a5c99019dcf448ce2ebc45635b5f8125ae1f3f0a6fb3bc"
+      "bytes": 2949796,
+      "sha256": "4657e1d1afe4812ac282df3ed25eaf982bed7488b2f2e8758e58133db5cdee63"
     },
     {
       "path": "papers/reciprocal_fractal_foam_arithmetic_supplement.pdf",
-      "bytes": 280598,
-      "sha256": "6fa20714d934e11e8453209a85a3dca836f128b5afbf4cc531a4ec7520a4bd06"
+      "bytes": 281536,
+      "sha256": "d1f28701dac773d874acc6c0b51cfacef804f8e3c1ae45b25c1f3f82f378de5f"
     },
     {
       "path": "papers/reciprocal_fractal_foam_core_companion_FINAL_AMENDED_V9B.pdf",
-      "bytes": 3333785,
-      "sha256": "9b36d06dd200748c66570bf43dad58de95fa12923280c267b3bbba5f5b21b3bf"
+      "bytes": 3579655,
+      "sha256": "8698f72b0e97bd5062d114241edaee7c37159893bdd224a42c4eee902cfd26a7"
     },
     {
       "path": "reference_papers/README.txt",
@@ -263,13 +280,13 @@
     },
     {
       "path": "references/TCGS_conservative_discrete_source_to_readout_FINAL_AMENDED_V9B_references.bib",
-      "bytes": 17008,
-      "sha256": "937232641d8d8df8bf552a20449303ae5d9809148d1fcb9687ec30c251745b23"
+      "bytes": 18914,
+      "sha256": "dc97b21e1593de5484f8994ac2826d5fe3931ef3c19b1ffd7e0785ed6db3a5e2"
     },
     {
       "path": "references/reciprocal_fractal_foam_core_companion_FINAL_AMENDED_V9B_references.bib",
-      "bytes": 36979,
-      "sha256": "ae921b9760e9531c359acb63c49640bc8ee72283565cc05bc05e4ef75bf34372"
+      "bytes": 39048,
+      "sha256": "beb7dae7b53e87bb94a13a7eeea2969bfec8451ba34496e1b72cf68f86b3ca44"
     },
     {
       "path": "requirements-arithmetic.txt",
@@ -282,9 +299,29 @@
       "sha256": "815360a00e0e1d7a128cade3de11b66d3fe997cbd6e2c69f8081eb9bc8b88197"
     },
     {
+      "path": "tcgs_v10_complete_geometry_verification.py",
+      "bytes": 25690,
+      "sha256": "93c19e7555d1765218efa49982c48073160d9547db3af5c2fc3b2f94c81e964e"
+    },
+    {
+      "path": "tcgs_v10_geometry_closure.png",
+      "bytes": 266351,
+      "sha256": "7177b2b6cf319f009218ff52d69459478e43714c8b866b67ab164e8933f11e55"
+    },
+    {
+      "path": "tcgs_v10_geometry_closure_fields.npz",
+      "bytes": 2044331,
+      "sha256": "c4b5a662b3e3cc91317f21cb5b7fb6ab1b29fb2cd913980c42159945781ae523"
+    },
+    {
+      "path": "tcgs_v10_geometry_closure_results.json",
+      "bytes": 16054,
+      "sha256": "f8085dce428390d1ef6870982f5d9fbb221bf03b0a07117101e98a68a7002ea2"
+    },
+    {
       "path": "zenodo.json",
-      "bytes": 3117,
-      "sha256": "d89a9e27e0b732abe506e9865fdf9031d4e7e3bf882f90ba0a13e8f1ecd8c781"
+      "bytes": 3649,
+      "sha256": "45712aff8bd06968870aa4e93514fff9461d3360f25458306904ab427a749c62"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "title": "Reciprocal Fractal-Foam Geometry of Counterspace: Core Geometry, Conservative Discretization, Domain-Merger Benchmark, and Falsification Guide — Convex-Hull and Hopf–Cole Shadow Readouts",
   "upload_type": "publication",
   "publication_type": "preprint",
-  "description": "Research papers and reproducible numerical examples for reciprocal fractal-foam geometry and conservative source-to-readout maps within TCGS–SEQUENTION. For a prescribed smooth periodic scalar input, the Hopf–Cole construction establishes strict convexity, exact reference-mass conservation, scalar comparison semigroups and corrected density transport. Finite weighted-site constructions supply power diagrams, and sharp-first limits distinguish the possible order of limits. The U-based source candidate has the required sign s_U=-1. Its local density-response check assumes a registered Euclidean chart and constant positive mu. Source registration, a common nonlinear gravitational solve, numerical viscosity removal and physical transfer remain open. The two-dimensional V9-B numerical results and figures are retained unchanged; no numerical experiment was rerun for version 9.0.2-predeposit. The standalone arithmetic supplement distinguishes finite algebraic checks from open continuum and source-selection questions. The repository distributes compiled papers, code, data, figures and bibliography records; manuscript LaTeX sources are excluded. CC BY 4.0 applies to the authored supporting material. Cited third-party publications retain their own rights.",
+  "description": "A conditional scalar readout within TCGS–SEQUENTION combines Hopf–Cole strict convexity, reference-mass conservation, power diagrams, exact scalar comparisons, density transport and sharp-first limits. The V10 extension adds exact-form cochain and boundary-restriction verification on regular and affine-skew four-ball fixtures, a conditional common surface-functional variation, and a prescribed-source three-dimensional periodic nonlinear AQUAL-to-convex calculation. The gravitational candidate retains the required sign s_U=-1. The new scalar computation is sequential: its determinant density does not feed back into the gravitational source. The declared interpolation family is assessed through analytic RAR-template comparisons, without claiming a SPARC-catalogue likelihood or Cassini acceptance from an algebraic quadrupole proxy. AeST is an external covariant comparison class, not a derived source completion. Production source registration, singular topology, full reciprocal boundary and junction compatibility, source-selected boundary data, total traction, coupled source equilibrium and held-out physical transfer remain open. The accepted two-dimensional numerical results and arithmetic mathematics are retained. Exact source-selected arithmetic identification remains open. V10 revised is predeposit; no DOI is assigned to this revision. The authored manuscript and supporting material are distributed under CC BY 4.0. Cited third-party publications retain their own authorship and rights. The repository distributes compiled manuscripts, code, data, figures and bibliography records; manuscript LaTeX sources and source archives are excluded.",
   "creators": [
     {
       "name": "Arellano-Peña, Henry",
@@ -38,9 +38,13 @@
     "reference-mass transport",
     "selector relabeling",
     "noncommuting limits",
-    "source registration"
+    "source registration",
+    "compatible cochains",
+    "three-dimensional AQUAL",
+    "prescribed-source computation",
+    "conditional boundary variation"
   ],
-  "version": "9.0.2-predeposit",
+  "version": "10.0.0-predeposit",
   "publication_date": "2026-11-28",
   "related_identifiers": [
     {

@@ -1,27 +1,31 @@
 cff-version: 1.2.0
-message: Please cite the relevant manuscript and this repository. This revision is a preprint; no DOI
-  has been assigned to it.
+message: Please cite the relevant manuscript, V10 revised. This preprint revision has no assigned DOI.
+  CC BY 4.0 applies to authored material; cited publications retain their own rights.
 title: 'Conservative Discrete Source-to-Readout Maps in Four Dimensions: Accountability Conditions, Median-Dual
   Geometry, Convex-Hull Cellular Readouts, Singular-Orbit Topology, and Boundary Completion, with a TCGS–SEQUENTION
   Application'
 type: software
-version: 9.0.2-predeposit
-date-released: 2026-11-28
+version: 10.0.0-predeposit
+date-released: '2026-11-28'
 authors:
 - family-names: Arellano-Peña
   given-names: Henry
   email: harellano@unal.edu.co
 license: CC-BY-4.0
-abstract: Conservative four-dimensional source-to-readout maps are developed through orientation, median-dual
-  geometry, boundary completion, compatible chains and cochains, and selector-indexed registration. The
-  conditional scalar sector establishes covariance and strict-convexity identities, reference-mass conservation,
-  exact comparison semigroups, corrected density transport, and sharp-first limits. Power-cell closure
-  and positive remapping are distinguished from the source median dual. The U-based source candidate has
-  required sign s_U=-1, with its density-sign check restricted to the registered Euclidean constant-positive-mu
-  contrast problem. Production source registration, a common nonlinear gravitational solve, full boundary
-  and mechanical closure, viscosity removal and physical transfer remain open. The retained two-dimensional
-  numerical records were not rerun for version 9.0.2-predeposit. The repository contains compiled manuscripts
-  and reproducibility material; manuscript LaTeX sources are excluded.
+abstract: 'Conservative four-dimensional source-to-readout maps are developed through median-dual geometry,
+  compatible cochains, boundary completion and selector-indexed registration. The conditional convex sector
+  has exact reference-mass and comparison identities. The V10 extension adds exact-form cochain and boundary-restriction
+  verification on regular and affine-skew four-ball fixtures, a conditional common surface-functional
+  variation, and a prescribed-source three-dimensional periodic nonlinear AQUAL-to-convex calculation.
+  The gravitational candidate retains the required sign s_U=-1. The new scalar computation is sequential:
+  its determinant density does not feed back into the gravitational source. The declared interpolation
+  family is assessed through analytic RAR-template comparisons, without claiming a SPARC-catalogue likelihood
+  or Cassini acceptance from an algebraic quadrupole proxy. AeST is an external covariant comparison class,
+  not a derived source completion. Production source registration, singular topology, full reciprocal
+  boundary and junction compatibility, source-selected boundary data, total traction, coupled source equilibrium
+  and held-out physical transfer remain open. The accepted two-dimensional numerical results and arithmetic
+  mathematics are retained. Exact source-selected arithmetic identification remains open. The repository
+  distributes compiled manuscripts, code, data, figures and references; manuscript LaTeX sources are excluded.'
 keywords:
 - TCGS-SEQUENTION
 - 4D-Counterduction
@@ -50,6 +54,11 @@ keywords:
 - selector relabeling
 - noncommuting limits
 - source registration
+- compatible cochains
+- boundary restriction
+- three-dimensional AQUAL
+- prescribed-source computation
+- conditional boundary variation
 preferred-citation:
   type: article
   status: preprint
@@ -62,9 +71,11 @@ preferred-citation:
     email: harellano@unal.edu.co
   year: 2026
   month: 11
-  version: V9-B revised
-  notes: 'V9-B revised, 28 November 2026; repository version 9.0.2-predeposit. No DOI assigned to this
-    revision. The numerical results retain the earlier V9-B execution. Bibliography: references/TCGS_conservative_discrete_source_to_readout_FINAL_AMENDED_V9B_references.bib.'
+  version: V10 revised
+  notes: V10 revised, 28 November 2026; package 10.0.0-predeposit. No DOI assigned to this revision. The
+    new exact-form and prescribed-source three-dimensional computations have their own numerical records;
+    earlier V9-B and arithmetic records retain their original scope. Full bibliography and public publication
+    links accompany the manuscript.
   url: https://github.com/hyrucanji77/Reciprocal-Fractal-Foam-Geometry-of-Counterspace/blob/main/papers/TCGS_conservative_discrete_source_to_readout_FINAL_AMENDED_V9B.pdf
 repository-code: https://github.com/hyrucanji77/Reciprocal-Fractal-Foam-Geometry-of-Counterspace
 url: https://github.com/hyrucanji77/Reciprocal-Fractal-Foam-Geometry-of-Counterspace

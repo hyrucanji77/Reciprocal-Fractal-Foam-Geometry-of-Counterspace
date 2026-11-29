@@ -204,8 +204,8 @@
     "floating_checks": 14,
     "reference_output_reproduced": true
   },
-  "release": "V9-B revised",
-  "scope": "The current sign and supplement revision fixes s_U=-1 for the declared gravitational U-based candidate, adds an exact controlled small-selector sign test, and reorganizes the arithmetic supplement. Earlier scalar, transport, sharp-limit and numerical records remain unchanged. No numerical or physical execution is added. Source registration, normalization, the coupled solve, viscosity-removal computation and full physically registered transfer remain open.",
+  "release": "V10 revised",
+  "scope": "V10 adds exact-form cochain and boundary-restriction verification, a corrected conditional common-boundary variation, and a prescribed-source three-dimensional regularized AQUAL-to-convex computation. The legacy two-dimensional numerical records and arithmetic statements retain their original scope. The new 3D calculation is sequential, with no density feedback or common phase/reciprocal/gravitational equilibrium. Analytic RAR-template comparisons and a prospective joint-testing design provide no empirical SPARC or Cassini acceptance. Production source registration, full reciprocal and singular-boundary closure, total traction, coupled source equilibrium, selector/physical transfer and Z2-Z3 arithmetic conditions remain open.",
   "unexecuted": [
     "production junction problem",
     "source-selected scale and boundary law",
@@ -454,7 +454,7 @@
     "empirical_gravity_validation": false,
     "figure_panel_c": "0.65*log1p(rho_macro)+0.35*log1p(rho_micro), a display-only blend."
   },
-  "version": "9.0.2-predeposit",
+  "version": "10.0.0-predeposit",
   "v9b_revised_review": {
     "release": "V9-B revised",
     "version": "9.0.1-predeposit",
@@ -675,6 +675,212 @@
       "immediate_baseline": "baseline/v9b_before_sign_fix/",
       "historical_ledger_rows_preserved_in_original_order": 72,
       "current_rows_appended": 4
+    }
+  },
+  "v10_geometry_integration": {
+    "release": "V10 revised",
+    "version": "10.0.0-predeposit",
+    "revision_date": "2026-11-28",
+    "prior_version": "9.0.2-predeposit",
+    "prior_top_level_scope": "The current sign and supplement revision fixes s_U=-1 for the declared gravitational U-based candidate, adds an exact controlled small-selector sign test, and reorganizes the arithmetic supplement. Earlier scalar, transport, sharp-limit and numerical records remain unchanged. No numerical or physical execution is added. Source registration, normalization, the coupled solve, viscosity-removal computation and full physically registered transfer remain open.",
+    "historical_numerical_records_unchanged": true,
+    "new_physical_experiment": false,
+    "new_arithmetic_execution": false,
+    "inherited_blocks_scope": "All blocks predating v10_geometry_integration retain their original values and execution scope. Their statements about no new computation, an unexecuted U assignment or only two-dimensional calculations describe those historical versions. The present V10 scope is stated in this block and its dedicated numerical record.",
+    "execution_record": "tcgs_v10_geometry_closure_results.json",
+    "execution_driver": "tcgs_v10_complete_geometry_verification.py",
+    "figure": "tcgs_v10_geometry_closure.png",
+    "fields": "tcgs_v10_geometry_closure_fields.npz",
+    "submitted_record": "data/v10_submitted/tcgs_v10_geometry_closure_results.json",
+    "submitted_record_scope": "Preserved original submission; its algebraic quadrupole ratios are not empirical Cassini significances, and reported iterative stopping status must be distinguished from the corrected execution record.",
+    "numerical_reporting": "Final-state residuals, stopping status, source compatibility, mean-flux balance, heat positivity, sampled Hessian spectrum and determinant-density extrema are separate diagnostics. Consult the dedicated record for measured values and thresholds.",
+    "new_result_scope": "Exact-form four-ball cochains and boundary restriction; prescribed-source periodic 3D regularized nonlinear AQUAL calculation followed by the fixed negative-U convex assignment; analytic interpolation-template comparison.",
+    "source_assignment": {
+      "required_sign": -1,
+      "fixture_assignment": "Phi0=-U/U_* with a declared positive scale and additive gauge",
+      "source_selected_from_Xi": false,
+      "readout_density_feedback_solved": false,
+      "full_coupled_source_equilibrium_solved": false
+    },
+    "boundary_candidate": {
+      "status": "MAP/MD",
+      "scope": "Fixed-positive-excision-radius common surface action with closed material current and declared globally defined potential; corrected first variation",
+      "production_source_selection": "OQ",
+      "nontrivial_bundle_and_large_gauge": "OQ",
+      "excision_refinement_limit": "OQ"
+    },
+    "observational_scope": {
+      "RAR": "Template discrepancy, not SPARC-catalogue likelihood",
+      "Cassini": "No acceptance statistic inferred from the submitted algebraic proxy",
+      "joint_protocol": "Prospective; held-out data execution remains open",
+      "AeST": "External comparison class; no source-derived relativistic completion"
+    },
+    "gate_scope": {
+      "0": "Fixture registered; production source assignment remains open",
+      "T": "Production source topology remains open",
+      "A": "Earlier regular/skew preflight retained",
+      "A2": "Full 4D manufactured scalar convergence remains open",
+      "B": "Exact-form and boundary-subcomplex component verified; full reciprocal, period and junction closure remains open",
+      "S": "Explicit conditional candidate; production source derivation and excision limits remain open",
+      "C": "Manufactured curvature retained; full traction remains open",
+      "C2": "Existing exact continuum result and 2D records plus prescribed-source 3D diagnostics",
+      "D": "Full carrier reconstruction and boundary tests remain open",
+      "E": "Common nonlinear source feedback and full coupled equilibrium remain open",
+      "F1": "Full physical selector/carrier transfer remains open",
+      "F2": "Held-out empirical discrimination remains open",
+      "M": "Liquid-lens model fit remains open",
+      "Z": "Earlier Z0/Z1 retained; Z2/Z3 remain open"
+    },
+    "claim_records": [
+      {
+        "claim": "v10_exact_form_cochain_fixture",
+        "status": "MD/NR",
+        "paper_status": "MD/NR",
+        "basis_or_requirement": "Regular and affine-skew four-ball fixtures evaluate incidence nilpotency, exact-form closure and gauge invariance. This is the exact-form component of Gate B, not the full reciprocal field or junction problem.",
+        "paper_location": "V10 exact-form cochain extension; Gate B"
+      },
+      {
+        "claim": "v10_boundary_subcomplex_pullback",
+        "status": "MD/NR",
+        "paper_status": "MD/NR",
+        "basis_or_requirement": "Restriction to the declared boundary subcomplex commutes with the coboundary. This does not supply a general physical source-to-carrier reconstruction.",
+        "paper_location": "V10 boundary-restriction result; Gate B"
+      },
+      {
+        "claim": "v10_production_reciprocal_closure",
+        "status": "OQ",
+        "paper_status": "OQ",
+        "basis_or_requirement": "Topology-supported periods, the weighted reciprocal equation, metric boundary Green identities, trace and junction matching remain open after the exact-form fixture.",
+        "paper_location": "Gates T and B"
+      },
+      {
+        "claim": "v10_source_topology_registration",
+        "status": "OQ",
+        "paper_status": "OQ",
+        "basis_or_requirement": "A four-ball fixture and standard orbit examples do not select the production source action, stabilizer, singular embedding, complement cohomology or period lattice.",
+        "paper_location": "Gate T"
+      },
+      {
+        "claim": "v10_shared_boundary_candidate",
+        "status": "MAP/MD",
+        "paper_status": "MAP/MD",
+        "basis_or_requirement": "An explicit common surface action is a candidate with conditional variational channels. Coefficients, current and source support are input data, not independently derived source content.",
+        "paper_location": "V10 candidate boundary functional; Gate S"
+      },
+      {
+        "claim": "v10_boundary_shape_variation",
+        "status": "MD",
+        "paper_status": "MD",
+        "basis_or_requirement": "At fixed positive excision radius, with a declared closed material current and globally defined potential, normal traction includes normal energy derivatives and the curvature-current term as well as surface tension.",
+        "paper_location": "V10 conditional first-variation proposition"
+      },
+      {
+        "claim": "v10_production_boundary_closure",
+        "status": "OQ",
+        "paper_status": "OQ",
+        "basis_or_requirement": "The candidate functional does not close source selection, nontrivial-bundle or large-gauge conditions, or the joint refinement and excision limit.",
+        "paper_location": "Gates 0, T and S"
+      },
+      {
+        "claim": "v10_foam_wall_mu_family",
+        "status": "MAP/MD",
+        "paper_status": "MAP/MD",
+        "basis_or_requirement": "The prescribed family 1-exp(-y-beta*y^3), beta>=0, has the required asymptotic limits and monotonicity; its source derivation and beta selection are additional obligations.",
+        "paper_location": "V10 constitutive-family comparison"
+      },
+      {
+        "claim": "v10_3d_periodic_AQUAL_fixture",
+        "status": "NR",
+        "paper_status": "NR",
+        "basis_or_requirement": "A prescribed periodic density contrast supplies a regularized three-dimensional nonlinear scalar calculation. Its final-state residual and stopping status are recorded separately from global mean-flux balance.",
+        "paper_location": "tcgs_v10_geometry_closure_results.json"
+      },
+      {
+        "claim": "v10_negative_U_3d_readout",
+        "status": "NR/MAP",
+        "paper_status": "NR/MAP",
+        "basis_or_requirement": "The fixed s_U=-1 assignment is evaluated for a prescribed three-dimensional U field and a declared positive normalization. This is a sequential fixture, not production source selection or density feedback.",
+        "paper_location": "V10 prescribed-source 3D readout; tcgs_v10_geometry_closure_results.json"
+      },
+      {
+        "claim": "v10_sampled_convexity_diagnostics",
+        "status": "NR",
+        "paper_status": "NR",
+        "basis_or_requirement": "Heat positivity, the sampled Hessian spectrum, determinant-density extrema and mean residual are distinct diagnostics. Peak coincidence is a finite-grid observation for the declared input.",
+        "paper_location": "tcgs_v10_geometry_closure_results.json"
+      },
+      {
+        "claim": "v10_common_nonlinear_feedback",
+        "status": "OQ",
+        "paper_status": "OQ",
+        "basis_or_requirement": "The readout density is not returned to the gravitational source; no common phase, reciprocal, gravitational, boundary and total-stress equilibrium is constructed by this sequential 3D fixture.",
+        "paper_location": "Gate E; V10 source-assignment scope"
+      },
+      {
+        "claim": "v10_RAR_template_distance",
+        "status": "NR",
+        "paper_status": "NR",
+        "basis_or_requirement": "Interpolation families are compared with a fixed analytic RAR template on a declared grid; the reported distances are not a SPARC-catalogue fit or data-weighted likelihood.",
+        "paper_location": "V10 constitutive comparison; tcgs_v10_geometry_closure_results.json"
+      },
+      {
+        "claim": "v10_heuristic_Q2_as_Cassini_acceptance",
+        "status": "REJ",
+        "paper_status": "REJ",
+        "basis_or_requirement": "A rescaled local algebraic proxy is not a solved Solar-System external-field quadrupole or an observational Cassini significance. No empirical pass follows from it.",
+        "paper_location": "V10 external-field comparison scope"
+      },
+      {
+        "claim": "v10_joint_observational_protocol",
+        "status": "MAP/OQ",
+        "paper_status": "MAP/OQ",
+        "basis_or_requirement": "A prospective SPARC and Cassini test requires frozen data versions, split rule, nuisance treatment, physical external-field convention, quadrupole solution, signed likelihood and rejection criteria.",
+        "paper_location": "Gate F2"
+      },
+      {
+        "claim": "v10_relativistic_carrier_comparison",
+        "status": "ER/MAP/OQ",
+        "paper_status": "ER/MAP/OQ",
+        "basis_or_requirement": "AeST supplies an external covariant comparison class. Deriving its effective carrier fields and constitutive functions from Xi, and checking the relevant perturbation, lensing and cosmological conditions, remain open.",
+        "paper_location": "V10 relativistic comparison; existing Gates D and E unchanged"
+      },
+      {
+        "claim": "v10_universal_acceleration_scale",
+        "status": "OQ",
+        "paper_status": "OQ",
+        "basis_or_requirement": "Writing a_star=kappa*c^2/L_src reparameterizes the curvature-scale candidate. The embedding, averaging, coefficient and universal transfer must be fixed independently of target kinematics. The numerical a0 is a fixture normalization.",
+        "paper_location": "Gate 0; V10 scale-registration discussion"
+      },
+      {
+        "claim": "v10_arithmetic_scope",
+        "status": "NR/OQ",
+        "paper_status": "NR/OQ",
+        "basis_or_requirement": "Earlier Z0/Z1 finite and manufactured results are retained without new arithmetic execution. Source derivation Z2 and continuum/exact arithmetic identification Z3 remain open; no Riemann-hypothesis proof is claimed.",
+        "paper_location": "Arithmetic supplement S1-S3 and Appendix SA; methods Appendix E"
+      }
+    ],
+    "preservation": {
+      "historical_ledger_rows_preserved_in_original_order": 76,
+      "current_rows_appended": 18,
+      "historical_json_blocks_preserved": true,
+      "arithmetic_context_and_appendix_unchanged": true,
+      "methods_appendix_E_unchanged": true
+    },
+    "verified_numerical_record": {
+      "path": "tcgs_v10_geometry_closure_results.json",
+      "sha256": "f8085dce428390d1ef6870982f5d9fbb221bf03b0a07117101e98a68a7002ea2",
+      "primary_N": 33,
+      "refinement_N": 65,
+      "target_relative_PDE_residual": 1e-07,
+      "primary_final_relative_PDE_residual": 8.521398885571479e-08,
+      "refinement_final_relative_PDE_residual": 8.408410155663314e-08,
+      "primary_minimum_Hessian_eigenvalue": 0.7680207030722939,
+      "primary_raw_density_mass_error": 3.96812367853272e-07,
+      "refinement_raw_density_mass_error": 4.6582182555710006e-11,
+      "relative_density_grid_difference": 0.01047057831902604,
+      "equal_total_mass_feedback_contrast_mismatch": 0.977466639315654,
+      "density_feedback_solved": false,
+      "observational_likelihood_executed": false
     }
   }
 }

@@ -2,13 +2,13 @@
 
 **Research papers, numerical experiments, data, and claim-status records for the TCGS–SEQUENTION geometry programme.**
 
-**[Main Python calculation](convex_hull_shadow_foam_v9.py)** · **[Companion paper](papers/reciprocal_fractal_foam_core_companion_FINAL_AMENDED_V9B.pdf)** · **[Methods paper](papers/TCGS_conservative_discrete_source_to_readout_FINAL_AMENDED_V9B.pdf)** · **[Arithmetic supplement](papers/reciprocal_fractal_foam_arithmetic_supplement.pdf)**
+**[V10 Python calculation](tcgs_v10_complete_geometry_verification.py)** · **[V9-B Python calculation](convex_hull_shadow_foam_v9.py)** · **[Companion paper](papers/reciprocal_fractal_foam_core_companion_FINAL_AMENDED_V9B.pdf)** · **[Methods paper](papers/TCGS_conservative_discrete_source_to_readout_FINAL_AMENDED_V9B.pdf)** · **[Arithmetic supplement](papers/reciprocal_fractal_foam_arithmetic_supplement.pdf)**
 
 **Henry Arellano-Peña**  
 NUEVO ESTANDAR BIOTROPICAL NEBIOT, Colombia  
 [harellano@unal.edu.co](mailto:harellano@unal.edu.co)
 
-**Version:** `9.0.2-predeposit` · **Manuscripts:** V9-B revised, 28 November 2026 · **License:** [CC BY 4.0](LICENSE.txt)
+**Version:** `10.0.0-predeposit` · **Manuscripts:** V10 revised, 28 November 2026 · **License:** [CC BY 4.0](LICENSE.txt)
 
 This repository accompanies two papers on reciprocal-foam geometry, conservative four-dimensional discretization, and conditional convex scalar readouts, together with a separate arithmetic supplement. It contains the compiled PDFs, Python programs, numerical records, figures, bibliographies, and the claim-status ledger. **LaTeX source documents are not included.**
 
@@ -20,21 +20,65 @@ This repository accompanies two papers on reciprocal-foam geometry, conservative
 | [Methods paper — PDF](papers/TCGS_conservative_discrete_source_to_readout_FINAL_AMENDED_V9B.pdf) | **Conservative Discrete Source-to-Readout Maps in Four Dimensions: Accountability Conditions, Median-Dual Geometry, Convex-Hull Cellular Readouts, Singular-Orbit Topology, and Boundary Completion, with a TCGS–SEQUENTION Application.** Conservative geometry, source-to-readout registration, exact scalar comparisons, transport, and boundary obligations. |
 | [Arithmetic supplement — PDF](papers/reciprocal_fractal_foam_arithmetic_supplement.pdf) | **Reciprocal Fractal-Foam Geometry of Counterspace: Supplementary Material: Primitive-Scale and Spectral Readouts.** Standalone context in Sections S1–S3 and arithmetic material in Appendix SA. Finite algebraic checks are distinguished from open source-selected continuum constructions. |
 
-The current revision fixes the sign of the gravitational candidate to $s_U=-1$, gives its local sign checks, and makes the arithmetic supplement self-contained. The numerical programs, data, and figures retain the previously executed V9-B results. **No numerical program or physical experiment was rerun for version 9.0.2.**
+The preceding **V9-B revised / 9.0.2-predeposit** release fixed the sign of the gravitational candidate to $s_U=-1$, supplied its local sign checks, and made the arithmetic supplement self-contained. No numerical program or physical experiment was rerun for that release. **V10 adds separately executed cochain and three-dimensional scalar calculations**, while preserving the V9-B numerical files and the arithmetic mathematics. The established paper filenames are retained for compatibility; the PDFs and citation metadata identify the current V10 revision.
+
+## V10 results and reproduction
+
+V10 extends the tested model in three specific respects:
+
+- **Exact-form four-dimensional cochains.** On regular and affine-skew four-ball fixtures, the program checks integer incidence nilpotency, discrete closure, gauge invariance, analytic triangle fluxes and commutation with boundary restriction. Exact ranks recover the ball and boundary-sphere Betti numbers. This verifies the exact-form and boundary-subcomplex component of Gate B; the weighted reciprocal equation, nontrivial period sectors and production junction conditions remain open.
+- **A conditional common boundary action.** The papers give an explicit surface-functional candidate and its corrected first variation, including normal energy derivatives and the material-current contribution. This links the boundary channels under stated hypotheses. Source selection of the coefficients/current and the singular-excision limit remain open at Gate S.
+- **A converged prescribed-source three-dimensional calculation.** The program solves a regularized periodic nonlinear AQUAL problem for a specified Gaussian density contrast, then evaluates `Phi0=-U/U_*` through the three-dimensional Hopf–Cole readout. Independent manufactured PDE controls test the solver. This is a sequential calculation; the resulting readout density is not used as a new gravitational source.
+
+Run from the repository root:
+
+```sh
+python -m pip install -r requirements.txt
+python tcgs_v10_complete_geometry_verification.py
+```
+
+The default execution uses a primary grid of $33^3$ and a refinement grid of $65^3$, with target relative PDE residual $10^{-7}$. Both grids are odd, so the real Fourier first-derivative discretization has only its intended constant null mode. The acceleration scale and positive potential normalization from the primary fixture are held fixed in the refinement comparison. The recorded values below come from the [V10 numerical record](tcgs_v10_geometry_closure_results.json).
+
+| Diagnostic | Primary $33^3$ grid | Refinement $65^3$ grid |
+|---|---:|---:|
+| Relative nonlinear PDE residual at the returned solution | $8.52\times10^{-8}$ | $8.41\times10^{-8}$ |
+| Minimum sampled Hessian eigenvalue | 0.768021 | 0.765590 |
+| Raw determinant-density mean error | $3.97\times10^{-7}$ | $4.66\times10^{-11}$ |
+| Numerical density renormalization | None | None |
+
+The relative $L^2$ density difference across these two grids is approximately **0.01047**. This is one fixed-parameter spatial comparison, with a finite grid difference still visible; it does not establish an asymptotic convergence rate, zero-permeability-floor limit or viscosity-removal limit. The JSON separately records source compatibility, flux balance, heat positivity, Hessian eigenvalues, density extrema and iteration status. Symmetry-related peak sets agree under the declared tolerance for this fixture; a unique-grid-index alignment is not asserted.
+
+| V10 file | Content |
+|---|---|
+| [tcgs_v10_complete_geometry_verification.py](tcgs_v10_complete_geometry_verification.py) | Executable cochain checks, interpolation-template comparison, manufactured PDE controls, three-dimensional nonlinear solve and convex readout. |
+| [tcgs_v10_geometry_closure_results.json](tcgs_v10_geometry_closure_results.json) | Numerical definitions, runtime, final-state residuals, stopping status, refinement and feedback diagnostics. |
+| [tcgs_v10_geometry_closure_fields.npz](tcgs_v10_geometry_closure_fields.npz) | Exported source, potential, density and supporting numerical fields. |
+| [tcgs_v10_geometry_closure.png](tcgs_v10_geometry_closure.png) | Three-panel figure for the scoped constitutive and three-dimensional numerical comparisons. |
+| [Submitted V10 numerical record](data/v10_submitted/tcgs_v10_geometry_closure_results.json) | Historical submitted results, retained separately. Its original convergence labels and heuristic Cassini ratios are superseded by the qualified V10 analysis. |
+
+Running the program replaces its four root-level output files. `--grid`, `--refinement-grid`, `--max-iterations` and `--tolerance` select the numerical controls; `--refinement-grid 0` skips the optional refinement comparison. The numerical record identifies the grids, tolerances and returned diagnostics. No external observational dataset is used.
+
+![V10 constitutive-template and three-dimensional scalar comparisons](tcgs_v10_geometry_closure.png)
+
+### What remains open
+
+The source and constitutive choices in this fixture are prescribed. The common nonlinear loop $U\to\Phi_0\to\rho_{\rm shadow}\to U$ has not been solved. Under the explicitly declared conversion to matching unit total mass, the relative density-contrast mismatch is approximately **0.9775**; this diagnostic confirms that the displayed sequential calculation is not a self-consistent feedback solution. The general source assignment, singular-orbit topology, full reciprocal and boundary/junction tests, total mechanical traction, coupled source equilibrium and physically registered transfer retain their open statuses.
+
+The interpolation-family comparison measures distance to a fixed analytic RAR template; it is not a SPARC-catalogue likelihood. A rescaled algebraic quadrupole proxy supplies no Cassini significance or observational pass. The papers specify a prospective joint test and treat AeST as an external relativistic comparison class, with its source registration and relevant carrier tests still required. The arithmetic supplement retains its finite Z0/Z1 results; Z2–Z3 source derivation and exact continuum identification remain open.
 
 ## Scientific scope
 
 The convex sector establishes a scalar readout **conditional on a prescribed smooth periodic input** $\Phi_0$. At positive selector and regularization parameters, its Hopf–Cole representation gives strict convexity, a degree-one torus gradient map, and exact continuum conservation of a declared reference measure. Finite weighted-site constructions give power cells dual to a regular subdivision. These are mathematical results, with their hypotheses stated in the [methods paper](papers/TCGS_conservative_discrete_source_to_readout_FINAL_AMENDED_V9B.pdf).
 
-The papers derive exact scalar comparison and composition laws, reference-mass transport, and examples of noncommuting sharp-first and large-selector limits. Within the framework, $\lambda$ is an ordering label for the readout, and $\nu$ is map regularization. Finite-regularization density transport includes a correction to the Burgers velocity. The derivations and their qualifications are developed in the papers; no additional numerical experiment accompanies these results.
+The papers derive exact scalar comparison and composition laws, reference-mass transport, and examples of noncommuting sharp-first and large-selector limits. Within the framework, $\lambda$ is an ordering label for the readout, and $\nu$ is map regularization. Finite-regularization density transport includes a correction to the Burgers velocity. The derivations and their qualifications are developed in the papers; V10 claims no new semigroup or sharp-limit numerical experiment.
 
 ### Source assignment and the fixed gravitational sign
 
 Gate 0 requires a registered assignment $[\Phi_0]=\mathcal R_{\mathfrak m_0}[\Xi]$, with the scalar input considered modulo additive constants. The gravitational candidate has **required sign $s_U=-1$**, fixed by the convention $-\nabla\!\cdot(\mu\nabla U)=\text{positive source}$ and $\Phi_N=-U$. Its initial comparison velocity follows the attractive direction. The additional initial-density sign check requires the registered Euclidean, **constant-positive-$\mu$** contrast problem. See the source-assignment discussion in the [methods paper](papers/TCGS_conservative_discrete_source_to_readout_FINAL_AMENDED_V9B.pdf).
 
-The source assignment remains unexecuted, and the coupled $U\to\Phi_0\to\rho\to U$ problem remains unsolved; the coupled problem must satisfy periodic compatibility. Source equilibrium, reciprocal-field and boundary coupling, dimensional mechanical traction, viscosity removal, and physical transfer remain subject to the declared gates. The arithmetic supplement does not claim a proof of the Riemann hypothesis. These limits are recorded in the papers and claim ledgers.
+V10 evaluates the negative-$U$ assignment for a prescribed three-dimensional fixture. Its production source selection from $\Xi$ remains open, and the coupled $U\to\Phi_0\to\rho\to U$ problem remains unsolved; that problem must satisfy periodic compatibility. Source equilibrium, reciprocal-field and boundary coupling, dimensional mechanical traction, viscosity removal, and physical transfer remain subject to the declared gates. The arithmetic supplement does not claim a proof of the Riemann hypothesis. These limits are recorded in the papers and claim ledgers.
 
-## Reproduce the convex-readout calculation
+## Reproduce the retained V9-B calculation
 
 Run from the repository root with a Python environment containing the pinned dependencies:
 
@@ -94,7 +138,7 @@ python code/primitive_spectral_audit.py
 python code/consistency_recipe_audit.py
 ```
 
-These requirements specify NumPy 2.3.5, SymPy 1.14.0, and mpmath 1.3.0. The programs write `data/primitive_spectral_audit.json` and `data/consistency_recipe_audit.json`, respectively. Their retained reports predate the current sign revision.
+These requirements specify NumPy 2.3.5, SymPy 1.14.0, and mpmath 1.3.0. The programs write `data/primitive_spectral_audit.json` and `data/consistency_recipe_audit.json`, respectively. Their retained reports predate V10 and preserve their original execution scope.
 
 The separate [code/verify_z1_report.py](code/verify_z1_report.py) checks reporting fidelity against a manuscript source, the manufactured Z1 data, and its CSV. It requires a separately supplied manuscript source through `--tex`; its default `main.tex` is intentionally absent from this repository. It is not required to run the numerical experiments above.
 
@@ -115,6 +159,6 @@ The manuscripts state the correspondence between the adhesion growth factor and 
 
 ## Citation and license
 
-Please cite the relevant manuscript, its **V9-B revised, 28 November 2026** version, and this repository when using its code or numerical records. The [CITATION.cff](CITATION.cff) file provides machine-readable citation metadata. **No DOI has been assigned to this revision.**
+Please cite the relevant manuscript, its **V10 revised, 28 November 2026** version, and this repository when using its code or numerical records. The [CITATION.cff](CITATION.cff) file provides machine-readable citation metadata. **No DOI has been assigned to this revision.**
 
 Copyright © 2026 Henry Arellano-Peña. The authored manuscript material and supporting material are distributed under the [Creative Commons Attribution 4.0 International License](LICENSE.txt). Cited third-party works retain their own authorship and rights.
