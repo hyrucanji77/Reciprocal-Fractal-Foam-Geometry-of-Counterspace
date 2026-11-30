@@ -8,9 +8,28 @@
 NUEVO ESTANDAR BIOTROPICAL NEBIOT, Colombia  
 [harellano@unal.edu.co](mailto:harellano@unal.edu.co)
 
-**Version:** `10.0.9-predeposit` · **Mathematical freeze:** V10.9, 29 November 2026 · **Arithmetic supplement:** V10 revised, retained unchanged · **License:** [CC BY 4.0](LICENSE.txt)
+**Version:** `10.0.11-predeposit` · **Accepted mathematical record:** V10.11, 30 November 2026 · **Supplements:** previously accepted versions, retained unchanged · **License:** [CC BY 4.0](LICENSE.txt)
 
 This repository accompanies two papers on reciprocal-foam geometry, conservative four-dimensional discretization, and conditional convex scalar readouts, together with a separate arithmetic supplement and Supplement II on scalar feedback and isolated-domain compatibility. It contains the compiled PDFs, Python programs, numerical records, figures, bibliographies, and the claim-status ledger. **LaTeX source documents are not included.**
+
+## Accepted V10.11 update
+
+The repository now contains the accepted V10.11 manuscripts and the cumulative supporting materials added since its V10.9 snapshot. The governing framework remains **TCGS–SEQUENTION Core19**. The papers retain their established filenames.
+
+| Document | Current extent |
+|---|---|
+| [Methods paper](papers/TCGS_conservative_discrete_source_to_readout_FINAL_AMENDED_V9B.pdf) | **116 pages; 53 numbered references** |
+| [Companion paper](papers/reciprocal_fractal_foam_core_companion_FINAL_AMENDED_V9B.pdf) | **53 pages; 62 numbered references** |
+| [Supplement II](papers/TCGS_periodic_feedback_bifurcation_supplement.pdf) | **34 pages; 12 numbered references; unchanged** |
+| [Arithmetic supplement](papers/reciprocal_fractal_foam_arithmetic_supplement.pdf) | **9 pages; unchanged** |
+
+**V10.10 controls are included with their original execution records.** The [Python driver](tcgs_v10_10_duality_morphology_and_torus_em.py) evaluates five prescribed scalar inputs, refines the same [frozen Fourier inputs](tcgs_v10_10_duality_morphology_frozen_inputs.npz), and separates exact-sector cochain checks from a nonzero-period control on the full three-torus. The [recorded results](tcgs_v10_10_duality_morphology_results.json), [protocol](tcgs_v10_10_duality_morphology_protocol.json), [independent checker](v10_10_independent_verification.py), and [reproduction guide](README_V10_10_CLOSURE.md) retain their finite-grid and prescribed-source scope. These examples do not establish an exhaustive morphology classification or a coupled electromagnetic solution.
+
+**V10.11 corrects attribution and contains the auxiliary discussion.** The mass involution is identified as an exact normalization of the established Compton–Schwarzschild/BHUP correspondence. Its dimensional scope concerns the stipulated ordinary Compton law and the three-dimensional carrier radius; it does not assign a Lorentzian black-hole model from four source coordinates. Rounded heat minima near $e^{-4}$ are reported as sampled diagnostics, without a continuum equality claim. The detailed comparison and morphology discussion are in **companion Appendix A and methods Appendix F**, with a concise registration summary in methods §14.10. Previous reference numbers and recorded numerical outputs are preserved. See the [V10.11 review](V10_11_SCOPE_REVIEW.md), [scope registration](appendix_scope_registration_v10_11.json), and [changelog](CHANGELOG_V10_11.md).
+
+**No numerical suite or physical calculation was rerun for this repository update.** Physical Gate 0 still requires an independent channel for $\xi$, the complete registered source reduction, the reference measure and background/excess formulation, physical scales, and the external-field background fixing the matched readout metric. Isolated nonlinear self-source existence remains open; the [Gate-0 handoff](GATE0_HANDOFF_V10_9.md) and Supplement II retain these qualifications.
+
+The [manifest](manifest.json), [SHA-256 list](SHA256SUMS) and [bibliographies](references/README.md) identify the current files. LaTeX documents, Overleaf/source archives, build logs and third-party publication PDFs are excluded. Earlier revision descriptions below are retained as history; their page counts and statements about new computations refer to those named revisions.
 
 ## Papers
 
@@ -23,7 +42,7 @@ This repository accompanies two papers on reciprocal-foam geometry, conservative
 
 The preceding **V9-B revised / 9.0.2-predeposit** release fixed the sign of the gravitational candidate to $s_U=-1$, supplied its local sign checks, and made the arithmetic supplement self-contained. No numerical program or physical experiment was rerun for that release. **V10 adds separately executed cochain and three-dimensional scalar calculations**, while preserving the V9-B numerical files and the arithmetic mathematics. The established paper filenames are retained for compatibility; the PDFs and citation metadata identify their respective revisions.
 
-## V10.9 stable mathematical record and Gate-0 handoff
+## Historical V10.9 stable mathematical record and Gate-0 handoff
 
 This update brings the repository from V10.4 to the **frozen V10.9 mathematical record**. The compiled methods paper has **114 pages and 49 numbered references**, the companion **48 pages and 58 references**, and Supplement II **34 pages and 12 references**. The **9-page arithmetic supplement is unchanged**. Canonical PDF filenames are retained. Supplement II is placed beside the methods PDF so its existing cross-document links can resolve; shared Equations (180) and (181), Figure 8, and supplementary Equations (S2.1)–(S2.22) retain their established meanings.
 
@@ -281,7 +300,7 @@ The manuscripts state the correspondence between the adhesion growth factor and 
 
 ## Citation and license
 
-Please cite the relevant main manuscript, its **V10.1 reviewed, 29 November 2026** version, and this repository when using its code or numerical records. The arithmetic supplement retains its **V10 revised, 28 November 2026** version. The [CITATION.cff](CITATION.cff) file provides machine-readable citation metadata. **No DOI has been assigned to this revision.**
+Please cite the relevant main manuscript as **V10.11, 30 November 2026**, and repository/package version **10.0.11-predeposit** when using its code or numerical records. Supplement II and the arithmetic supplement retain their separately recorded revisions. The [CITATION.cff](CITATION.cff) file provides machine-readable citation metadata. **DOI deposition remains pending.**
 
 Copyright © 2026 Henry Arellano-Peña. The authored manuscript material and supporting material are distributed under the [Creative Commons Attribution 4.0 International License](LICENSE.txt). Cited third-party works retain their own authorship and rights.
 

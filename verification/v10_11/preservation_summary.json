@@ -1,0 +1,50 @@
+{
+  "revision": "V10.11",
+  "status": "passed",
+  "scope": "Summary of the accepted manuscript preservation check; complete source audit retained in the separate Overleaf packages.",
+  "original_submission_count": 7,
+  "supplements_byte_identical": true,
+  "packages": {
+    "methods": {
+      "existing_labels_checked": 319,
+      "declared_label_migrations": [],
+      "prior_reference_numbers_preserved": 49,
+      "all_prior_numerical_assets_unchanged": true,
+      "pages": 116,
+      "numbered_references": 53,
+      "pdf_sha256": "f9b08ab7c59486e6d631e10b60458190d0ff905b202d699cb94c98277ff4eb92",
+      "visual_review_passed": true
+    },
+    "companion": {
+      "existing_labels_checked": 92,
+      "declared_label_migrations": [
+        {
+          "label": "sec:cs-duality",
+          "old": "12.7",
+          "new": "A.1"
+        },
+        {
+          "label": "prop:cs-involution",
+          "old": "12.2",
+          "new": "A.1"
+        },
+        {
+          "label": "sec:stratified-morphology",
+          "old": "12.8",
+          "new": "A.2"
+        },
+        {
+          "label": "prop:morphology-taxonomy",
+          "old": "12.3",
+          "new": "A.2"
+        }
+      ],
+      "prior_reference_numbers_preserved": 58,
+      "all_prior_numerical_assets_unchanged": true,
+      "pages": 53,
+      "numbered_references": 62,
+      "pdf_sha256": "bc022f711e9a7b2c6cb54fe9caae64bd59ac4036f4d67ab3fbf2fb6383d96094",
+      "visual_review_passed": true
+    }
+  }
+}

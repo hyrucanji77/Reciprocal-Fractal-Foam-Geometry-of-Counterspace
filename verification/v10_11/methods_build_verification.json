@@ -1,0 +1,100 @@
+{
+  "timestamp_utc": "2026-11-30T15:17:01.183033+00:00",
+  "entrypoint": "/workspace/scratch/3049b1226f48/papers_v10_11/methods/main.tex",
+  "output_directory": "/workspace/scratch/3049b1226f48/tmp/v1011_build_methods_final",
+  "source_sha256": "372d27b7584a72f63f07dbe7d6c9262e5fa0d2ad812dda53ca6bfac40d1aa3c7",
+  "environment": {
+    "TEXMF": "{/workspace/scratch/3049b1226f48/tmp/v1010_build_env/texmf,/workspace/scratch/3049b1226f48/tmp/v1010_build_env/var,/usr/share/texlive/texmf-dist,/usr/share/texmf}",
+    "TEXFORMATS": "/workspace/scratch/3049b1226f48/tmp/v1010_build_env/var/web2c/pdftex//",
+    "TEXMFVAR": "/workspace/scratch/3049b1226f48/tmp/v1010_build_env/var",
+    "TEXMFCONFIG": "/workspace/scratch/3049b1226f48/tmp/v1010_build_env/config",
+    "TEXINPUTS": "/workspace/scratch/3049b1226f48/papers_v10_11/methods:/workspace/scratch/3049b1226f48/tmp/v1011_build_methods_final:",
+    "BIBINPUTS": "/workspace/scratch/3049b1226f48/papers_v10_11/methods:"
+  },
+  "commands": [
+    {
+      "label": "pass1",
+      "argv": [
+        "pdflatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-file-line-error",
+        "-recorder",
+        "-output-directory=/workspace/scratch/3049b1226f48/tmp/v1011_build_methods_final",
+        "main.tex"
+      ],
+      "exit_code": 0,
+      "stdout_log": "/workspace/scratch/3049b1226f48/tmp/v1011_build_methods_final/main.pass1.stdout.log"
+    },
+    {
+      "label": "biber",
+      "argv": [
+        "/workspace/scratch/3049b1226f48/tmp/v1010_build_env/bin/biber",
+        "--input-directory",
+        "/workspace/scratch/3049b1226f48/tmp/v1011_build_methods_final",
+        "--output-directory",
+        "/workspace/scratch/3049b1226f48/tmp/v1011_build_methods_final",
+        "main"
+      ],
+      "exit_code": 0,
+      "stdout_log": "/workspace/scratch/3049b1226f48/tmp/v1011_build_methods_final/main.biber.stdout.log"
+    },
+    {
+      "label": "pass2",
+      "argv": [
+        "pdflatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-file-line-error",
+        "-recorder",
+        "-output-directory=/workspace/scratch/3049b1226f48/tmp/v1011_build_methods_final",
+        "main.tex"
+      ],
+      "exit_code": 0,
+      "stdout_log": "/workspace/scratch/3049b1226f48/tmp/v1011_build_methods_final/main.pass2.stdout.log"
+    },
+    {
+      "label": "pass3",
+      "argv": [
+        "pdflatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-file-line-error",
+        "-recorder",
+        "-output-directory=/workspace/scratch/3049b1226f48/tmp/v1011_build_methods_final",
+        "main.tex"
+      ],
+      "exit_code": 0,
+      "stdout_log": "/workspace/scratch/3049b1226f48/tmp/v1011_build_methods_final/main.pass3.stdout.log"
+    },
+    {
+      "label": "pass4",
+      "argv": [
+        "pdflatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-file-line-error",
+        "-recorder",
+        "-output-directory=/workspace/scratch/3049b1226f48/tmp/v1011_build_methods_final",
+        "main.tex"
+      ],
+      "exit_code": 0,
+      "stdout_log": "/workspace/scratch/3049b1226f48/tmp/v1011_build_methods_final/main.pass4.stdout.log"
+    }
+  ],
+  "status": "passed",
+  "final_log_checks": {
+    "undefined_reference_warnings": 0,
+    "overfull_boxes": 0,
+    "latex_warnings": 0,
+    "biblatex_warnings": 0,
+    "biber_requested": 0,
+    "crossreference_rerun_requested": 0,
+    "latex_errors": 0
+  },
+  "pages": 116,
+  "references": 53,
+  "pdf": "/workspace/scratch/3049b1226f48/tmp/v1011_build_methods_final/main.pdf",
+  "pdf_bytes": 2799406,
+  "pdf_sha256": "f9b08ab7c59486e6d631e10b60458190d0ff905b202d699cb94c98277ff4eb92"
+}

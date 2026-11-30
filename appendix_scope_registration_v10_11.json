@@ -1,0 +1,180 @@
+{
+  "record_id": "tcgs-appendix-attribution-and-dimensional-scope-v10.11",
+  "revision": "V10.11",
+  "date": "2026-11-30",
+  "mode": "surgical_update_of_existing_manuscripts",
+  "record_kind": "literature_attribution_dimensional_qualification_and_appendix_relocation",
+  "governing_framework": {
+    "filename": "TCGS-SEQUENTION_core19.pdf",
+    "supplied_name": "TCGS-SEQUENTION_core19(3).pdf",
+    "sha256": "a40bdcc83c28cb8e3728c5389a9fb5b30f0a45ea910216f2337a4e36431f0b4b",
+    "core20_substituted": false
+  },
+  "prior_record": "duality_morphology_registration_v10_10.json",
+  "attribution": {
+    "known_correspondence": "Compton–Schwarzschild / Black Hole Uncertainty Principle",
+    "novel_duality_claimed": false,
+    "normalization": "With r_S=2Gm/c^2 and reduced_Compton=hbar/(mc), exact exchange is m -> M_P^2/(2m).",
+    "references": [
+      {
+        "key": "Carr2016BHUP",
+        "doi": "10.1007/978-3-319-20046-0_19",
+        "url": "https://arxiv.org/abs/1402.1427",
+        "year": 2016,
+        "preprint_year": 2014
+      },
+      {
+        "key": "Carr2022GUPHigherDimensions",
+        "doi": "10.3389/fspas.2022.1008221",
+        "url": "https://arxiv.org/abs/2302.12609",
+        "year": 2022,
+        "preprint_year": 2023,
+        "journal_and_arxiv_are_same_work": true
+      },
+      {
+        "key": "LakeCarr2018DualityDimensions",
+        "doi": "10.1142/S0218271819300015",
+        "url": "https://arxiv.org/abs/1808.08386v2",
+        "year": 2018,
+        "online_publication_year": 2019
+      },
+      {
+        "key": "Tangherlini1963Schwarzschild",
+        "doi": "10.1007/BF02784569",
+        "url": "https://doi.org/10.1007/BF02784569",
+        "year": 1963
+      }
+    ]
+  },
+  "dimensional_scope": {
+    "standard_compton_law": "reduced_Compton proportional to m^(-1)",
+    "declared_carrier": "3+1 Schwarzschild radius",
+    "comparison_model": "Separately specified Lorentzian Einstein gravity with d>2 spatial dimensions; Tangherlini exponent 1/(d-2).",
+    "inverse_mass_exchange_with_standard_compton_requires_d": 3,
+    "higher_dimensional_effective_localization_alternatives_acknowledged": true,
+    "modified_localization_law_adopted": false,
+    "counterspace_automatically_assigned_4_plus_1_lorentzian_horizon_model": false
+  },
+  "relocation": [
+    {
+      "label": "sec:cs-duality",
+      "from": "companion 12.7",
+      "to": "companion A.1"
+    },
+    {
+      "label": "sec:stratified-morphology",
+      "from": "companion 12.8",
+      "to": "companion A.2"
+    },
+    {
+      "label": "prop:cs-involution",
+      "from": "companion proposition 12.2",
+      "to": "companion proposition A.1"
+    },
+    {
+      "label": "prop:morphology-taxonomy",
+      "from": "companion proposition 12.3",
+      "to": "companion proposition A.2"
+    },
+    {
+      "label": "sec:methods-duality-morphology",
+      "from": "methods 14.10 detailed comparison",
+      "to": "methods 14.10 concise registration summary"
+    },
+    {
+      "label": "app:methods-duality-morphology",
+      "from": null,
+      "to": "methods appendix F detailed comparison"
+    }
+  ],
+  "heat_minimum_qualification": {
+    "exact_statement": "For continuous nonconstant g on the connected torus and t>0, min H_t g > min g.",
+    "table_equality_to_exp_minus_four_claimed": false,
+    "initial_oscillation_normalization": "Sampled at N=33; not a certified global continuum oscillation.",
+    "spectral_collocation_sample_minimum_preservation_assumed": false,
+    "recorded_ring_undershoot": 3.441944724721924e-08,
+    "recorded_tube_undershoot": 3.909922811559663e-08,
+    "table_values_changed": false,
+    "driver_or_frozen_inputs_changed": false,
+    "new_paragraph_mathematical_review": "passed"
+  },
+  "new_control_suite_results_added": false,
+  "new_periodic_continuation_executed": false,
+  "new_physical_experiment_or_calibration": false,
+  "physical_gate0_complete": false,
+  "isolated_nonlinear_self_source_existence_proved": false,
+  "remaining_requirements": [
+    "independent xi channel",
+    "complete source reduction R_m0[Xi]",
+    "reference measure r0 and background/excess formulation",
+    "physical scale registration",
+    "external-field background fixing A_e and matched metric",
+    "isolated coupled existence"
+  ],
+  "unchanged_artifacts": [
+    {
+      "file": "tcgs_v10_10_duality_morphology_and_torus_em.py",
+      "sha256": "c3a79052b68866e7d32fae52e402d637147333a4a8601bbeb51f54e4cf249a61",
+      "bytes": 23101
+    },
+    {
+      "file": "tcgs_v10_10_duality_morphology_results.json",
+      "sha256": "3e919eb2a0a8ec31e5a61183b173828dfa76f246edc4824dd17eb75e0d8728c2",
+      "bytes": 26834
+    },
+    {
+      "file": "tcgs_v10_10_duality_morphology_protocol.json",
+      "sha256": "e9be3c4b4131bc04d0386091828bb34916c57b8b89dac742ae49278fd309f187",
+      "bytes": 2711
+    },
+    {
+      "file": "tcgs_v10_10_duality_morphology_frozen_inputs.npz",
+      "sha256": "3fc43eadc10e19707debb50c17bb09e7cc21cc615ec7e55751036edcba00f9f1",
+      "bytes": 628737
+    },
+    {
+      "file": "tcgs_v10_10_duality_morphology_and_torus_em.pdf",
+      "sha256": "9dec6c0d94fe6bfb8d62ad14562eb00efd38be701e7efe0078c6f7f08b6d755e",
+      "bytes": 49742
+    },
+    {
+      "file": "tcgs_v10_10_duality_morphology_and_torus_em.png",
+      "sha256": "2fdf7663e63cd0b1db25302863fe2a2e9b6735b8dfc66c8ba4f6fda28b57f534",
+      "bytes": 224374
+    },
+    {
+      "file": "v10_10_independent_verification.py",
+      "sha256": "0ab731d63fc855898274852f1227376bd3f6533222801768d0dd0b8eb1221fd5",
+      "bytes": 3999
+    },
+    {
+      "file": "verification/v10_10_controls/v10_10_independent_verification.json",
+      "sha256": "fc4003c9bf351b8ed22ebad870b901f7aa25a8ec866e86432b963883fbfc3d8f",
+      "bytes": 1282
+    },
+    {
+      "file": "verification/v10_10_controls/v10_10_submitted_reproduction_comparison.json",
+      "sha256": "96ff5f861aae77a313e8296b6b53e98b1c578ab4d281d6c9676eeff741a6227b",
+      "bytes": 5222
+    },
+    {
+      "file": "duality_morphology_registration_v10_10.json",
+      "sha256": "f5000caff53383f37b5588a62b1bf16130f5163c9ab56dd183ece631c29b4bc2",
+      "bytes": 33824
+    },
+    {
+      "file": "stable_mathematical_record_v10_9.json",
+      "sha256": "5a89d7457c1a94d66b233d0e0f766fb1bba5953717c063a08e10a28972833316",
+      "bytes": 27625
+    },
+    {
+      "file": "GATE0_HANDOFF_V10_9.md",
+      "sha256": "504e8c8a88de7b52282b079e4585f5455a735adb94a53feb8774523349272928",
+      "bytes": 8166
+    }
+  ],
+  "historical_source_archive": "baseline/v10_10_before_attribution_appendix/",
+  "build_and_full_preservation_record": "verification/v10_11_build/",
+  "scope_review": "V10_11_SCOPE_REVIEW.md",
+  "license": "CC BY 4.0; existing package license retained"
+}

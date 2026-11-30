@@ -1,0 +1,53 @@
+{
+  "revision": "V10.11",
+  "verified_utc": "2026-11-30T15:26:11.026716+00:00",
+  "status": "passed",
+  "document": "companion",
+  "pages": 53,
+  "references": 62,
+  "pdf_sha256": "bc022f711e9a7b2c6cb54fe9caae64bd59ac4036f4d67ab3fbf2fb6383d96094",
+  "canonical_manuscript_sha256": "3650fd2fe547a444c61ec928cf545481da62ca3edfb1ba823a96200bebb429a6",
+  "bibliography_sha256": "1f2f3c411d69c322e80cd3722266739287f730cfc45b4f908955b494d264285f",
+  "final_log_checks": {
+    "undefined_reference_warnings": 0,
+    "overfull_boxes": 0,
+    "latex_warnings": 0,
+    "biblatex_warnings": 0,
+    "biber_requested": 0,
+    "crossreference_rerun_requested": 0,
+    "latex_errors": 0
+  },
+  "preservation_passed": true,
+  "visual_review_passed": true,
+  "old_reference_numbers_preserved": 58,
+  "added_references": 4,
+  "existing_labels_checked": 92,
+  "declared_label_migrations": [
+    {
+      "label": "sec:cs-duality",
+      "old": "12.7",
+      "new": "A.1"
+    },
+    {
+      "label": "prop:cs-involution",
+      "old": "12.2",
+      "new": "A.1"
+    },
+    {
+      "label": "sec:stratified-morphology",
+      "old": "12.8",
+      "new": "A.2"
+    },
+    {
+      "label": "prop:morphology-taxonomy",
+      "old": "12.3",
+      "new": "A.2"
+    }
+  ],
+  "other_old_label_numbers_preserved": true,
+  "all_prior_numerical_assets_unchanged": true,
+  "prior_control_suite_rerun": false,
+  "original_submission_files_unchanged": 7,
+  "supplement_II_and_arithmetic_scientific_sources_and_PDFs_unchanged": true,
+  "scope": "Document/attribution/placement verification; existing finite numerical results inherited without a new suite run. Physical Gate0 and isolated existence remain open."
+}

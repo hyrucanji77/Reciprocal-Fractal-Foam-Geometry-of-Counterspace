@@ -1,0 +1,32 @@
+{
+  "revision": "V10.11",
+  "verified_utc": "2026-11-30T15:26:05.010223+00:00",
+  "status": "passed",
+  "document": "methods",
+  "pages": 116,
+  "references": 53,
+  "pdf_sha256": "f9b08ab7c59486e6d631e10b60458190d0ff905b202d699cb94c98277ff4eb92",
+  "canonical_manuscript_sha256": "c38be73e7e9c4be16a8ba47096de0283f1972dd5a606e6688ef10778687752bf",
+  "bibliography_sha256": "6bcc232e855fb9d9c3e2c6a17f7f496fa44175271b25a0e6bfc5fafb6f11442f",
+  "final_log_checks": {
+    "undefined_reference_warnings": 0,
+    "overfull_boxes": 0,
+    "latex_warnings": 0,
+    "biblatex_warnings": 0,
+    "biber_requested": 0,
+    "crossreference_rerun_requested": 0,
+    "latex_errors": 0
+  },
+  "preservation_passed": true,
+  "visual_review_passed": true,
+  "old_reference_numbers_preserved": 49,
+  "added_references": 4,
+  "existing_labels_checked": 319,
+  "declared_label_migrations": [],
+  "other_old_label_numbers_preserved": true,
+  "all_prior_numerical_assets_unchanged": true,
+  "prior_control_suite_rerun": false,
+  "original_submission_files_unchanged": 7,
+  "supplement_II_and_arithmetic_scientific_sources_and_PDFs_unchanged": true,
+  "scope": "Document/attribution/placement verification; existing finite numerical results inherited without a new suite run. Physical Gate0 and isolated existence remain open."
+}

@@ -1,0 +1,142 @@
+{
+  "reviewed_utc": "2026-11-30T15:22:08.026241+00:00",
+  "reviewer": "v1011_literature",
+  "scope": "Attribution, reciprocal normalization, dimensional qualification and main-body bridge; no new numerical execution.",
+  "source_files": [
+    {
+      "path": "/workspace/scratch/3049b1226f48/papers_v10_11/companion/v10_10_core_companion_duality_morphology.tex",
+      "sha256": "4455e10b86de4880d28e2a0838c02d5209b9326441146b19c681d1d4dac0fa77"
+    },
+    {
+      "path": "/workspace/scratch/3049b1226f48/papers_v10_11/methods/v10_10_conservative_methods_duality_morphology.tex",
+      "sha256": "d0bcefad4e1cbf2cfc9fed0c980a2bf81219b6ca2ea005220b2ad89428872a74"
+    },
+    {
+      "path": "/workspace/scratch/3049b1226f48/papers_v10_11/companion/reciprocal_fractal_foam_core_companion_FINAL_AMENDED_V9B.tex",
+      "sha256": "3650fd2fe547a444c61ec928cf545481da62ca3edfb1ba823a96200bebb429a6"
+    },
+    {
+      "path": "/workspace/scratch/3049b1226f48/papers_v10_11/methods/TCGS_conservative_discrete_source_to_readout_FINAL_AMENDED_V9B.tex",
+      "sha256": "c38be73e7e9c4be16a8ba47096de0283f1972dd5a606e6688ef10778687752bf"
+    }
+  ],
+  "status": "passed",
+  "blocking_findings": [],
+  "minor_findings": [
+    {
+      "id": "methods-spatial-dimension-domain",
+      "description": "Methods appendix should state d>2 in Tangherlini exponent, matching companion.",
+      "status": "resolved_in_final_build"
+    }
+  ],
+  "passed_checks": [
+    "Known correspondence is attributed to Carr preprint/published chapter and Frontiers review.",
+    "No new-duality, new-physical-law or action-symmetry novelty claim is made.",
+    "Exact factor-two normalization is algebraically correct for the declared functions.",
+    "Companion d>2 Tangherlini model is explicitly conditional on Lorentzian Einstein gravity and the ordinary inverse-mass Compton law.",
+    "Lake\u2013Carr modified effective localization caveat is included.",
+    "No automatic 4+1 Lorentzian source/horizon model is assigned from source dimension.",
+    "Methods14.10 remains concise and states unchanged joint Gate0 and isolated-existence scope.",
+    "Heat-minimum paragraph correctly distinguishes exact semigroup strict inequality from sampled spectral diagnostics.",
+    "Four canonical references remain the appropriate source set without a duplicate 2023-versus-2022 Carr work.",
+    "Final methods text states d>2, resolving the only minor precision suggestion."
+  ],
+  "visual_review_status": "passed",
+  "visual_review": {
+    "first_build_companion_pages": [
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      53,
+      54
+    ],
+    "first_build_methods_pages": [
+      70,
+      111,
+      112,
+      113,
+      116
+    ],
+    "final_build_companion_pages": [
+      38,
+      49,
+      53
+    ],
+    "final_build_methods_pages": [
+      112
+    ],
+    "comparison": {
+      "methods": {
+        "first_pages": 116,
+        "final_pages": 116,
+        "changed_page_pixels": [
+          112
+        ]
+      },
+      "companion": {
+        "first_pages": 54,
+        "final_pages": 53,
+        "changed_page_pixels": [
+          49,
+          50,
+          51,
+          52,
+          53
+        ],
+        "first_build_pages_removed": [
+          54
+        ],
+        "main_bridge_page": 38
+      }
+    },
+    "render_scale": 1.4,
+    "all_pages_pixel_comparison_scale": 1.0,
+    "findings": [
+      "No clipped equations, tables, figure panels, citations, or text in reviewed material.",
+      "Companion Table 6, Figure 7, and detailed appendix appear before the bibliography.",
+      "Methods Section 14.10 points to Appendix F and companion Appendix A and retains Gate-0 and isolated-existence qualifications.",
+      "Bibliography entries carry the verified titles, authors, publication years and DOIs.",
+      "Removal of the newly added companion clearpage allows references to begin on p. 49 and end on p. 53 without an orphan final reference page."
+    ]
+  },
+  "final_pdfs": [
+    {
+      "kind": "methods",
+      "path": "/workspace/scratch/3049b1226f48/tmp/v1011_build_methods_final/main.pdf",
+      "sha256": "f9b08ab7c59486e6d631e10b60458190d0ff905b202d699cb94c98277ff4eb92",
+      "pages": 116,
+      "references_start_page": 113,
+      "figure_caption_pages": [
+        9,
+        13,
+        19,
+        22,
+        34,
+        42,
+        57
+      ],
+      "all_figure_captions_precede_references": true,
+      "undefined_reference_or_citation_warnings": false
+    },
+    {
+      "kind": "companion",
+      "path": "/workspace/scratch/3049b1226f48/tmp/v1011_build_companion_final/main.pdf",
+      "sha256": "bc022f711e9a7b2c6cb54fe9caae64bd59ac4036f4d67ab3fbf2fb6383d96094",
+      "pages": 53,
+      "references_start_page": 49,
+      "figure_caption_pages": [
+        10,
+        16,
+        17,
+        25,
+        28,
+        48
+      ],
+      "all_figure_captions_precede_references": true,
+      "undefined_reference_or_citation_warnings": false
+    }
+  ]
+}

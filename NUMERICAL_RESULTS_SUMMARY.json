@@ -42534,5 +42534,617 @@
       "new_physical_experiment_or_observational_fit": false,
       "arithmetic_execution_added": false
     }
+  },
+  "current_release": "V10.11",
+  "current_version": "10.0.11-predeposit",
+  "current_revision_date": "2026-11-30",
+  "legacy_top_level_metadata_scope": "Existing release/version/scope fields and all previous result blocks are retained as historical records. Current V10.10 execution and interpretation are specified by current_* fields and the v10_10 block.",
+  "v10_10": {
+    "registration": "duality_morphology_registration_v10_10.json",
+    "program": "tcgs_v10_10_duality_morphology_and_torus_em.py",
+    "results": {
+      "version": "V10.10 amended controls",
+      "run_completed_utc": "2026-11-30T14:00:37.857276+00:00",
+      "executed_driver_sha256": "c3a79052b68866e7d32fae52e402d637147333a4a8601bbeb51f54e4cf249a61",
+      "protocol_sha256": "e9be3c4b4131bc04d0386091828bb34916c57b8b89dac742ae49278fd309f187",
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+        "numpy": "2.3.5",
+        "matplotlib": "3.10.8",
+        "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+        "float_dtype": "float64"
+      },
+      "runtime_sha256": "9b4a6934b1cbc832b5cc0b45ed4bbb4c15029dd948f75fe4e3cfb3e08e8375a2",
+      "compton_schwarzschild_duality": {
+        "m_star_kg": 1.5389714820716337e-08,
+        "r_star_m": 2.2857297750934068e-35,
+        "l_P_m": 1.61625502392855e-35,
+        "test_masses_kg": [
+          9.1093837015e-31,
+          1.67262192369e-27,
+          1.5389714820716337e-08,
+          1.0,
+          1.98847e+30,
+          1e+41
+        ],
+        "constants_as_entered": {
+          "hbar_J_s": 1.054571817e-34,
+          "c_m_s": 299792458.0,
+          "G_m3_kg_s2": 6.6743e-11
+        },
+        "product_identity_rel_err": 2.220446049250313e-16,
+        "involution_rel_err": 0.0,
+        "exchange_rS_to_lambdaC_rel_err": 2.220446049250313e-16,
+        "exchange_lambdaC_to_rS_rel_err": 3.3306690738754696e-16,
+        "fixed_point_rel_err": 2.220446049250313e-16,
+        "log_convex_wedge_err": 2.220446049250313e-16,
+        "scope": "Algebra of the stated formulas. The wedge additionally assumes r >= max(r_S, reduced_Compton); no common constitutive origin or action symmetry is inferred.",
+        "convex_conjugate": "The convex indicator of [-1,1] is 0 inside and +infinity outside; proved analytically, not established by sampling."
+      },
+      "toroidal_S1_em_cochain_verification": {
+        "d2_F_bianchi_max_err": 1.1102230246251565e-16,
+        "gauge_invariance_max_err": 1.8388068845354155e-15,
+        "toroidal_core_holonomy": 7.5398223686092205,
+        "core_circle_line_integral": 7.5398223686092205,
+        "expected_2pi_R0": 7.5398223686155035,
+        "holonomy_rel_err": 8.333053265434414e-13,
+        "max_B_magnitude": 4.902385202326444,
+        "B_magnitude_convention": "Uniform face densities averaged to the same cell centers; differs from the uncollocated submitted diagnostic.",
+        "exact_sector_two_torus_periods": {
+          "xy": {
+            "minimum": -4.007085868630231e-15,
+            "maximum": 1.3080822978072358e-15,
+            "max_absolute": 4.007085868630231e-15
+          },
+          "yz": {
+            "minimum": -2.220446049250313e-16,
+            "maximum": 2.220446049250313e-16,
+            "max_absolute": 2.220446049250313e-16
+          },
+          "zx": {
+            "minimum": -6.453171330633722e-16,
+            "maximum": 2.671474153004283e-16,
+            "max_absolute": 6.453171330633722e-16
+          }
+        },
+        "d1_transpose_F_max_abs": 0.10259736237814528,
+        "d1_transpose_F_relative_l2": 0.4578285223177399,
+        "uniform_hodge_codifferential_max_abs": 2.8301166665167496,
+        "codifferential_convention": "Edge cochain delta F = (star_1)^(-1) d1^T star_2 F = h^(-2) d1^T F for the uniform Euclidean cubical Hodge; no source-free 2-form coclosure solve is performed. This residual is not the codifferential of b=star F or an interface residual. Compatible dual coclosure associated with d2 F=0 is algebraic; no separately registered interface restriction, junction or constitutive field solve is performed.",
+        "legacy_holonomy_key_scope": "Ordinary unquantized A line integral around a contractible circle in unpunctured T^3; not a linked-meridian test and not a nonzero H^2 class.",
+        "separate_constant_harmonic_T3_control": {
+          "definition": "F_xy=1/N^2; F_yz=F_zx=0 on the full periodic cubical T^3",
+          "d2_max_abs": 0.0,
+          "d1_transpose_max_abs": 0.0,
+          "periods": {
+            "xy": {
+              "minimum": 1.0000000000000218,
+              "maximum": 1.0000000000000218,
+              "max_absolute": 1.0000000000000218
+            },
+            "yz": {
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "max_absolute": 0.0
+            },
+            "zx": {
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "max_absolute": 0.0
+            }
+          },
+          "scope": "Nonzero coordinate-two-torus period contrasts with the exact sector. This is not a discretization of S^4 minus S^1 and is not coupled to the scalar readout."
+        },
+        "weighted_coclosure_or_interface_solved": false,
+        "nontrivial_S4_minus_S1_sector_solved": false,
+        "scalar_and_cochain_problems_coupled": false
+      },
+      "unified_3d_morphology_preflight_N33": {
+        "isolated_bubble_4d_cylinder": {
+          "min_psi": 0.018315638888734182,
+          "max_psi": 0.4891649328231378,
+          "min_hessian_eig": 0.6241071752726858,
+          "mass_err": 3.121281011431165e-12,
+          "raw_mean_rho": 1.0000000000031213,
+          "min_rho": 0.24670114055788267,
+          "max_rho": 1.1154551333739922,
+          "sampled_input_oscillation": 2.0,
+          "heat_minimum_below_sampled_initial_minimum": 0.0,
+          "chain_rule_hessian_relative_frobenius_error": 3.1504513863422803e-06,
+          "chain_rule_hessian_max_absolute_error": 4.351075914932334e-05,
+          "independent_determinant_max_absolute_error": 6.661338147750939e-16
+        },
+        "toroidal_donut_S1": {
+          "min_psi": 0.01831560446928693,
+          "max_psi": 0.44851193187109867,
+          "min_hessian_eig": 0.4672334374099196,
+          "mass_err": 4.073485326827608e-09,
+          "raw_mean_rho": 1.0000000040734853,
+          "min_rho": 0.21802448369783764,
+          "max_rho": 2.1683287034215466,
+          "sampled_input_oscillation": 2.0,
+          "heat_minimum_below_sampled_initial_minimum": 3.441944724721924e-08,
+          "chain_rule_hessian_relative_frobenius_error": 0.00019095867663250493,
+          "chain_rule_hessian_max_absolute_error": 0.001539151220473961,
+          "independent_determinant_max_absolute_error": 6.661338147750939e-16
+        },
+        "thin_filament_line": {
+          "min_psi": 0.018315599789506063,
+          "max_psi": 0.4780611643814185,
+          "min_hessian_eig": 0.45577151520878484,
+          "mass_err": 0.0,
+          "raw_mean_rho": 1.0,
+          "min_rho": 0.2118019113681963,
+          "max_rho": 1.3504742161479653,
+          "sampled_input_oscillation": 2.0,
+          "heat_minimum_below_sampled_initial_minimum": 3.909922811559663e-08,
+          "chain_rule_hessian_relative_frobenius_error": 0.00023586248658022228,
+          "chain_rule_hessian_max_absolute_error": 0.0017793515989989184,
+          "independent_determinant_max_absolute_error": 4.440892098500626e-16
+        },
+        "multiscale_foam_3d": {
+          "min_psi": 0.04412713503175194,
+          "max_psi": 0.5115685000264193,
+          "min_hessian_eig": 0.543816853935848,
+          "mass_err": 1.1880776251693703e-07,
+          "raw_mean_rho": 1.0000001188077625,
+          "min_rho": 0.31601395199747484,
+          "max_rho": 2.412529386144368,
+          "sampled_input_oscillation": 2.0,
+          "heat_minimum_below_sampled_initial_minimum": 0.0,
+          "chain_rule_hessian_relative_frobenius_error": 0.0005245172476237139,
+          "chain_rule_hessian_max_absolute_error": 0.006895336859078838,
+          "independent_determinant_max_absolute_error": 8.881784197001252e-16
+        },
+        "mixed_singular_domain": {
+          "min_psi": 0.03795872954331974,
+          "max_psi": 0.6047666364243908,
+          "min_hessian_eig": 0.5349005886481978,
+          "mass_err": 7.121823153433127e-08,
+          "raw_mean_rho": 1.0000000712182315,
+          "min_rho": 0.31641635095022413,
+          "max_rho": 2.2926218497020874,
+          "sampled_input_oscillation": 1.9999999999999996,
+          "heat_minimum_below_sampled_initial_minimum": 0.0,
+          "chain_rule_hessian_relative_frobenius_error": 0.00039148453587422845,
+          "chain_rule_hessian_max_absolute_error": 0.004937227512972209,
+          "independent_determinant_max_absolute_error": 8.881784197001252e-16
+        }
+      },
+      "legacy_fixture_key_meanings": {
+        "isolated_bubble_4d_cylinder": "Localized Gaussian input",
+        "toroidal_donut_S1": "Ring-shaped input",
+        "thin_filament_line": "Transverse Gaussian input (z-invariant)",
+        "multiscale_foam_3d": "Band-limited multiscale input",
+        "mixed_singular_domain": "Mixed prescribed input"
+      },
+      "registered_fixture_samples": {
+        "isolated_bubble_4d_cylinder": {
+          "label": "Localized Gaussian input",
+          "raw_sample_mean": 0.010563753212569795,
+          "raw_sample_oscillation": 0.9560543806400651,
+          "normalization_multiplier": 2.0919312128051,
+          "normalized_samples_sha256_f64le": "884f4d9e9645bf209a9c8a16ac40e088e76196905e6e56882af840028c302104",
+          "raw_samples_sha256_f64le": "f7692478fc29a71dc0ef5370737dac4f91ab651023d4b746abf1bc1198fb68c1"
+        },
+        "toroidal_donut_S1": {
+          "label": "Ring-shaped input",
+          "raw_sample_mean": 0.02758034667518047,
+          "raw_sample_oscillation": 0.9686468420832335,
+          "normalization_multiplier": 2.064735993665837,
+          "normalized_samples_sha256_f64le": "ae0a52cbeb6ffe4aa8dbb46e46715220033d6471b21c670788433404c74c4f2a",
+          "raw_samples_sha256_f64le": "e4b4682db4a10c4ec4ff2035f81840b3488cbeac84eff633b3c2e65c0f754778"
+        },
+        "thin_filament_line": {
+          "label": "Transverse Gaussian input (z-invariant)",
+          "raw_sample_mean": 0.02298197378246967,
+          "raw_sample_oscillation": 0.9391658968965523,
+          "normalization_multiplier": 2.1295492166069323,
+          "normalized_samples_sha256_f64le": "20705524b8755bc377f59daa1ad79b567cff5a5b879cbccf2df147eb55e410be",
+          "raw_samples_sha256_f64le": "6074af278f51310b73058fa6c6bc2279767cbbebf326cbdb979557adf1a5b6d4"
+        },
+        "multiscale_foam_3d": {
+          "label": "Band-limited multiscale input",
+          "raw_sample_mean": 0.0,
+          "raw_sample_oscillation": 7.3350333447505776,
+          "normalization_multiplier": 0.27266406381524205,
+          "normalized_samples_sha256_f64le": "575ee8e65530e610110670ab2a289cfeb767367aff1767aeb020a6890cbaba49",
+          "raw_samples_sha256_f64le": "3da3b239441a38e06e9345c28af769a415c73ddef970bd6dd81ae3dbaa03665c"
+        },
+        "mixed_singular_domain": {
+          "label": "Mixed prescribed input",
+          "raw_sample_mean": 0.03920842267521311,
+          "raw_sample_oscillation": 2.0478251696543133,
+          "normalization_multiplier": 0.9766458727224324,
+          "normalized_samples_sha256_f64le": "0513d46725f51fbd78bb76eb38c99365fce1102485c577ae7fae0280af326cb1",
+          "raw_samples_sha256_f64le": "2323c6d08050c85bf657e77fd5464a0b30a0b6777a85a22167ca8f4d62a67914"
+        }
+      },
+      "frozen_input_file": {
+        "file": "tcgs_v10_10_duality_morphology_frozen_inputs.npz",
+        "sha256": "3fc43eadc10e19707debb50c17bb09e7cc21cc615ec7e55751036edcba00f9f1"
+      },
+      "same_source_refinement": {
+        "grids": [
+          33,
+          65,
+          97
+        ],
+        "metrics": {
+          "33": {
+            "isolated_bubble_4d_cylinder": {
+              "min_psi": 0.018315638888734182,
+              "max_psi": 0.4891649328231378,
+              "min_hessian_eig": 0.6241071752726858,
+              "mass_err": 3.121281011431165e-12,
+              "raw_mean_rho": 1.0000000000031213,
+              "min_rho": 0.24670114055788267,
+              "max_rho": 1.1154551333739922,
+              "sampled_input_oscillation": 2.0,
+              "heat_minimum_below_sampled_initial_minimum": 0.0,
+              "chain_rule_hessian_relative_frobenius_error": 3.1504513863422803e-06,
+              "chain_rule_hessian_max_absolute_error": 4.351075914932334e-05,
+              "independent_determinant_max_absolute_error": 6.661338147750939e-16
+            },
+            "toroidal_donut_S1": {
+              "min_psi": 0.01831560446928693,
+              "max_psi": 0.44851193187109867,
+              "min_hessian_eig": 0.4672334374099196,
+              "mass_err": 4.073485326827608e-09,
+              "raw_mean_rho": 1.0000000040734853,
+              "min_rho": 0.21802448369783764,
+              "max_rho": 2.1683287034215466,
+              "sampled_input_oscillation": 2.0,
+              "heat_minimum_below_sampled_initial_minimum": 3.441944724721924e-08,
+              "chain_rule_hessian_relative_frobenius_error": 0.00019095867663250493,
+              "chain_rule_hessian_max_absolute_error": 0.001539151220473961,
+              "independent_determinant_max_absolute_error": 6.661338147750939e-16
+            },
+            "thin_filament_line": {
+              "min_psi": 0.018315599789506063,
+              "max_psi": 0.4780611643814185,
+              "min_hessian_eig": 0.45577151520878484,
+              "mass_err": 0.0,
+              "raw_mean_rho": 1.0,
+              "min_rho": 0.2118019113681963,
+              "max_rho": 1.3504742161479653,
+              "sampled_input_oscillation": 2.0,
+              "heat_minimum_below_sampled_initial_minimum": 3.909922811559663e-08,
+              "chain_rule_hessian_relative_frobenius_error": 0.00023586248658022228,
+              "chain_rule_hessian_max_absolute_error": 0.0017793515989989184,
+              "independent_determinant_max_absolute_error": 4.440892098500626e-16
+            },
+            "multiscale_foam_3d": {
+              "min_psi": 0.04412713503175194,
+              "max_psi": 0.5115685000264193,
+              "min_hessian_eig": 0.543816853935848,
+              "mass_err": 1.1880776251693703e-07,
+              "raw_mean_rho": 1.0000001188077625,
+              "min_rho": 0.31601395199747484,
+              "max_rho": 2.412529386144368,
+              "sampled_input_oscillation": 2.0,
+              "heat_minimum_below_sampled_initial_minimum": 0.0,
+              "chain_rule_hessian_relative_frobenius_error": 0.0005245172476237139,
+              "chain_rule_hessian_max_absolute_error": 0.006895336859078838,
+              "independent_determinant_max_absolute_error": 8.881784197001252e-16
+            },
+            "mixed_singular_domain": {
+              "min_psi": 0.03795872954331974,
+              "max_psi": 0.6047666364243908,
+              "min_hessian_eig": 0.5349005886481978,
+              "mass_err": 7.121823153433127e-08,
+              "raw_mean_rho": 1.0000000712182315,
+              "min_rho": 0.31641635095022413,
+              "max_rho": 2.2926218497020874,
+              "sampled_input_oscillation": 1.9999999999999996,
+              "heat_minimum_below_sampled_initial_minimum": 0.0,
+              "chain_rule_hessian_relative_frobenius_error": 0.00039148453587422845,
+              "chain_rule_hessian_max_absolute_error": 0.004937227512972209,
+              "independent_determinant_max_absolute_error": 8.881784197001252e-16
+            }
+          },
+          "65": {
+            "isolated_bubble_4d_cylinder": {
+              "min_psi": 0.015991813463143986,
+              "max_psi": 0.45510313561013727,
+              "min_hessian_eig": 0.6207076818890483,
+              "mass_err": 0.0,
+              "raw_mean_rho": 1.0,
+              "min_rho": 0.24004941390852272,
+              "max_rho": 1.1154840091009077,
+              "sampled_input_oscillation": 2.0678391731188803,
+              "heat_minimum_below_sampled_initial_minimum": 1.0408340855860843e-17,
+              "chain_rule_hessian_relative_frobenius_error": 7.999659847461763e-11,
+              "chain_rule_hessian_max_absolute_error": 1.3948251754991592e-09,
+              "independent_determinant_max_absolute_error": 6.661338147750939e-16
+            },
+            "toroidal_donut_S1": {
+              "min_psi": 0.016645010119116357,
+              "max_psi": 0.42110171234175225,
+              "min_hessian_eig": 0.46185456560129895,
+              "mass_err": 3.1086244689504383e-15,
+              "raw_mean_rho": 1.000000000000003,
+              "min_rho": 0.21461267835115377,
+              "max_rho": 2.218048029725287,
+              "sampled_input_oscillation": 2.0478224006031507,
+              "heat_minimum_below_sampled_initial_minimum": 0.0,
+              "chain_rule_hessian_relative_frobenius_error": 1.2681697380122405e-07,
+              "chain_rule_hessian_max_absolute_error": 1.2651354877810106e-06,
+              "independent_determinant_max_absolute_error": 8.881784197001252e-16
+            },
+            "thin_filament_line": {
+              "min_psi": 0.015134898109414303,
+              "max_psi": 0.4200537496117984,
+              "min_hessian_eig": 0.4522071552078629,
+              "mass_err": 0.0,
+              "raw_mean_rho": 1.0,
+              "min_rho": 0.20549694597307944,
+              "max_rho": 1.3538936957276841,
+              "sampled_input_oscillation": 2.095376034484772,
+              "heat_minimum_below_sampled_initial_minimum": 0.0,
+              "chain_rule_hessian_relative_frobenius_error": 1.8770179933299304e-07,
+              "chain_rule_hessian_max_absolute_error": 1.965775731228858e-06,
+              "independent_determinant_max_absolute_error": 4.440892098500626e-16
+            },
+            "multiscale_foam_3d": {
+              "min_psi": 0.040592331088774185,
+              "max_psi": 0.48858052200040875,
+              "min_hessian_eig": 0.5396688501681762,
+              "mass_err": 8.104628079763643e-13,
+              "raw_mean_rho": 1.0000000000008105,
+              "min_rho": 0.3171569251340177,
+              "max_rho": 2.4644506515552007,
+              "sampled_input_oscillation": 2.076031920193743,
+              "heat_minimum_below_sampled_initial_minimum": 0.0,
+              "chain_rule_hessian_relative_frobenius_error": 9.058943848231715e-07,
+              "chain_rule_hessian_max_absolute_error": 3.088968614894938e-05,
+              "independent_determinant_max_absolute_error": 8.881784197001252e-16
+            },
+            "mixed_singular_domain": {
+              "min_psi": 0.03713330699904717,
+              "max_psi": 0.5974042663510185,
+              "min_hessian_eig": 0.5324824745203637,
+              "mass_err": 2.078337502098293e-13,
+              "raw_mean_rho": 1.0000000000002078,
+              "min_rho": 0.31153550004171415,
+              "max_rho": 2.3838912471876554,
+              "sampled_input_oscillation": 2.0327233290414872,
+              "heat_minimum_below_sampled_initial_minimum": 0.0,
+              "chain_rule_hessian_relative_frobenius_error": 4.66427222746492e-07,
+              "chain_rule_hessian_max_absolute_error": 1.5302068653522127e-05,
+              "independent_determinant_max_absolute_error": 8.881784197001252e-16
+            }
+          },
+          "97": {
+            "isolated_bubble_4d_cylinder": {
+              "min_psi": 0.01557393077990809,
+              "max_psi": 0.44865764732675484,
+              "min_hessian_eig": 0.6200619192319021,
+              "mass_err": 0.0,
+              "raw_mean_rho": 1.0,
+              "min_rho": 0.23880355836497993,
+              "max_rho": 1.1154862131605174,
+              "sampled_input_oscillation": 2.081078433215126,
+              "heat_minimum_below_sampled_initial_minimum": 2.2551405187698492e-17,
+              "chain_rule_hessian_relative_frobenius_error": 3.285636910526781e-14,
+              "chain_rule_hessian_max_absolute_error": 3.816946758661288e-13,
+              "independent_determinant_max_absolute_error": 6.661338147750939e-16
+            },
+            "toroidal_donut_S1": {
+              "min_psi": 0.016334053263464234,
+              "max_psi": 0.41565689659995375,
+              "min_hessian_eig": 0.46090469083779245,
+              "mass_err": 0.0,
+              "raw_mean_rho": 1.0,
+              "min_rho": 0.21401635852203252,
+              "max_rho": 2.226210920172058,
+              "sampled_input_oscillation": 2.0572515971208882,
+              "heat_minimum_below_sampled_initial_minimum": 0.0,
+              "chain_rule_hessian_relative_frobenius_error": 8.168014598304608e-11,
+              "chain_rule_hessian_max_absolute_error": 7.799113577178218e-10,
+              "independent_determinant_max_absolute_error": 8.881784197001252e-16
+            },
+            "thin_filament_line": {
+              "min_psi": 0.01457756615615967,
+              "max_psi": 0.4093704073475102,
+              "min_hessian_eig": 0.45159669511146194,
+              "mass_err": 0.0,
+              "raw_mean_rho": 1.0,
+              "min_rho": 0.20438822337972418,
+              "max_rho": 1.3538592261791822,
+              "sampled_input_oscillation": 2.1141357484777057,
+              "heat_minimum_below_sampled_initial_minimum": 0.0,
+              "chain_rule_hessian_relative_frobenius_error": 1.3361232147597643e-10,
+              "chain_rule_hessian_max_absolute_error": 1.2249578712486553e-09,
+              "independent_determinant_max_absolute_error": 4.440892098500626e-16
+            },
+            "multiscale_foam_3d": {
+              "min_psi": 0.04039667658434221,
+              "max_psi": 0.48865563046422456,
+              "min_hessian_eig": 0.5387108219385972,
+              "mass_err": 0.0,
+              "raw_mean_rho": 1.0,
+              "min_rho": 0.3138671499131801,
+              "max_rho": 2.5207411203310133,
+              "sampled_input_oscillation": 2.084201210915061,
+              "heat_minimum_below_sampled_initial_minimum": 0.0,
+              "chain_rule_hessian_relative_frobenius_error": 2.347416044067571e-09,
+              "chain_rule_hessian_max_absolute_error": 1.2059641579797997e-07,
+              "independent_determinant_max_absolute_error": 8.881784197001252e-16
+            },
+            "mixed_singular_domain": {
+              "min_psi": 0.03700072676870771,
+              "max_psi": 0.6010997617772436,
+              "min_hessian_eig": 0.5319634271421615,
+              "mass_err": 0.0,
+              "raw_mean_rho": 1.0,
+              "min_rho": 0.3110405573772869,
+              "max_rho": 2.4076699688970398,
+              "sampled_input_oscillation": 2.0343201041130055,
+              "heat_minimum_below_sampled_initial_minimum": 0.0,
+              "chain_rule_hessian_relative_frobenius_error": 8.674512219647148e-10,
+              "chain_rule_hessian_max_absolute_error": 4.322248786658989e-08,
+              "independent_determinant_max_absolute_error": 1.3322676295501878e-15
+            }
+          }
+        },
+        "successive_density_differences": {
+          "isolated_bubble_4d_cylinder": [
+            {
+              "from_grid": 33,
+              "to_grid": 65,
+              "comparison_grid": 33,
+              "relative_l2_difference_at_base_points": 1.3296603280284627e-06,
+              "max_absolute_difference_at_base_points": 1.9034527459993456e-05
+            },
+            {
+              "from_grid": 65,
+              "to_grid": 97,
+              "comparison_grid": 33,
+              "relative_l2_difference_at_base_points": 1.1564237313558045e-09,
+              "max_absolute_difference_at_base_points": 4.1080529006309874e-08
+            }
+          ],
+          "toroidal_donut_S1": [
+            {
+              "from_grid": 33,
+              "to_grid": 65,
+              "comparison_grid": 33,
+              "relative_l2_difference_at_base_points": 8.85138263564785e-05,
+              "max_absolute_difference_at_base_points": 0.0006810811217359269
+            },
+            {
+              "from_grid": 65,
+              "to_grid": 97,
+              "comparison_grid": 33,
+              "relative_l2_difference_at_base_points": 1.2586057918292756e-06,
+              "max_absolute_difference_at_base_points": 1.0500786486816738e-05
+            }
+          ],
+          "thin_filament_line": [
+            {
+              "from_grid": 33,
+              "to_grid": 65,
+              "comparison_grid": 33,
+              "relative_l2_difference_at_base_points": 0.00011691291418264069,
+              "max_absolute_difference_at_base_points": 0.0007023075663050715
+            },
+            {
+              "from_grid": 65,
+              "to_grid": 97,
+              "comparison_grid": 33,
+              "relative_l2_difference_at_base_points": 2.150465607168443e-06,
+              "max_absolute_difference_at_base_points": 1.7674790272537155e-05
+            }
+          ],
+          "multiscale_foam_3d": [
+            {
+              "from_grid": 33,
+              "to_grid": 65,
+              "comparison_grid": 33,
+              "relative_l2_difference_at_base_points": 0.00027976074892975224,
+              "max_absolute_difference_at_base_points": 0.004107007479902336
+            },
+            {
+              "from_grid": 65,
+              "to_grid": 97,
+              "comparison_grid": 33,
+              "relative_l2_difference_at_base_points": 7.41272186223097e-06,
+              "max_absolute_difference_at_base_points": 0.00021627278180491594
+            }
+          ],
+          "mixed_singular_domain": [
+            {
+              "from_grid": 33,
+              "to_grid": 65,
+              "comparison_grid": 33,
+              "relative_l2_difference_at_base_points": 0.00020308188581939527,
+              "max_absolute_difference_at_base_points": 0.0026142274657150466
+            },
+            {
+              "from_grid": 65,
+              "to_grid": 97,
+              "comparison_grid": 33,
+              "relative_l2_difference_at_base_points": 3.859318406902059e-06,
+              "max_absolute_difference_at_base_points": 0.00010194624604564773
+            }
+          ]
+        },
+        "normalization_frozen_at_N33": true,
+        "random_source_regenerated": false,
+        "density_renormalized": false
+      },
+      "verification_checks": {
+        "algebra_identities": true,
+        "exact_cochain_bianchi": true,
+        "exact_cochain_gauge_invariance": true,
+        "exact_sector_periods_vanish": true,
+        "separate_T3_harmonic_closed_coclosed": true,
+        "separate_T3_harmonic_nonzero_period": true,
+        "nonzero_coclosure_recorded_as_unsolved": true,
+        "isolated_bubble_4d_cylinder_N33_sampled_positivity": true,
+        "isolated_bubble_4d_cylinder_N33_independent_determinant": true,
+        "isolated_bubble_4d_cylinder_N65_sampled_positivity": true,
+        "isolated_bubble_4d_cylinder_N65_independent_determinant": true,
+        "isolated_bubble_4d_cylinder_N97_sampled_positivity": true,
+        "isolated_bubble_4d_cylinder_N97_independent_determinant": true,
+        "isolated_bubble_4d_cylinder_finest_raw_mass": true,
+        "isolated_bubble_4d_cylinder_finest_chain_rule": true,
+        "toroidal_donut_S1_N33_sampled_positivity": true,
+        "toroidal_donut_S1_N33_independent_determinant": true,
+        "toroidal_donut_S1_N65_sampled_positivity": true,
+        "toroidal_donut_S1_N65_independent_determinant": true,
+        "toroidal_donut_S1_N97_sampled_positivity": true,
+        "toroidal_donut_S1_N97_independent_determinant": true,
+        "toroidal_donut_S1_finest_raw_mass": true,
+        "toroidal_donut_S1_finest_chain_rule": true,
+        "thin_filament_line_N33_sampled_positivity": true,
+        "thin_filament_line_N33_independent_determinant": true,
+        "thin_filament_line_N65_sampled_positivity": true,
+        "thin_filament_line_N65_independent_determinant": true,
+        "thin_filament_line_N97_sampled_positivity": true,
+        "thin_filament_line_N97_independent_determinant": true,
+        "thin_filament_line_finest_raw_mass": true,
+        "thin_filament_line_finest_chain_rule": true,
+        "multiscale_foam_3d_N33_sampled_positivity": true,
+        "multiscale_foam_3d_N33_independent_determinant": true,
+        "multiscale_foam_3d_N65_sampled_positivity": true,
+        "multiscale_foam_3d_N65_independent_determinant": true,
+        "multiscale_foam_3d_N97_sampled_positivity": true,
+        "multiscale_foam_3d_N97_independent_determinant": true,
+        "multiscale_foam_3d_finest_raw_mass": true,
+        "multiscale_foam_3d_finest_chain_rule": true,
+        "mixed_singular_domain_N33_sampled_positivity": true,
+        "mixed_singular_domain_N33_independent_determinant": true,
+        "mixed_singular_domain_N65_sampled_positivity": true,
+        "mixed_singular_domain_N65_independent_determinant": true,
+        "mixed_singular_domain_N97_sampled_positivity": true,
+        "mixed_singular_domain_N97_independent_determinant": true,
+        "mixed_singular_domain_finest_raw_mass": true,
+        "mixed_singular_domain_finest_chain_rule": true
+      },
+      "verification_checks_passed": 47,
+      "verification_checks_total": 47,
+      "complete": true,
+      "complete_scope": "Completion of these finite numerical controls only; no physical Gate-0, topology classification, coupled electromagnetic solve, or isolated existence closure.",
+      "strict_continuum_convexity_inferred_from_samples": false,
+      "physical_execution_ready": false,
+      "output_topology_measured": false
+    },
+    "independent_verification": "verification/v10_10_controls/v10_10_independent_verification.json",
+    "prior_numerical_programs_and_results_byte_identical": true,
+    "physical_execution_ready": false,
+    "morphological_classification_established": false,
+    "isolated_existence_established": false
+  },
+  "v10_11": {
+    "scope": "Attribution, dimension/heat-bound clarification and relocation. No scientific control-suite rerun or new fixture. Read-only arithmetic verification of stored values and the existing spectral-collocation kernel only.",
+    "all_v10_10_control_assets_unchanged": true,
+    "v10_10_checks_inherited": 47,
+    "v10_10_checks_rerun": false,
+    "new_physical_calculation": false,
+    "source_data_modified": false,
+    "scope_record": "appendix_scope_registration_v10_11.json",
+    "heat_minimum_verification": "verification/v10_11_review/heat_minimum_review.json"
   }
 }

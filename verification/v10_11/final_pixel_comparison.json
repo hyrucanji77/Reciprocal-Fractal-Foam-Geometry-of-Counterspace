@@ -1,0 +1,24 @@
+{
+  "methods": {
+    "first_pages": 116,
+    "final_pages": 116,
+    "changed_page_pixels": [
+      112
+    ]
+  },
+  "companion": {
+    "first_pages": 54,
+    "final_pages": 53,
+    "changed_page_pixels": [
+      49,
+      50,
+      51,
+      52,
+      53
+    ],
+    "first_build_pages_removed": [
+      54
+    ],
+    "main_bridge_page": 38
+  }
+}

@@ -2,7 +2,7 @@
   "title": "Reciprocal Fractal-Foam Geometry of Counterspace: Core Geometry, Conservative Discretization, Domain-Merger Benchmark, and Falsification Guide — Convex-Hull and Hopf–Cole Shadow Readouts",
   "upload_type": "publication",
   "publication_type": "preprint",
-  "description": "A conditional scalar readout within TCGS-SEQUENTION combines Hopf-Cole strict convexity, reference-mass conservation, power diagrams, exact scalar comparisons, density transport and sharp-first limits. The main companion retains its geometric interpretation and existing arithmetic supplement. V10.9 freezes the established mathematical record after adding a short qualification of coupled existence and the sharp limit. The exact nonlinear compatibility condition remains (M-M0) A_e = (4*pi*G*bar_rho*Lambda/U_star) M B. Matching the constant readout tensor B to A_e gives only the necessary scalar selector Lambda_0 = U_star/(4*pi*G*bar_rho); prescribed-source integrability does not establish an isolated self-source. About a uniform reference sigma=0, the density gain is (Lambda/Lambda_0) exp(-nu*Lambda*|k_Y|^2). At the necessary selector and positive nu, its L2 threshold is continuous and the fixed-point derivative has nonclosed range; the usual finite-mode bifurcation and bounded-inverse implicit-function arguments do not apply, without excluding all small-amplitude nonlinear branches. The linear sharp limit is strong but not operator-norm convergence. The nonlinear heat-log remainder remains in a sharp-limit balance, and no independence of the complete model from delta or nu is asserted. Physical mass remains measured in dX with the established coordinate-density factor. Earlier Euclidean and periodic results and all numerical records remain unchanged; no new runs are added. The mathematical freeze and Gate-0 handoff do not complete physical registration or establish isolated existence. The metric candidate is retrospectively motivated, and no physical inputs or empirical calibration are assigned.",
+  "description": "V10.11 is a surgical attribution and scope revision under TCGS–SEQUENTION Core19. The auxiliary reciprocal-scale and prescribed-morphology material is moved to companion Appendix A and methods Appendix F; methods Section 14.10 retains a short registration summary. The mass involution is explicitly attributed to the established Compton–Schwarzschild/BHUP literature, with the exact coefficients stated as a normalization convention. Its dimensional restriction is qualified by the stipulated inverse-mass Compton law and the three-spatial-dimensional carrier radius. Lake–Carr effective localization alternatives are distinguished, and the four-dimensional source is not assigned a Lorentzian 4+1 black-hole model. A short heat-minimum clarification separates the strict continuum maximum principle from sampled spectral collocation diagnostics. Existing numerical results, source inputs, Supplement II and the arithmetic supplement remain unchanged. No simulation, continuation, new physical fixture or empirical likelihood is run. Physical Gate 0 and isolated nonlinear self-source existence remain open.",
   "creators": [
     {
       "name": "Arellano-Peña, Henry",
@@ -59,10 +59,20 @@
     "prescribed-source integrability",
     "stable mathematical record",
     "continuous-spectrum threshold",
-    "physical Gate-0 handoff"
+    "physical Gate-0 handoff",
+    "reciprocal mass involution",
+    "conditional mass-radius comparison",
+    "prescribed scalar templates",
+    "fixed-source refinement",
+    "exact cochain periods",
+    "stratum intersection dimension",
+    "Compton-Schwarzschild correspondence",
+    "carrier dimensionality",
+    "appendix scope",
+    "strict heat minimum"
   ],
-  "version": "10.0.9-predeposit",
-  "publication_date": "2026-11-29",
+  "version": "10.0.11-predeposit",
+  "publication_date": "2026-11-30",
   "related_identifiers": [
     {
       "identifier": "https://doi.org/10.1093/pnasnexus/pgag079",

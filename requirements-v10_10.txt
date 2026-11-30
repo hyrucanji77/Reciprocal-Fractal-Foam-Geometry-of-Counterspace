@@ -1,0 +1,4 @@
+# Retain the existing pinned numerical environment; add the exact-matrix checker.
+-r requirements.txt
+sympy==1.14.0
+mpmath==1.3.0

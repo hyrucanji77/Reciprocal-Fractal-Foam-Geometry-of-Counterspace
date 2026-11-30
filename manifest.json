@@ -1,10 +1,10 @@
 {
   "repository": "https://github.com/hyrucanji77/Reciprocal-Fractal-Foam-Geometry-of-Counterspace",
-  "version": "10.0.9-predeposit",
-  "manuscript_revision": "V10.9 stable mathematical freeze, 29 November 2026",
+  "version": "10.0.11-predeposit",
+  "manuscript_revision": "V10.11 attribution, dimensional scope and appendix placement, 30 November 2026",
   "publication_update_date": "2026-11-30",
-  "previous_repository_commit": "16e1887a8c968c9e19d67d80616bb8960bbbd533",
-  "numerical_record_scope": "Cumulative V10.5 triangular-lattice continuation and V10.7–V10.8 isolated-source controls are added to the repository. V10.9 itself reuses existing numerical records without execution and clarifies the remaining isolated existence problem and sharp-limit heat–log term.",
+  "previous_repository_commit": "bebbcbbafcb1fe7baabcf6d948dd14e3861c083e",
+  "numerical_record_scope": "The previously executed V10.10 prescribed morphology and cochain controls are added to the repository. V10.11 adds literature attribution, dimensional and heat-minimum qualifications and appendix placement. No numerical control suite is rerun for this repository update.",
   "new_numerical_execution_in_V10_9": false,
   "numerical_controls_rerun_for_repository_push": false,
   "mathematical_record_frozen_for_this_release": true,
@@ -34,31 +34,653 @@
   "excluded": "LaTeX source documents, source-bearing archives, baseline source trees, source diffs, build auxiliaries and logs, and third-party publication PDFs.",
   "source_documents_and_archives_excluded": true,
   "integrity_note": "This manifest lists all publication files other than manifest.json and SHA256SUMS. SHA256SUMS also includes this manifest.",
-  "provenance_path_convention": "Original source filenames, baseline paths and build paths in frozen records identify the separately maintained manuscript packages. Their presence in metadata does not imply that those files are distributed here. The stable record intentionally binds V10.8 baseline artifacts; this manifest and SHA256SUMS bind the V10.9 repository publication.",
+  "provenance_path_convention": "Source filenames, baseline paths and build paths in frozen records identify the separately maintained manuscript packages; those source documents are not distributed here. Earlier dated records remain historical evidence. This manifest and SHA256SUMS bind the current V10.11 repository files.",
+  "source_inventory": {
+    "path": "reference_papers/reference_inventory.json",
+    "bytes": 3810,
+    "sha256": "08aa190a2db3884e69da59baf118956c71831164b7df3602e02cda9c475dbb9c",
+    "third_party_publication_pdfs_included": false
+  },
+  "new_numerical_execution_for_repository_push": false,
+  "new_control_suite_execution_in_V10_11": false,
+  "accepted_scientific_revision": "V10.11",
+  "github_release_created_by_this_update": false,
+  "doi_work_deferred": true,
+  "repository_visibility_changed": false,
+  "current_scope_record": "appendix_scope_registration_v10_11.json",
+  "previous_release_metadata": {
+    "repository": "https://github.com/hyrucanji77/Reciprocal-Fractal-Foam-Geometry-of-Counterspace",
+    "version": "10.0.9-predeposit",
+    "manuscript_revision": "V10.9 stable mathematical freeze, 29 November 2026",
+    "publication_update_date": "2026-11-30",
+    "previous_repository_commit": "16e1887a8c968c9e19d67d80616bb8960bbbd533",
+    "numerical_record_scope": "Cumulative V10.5 triangular-lattice continuation and V10.7–V10.8 isolated-source controls are added to the repository. V10.9 itself reuses existing numerical records without execution and clarifies the remaining isolated existence problem and sharp-limit heat–log term.",
+    "new_numerical_execution_in_V10_9": false,
+    "numerical_controls_rerun_for_repository_push": false,
+    "mathematical_record_frozen_for_this_release": true,
+    "stable_mathematical_record": "stable_mathematical_record_v10_9.json",
+    "gate0_handoff": "GATE0_HANDOFF_V10_9.md",
+    "density_feedback_solved": false,
+    "density_feedback_solved_scope": "Physical isolated density feedback remains open; the separately scoped local periodic branch results are retained.",
+    "local_periodic_feedback_branch_proved": true,
+    "local_periodic_feedback_branch_solved": true,
+    "square_selection_is_lattice_conditioned": true,
+    "small_hexagonal_branches_are_picard_saddles": true,
+    "stable_hexagonal_preference_established": false,
+    "physical_time_stability_claimed": false,
+    "isolated_finite_wavelength_selection_established": false,
+    "isolated_solution_existence_proved": false,
+    "constant_metric_compatibility_status": "Necessary matrix and mass conditions; sufficient prescribed-source admissibility under the stated hypotheses; no coupled isolated existence theorem.",
+    "physical_density_feedback_solved": false,
+    "physical_isolated_feedback_solved": false,
+    "physical_gate0_complete": false,
+    "physical_values_registered": false,
+    "physical_execution_ready": false,
+    "held_out_observational_likelihood_executed": false,
+    "physical_Q2_computed": false,
+    "independently_timestamped_preregistration": false,
+    "prospective_primary_beta": 0.45,
+    "normalization_independent_of_lambda_nu_and_iterates": true,
+    "excluded": "LaTeX source documents, source-bearing archives, baseline source trees, source diffs, build auxiliaries and logs, and third-party publication PDFs.",
+    "source_documents_and_archives_excluded": true,
+    "integrity_note": "This manifest lists all publication files other than manifest.json and SHA256SUMS. SHA256SUMS also includes this manifest.",
+    "provenance_path_convention": "Original source filenames, baseline paths and build paths in frozen records identify the separately maintained manuscript packages. Their presence in metadata does not imply that those files are distributed here. The stable record intentionally binds V10.8 baseline artifacts; this manifest and SHA256SUMS bind the V10.9 repository publication.",
+    "publication_adaptations": [
+      "README.md updated for the repository layout while preserving historical release descriptions",
+      "references/README.md adds the Supplement II bibliography",
+      "SUPPLEMENT_II_README.md prepends a repository-location notice; the complete frozen package guide follows unchanged",
+      "Repository-specific manifest.json and SHA256SUMS regenerated"
+    ],
+    "documents": [
+      {
+        "role": "methods",
+        "path": "papers/TCGS_conservative_discrete_source_to_readout_FINAL_AMENDED_V9B.pdf",
+        "bytes": 2781625,
+        "sha256": "72a117c1a98c8a17d59e74f14778da7928b799d5b50960fe521cbd68e0a5b575",
+        "pages": 114,
+        "revision": "V10.9, 29 November 2026",
+        "numbered_references": 49
+      },
+      {
+        "role": "companion",
+        "path": "papers/reciprocal_fractal_foam_core_companion_FINAL_AMENDED_V9B.pdf",
+        "bytes": 3638918,
+        "sha256": "f8b80ee3fb120376e3f20e37d73eeaa729d43075e10a103b9cbe878ffaa458d2",
+        "pages": 48,
+        "revision": "V10.9, 29 November 2026",
+        "numbered_references": 58
+      },
+      {
+        "role": "supplement_II",
+        "path": "papers/TCGS_periodic_feedback_bifurcation_supplement.pdf",
+        "bytes": 652840,
+        "sha256": "8f7f9e6cd041bce9bee4bdd79fc01b8c365d505cdc85582e430eeafb7a4075ba",
+        "pages": 34,
+        "revision": "V10.9, 29 November 2026",
+        "numbered_references": 12
+      },
+      {
+        "role": "arithmetic_supplement",
+        "path": "papers/reciprocal_fractal_foam_arithmetic_supplement.pdf",
+        "bytes": 281536,
+        "sha256": "d1f28701dac773d874acc6c0b51cfacef804f8e3c1ae45b25c1f3f82f378de5f",
+        "pages": 9,
+        "revision": "V10 revised, 28 November 2026 (unchanged)"
+      }
+    ],
+    "authoritative_package_verification": {
+      "methods": {
+        "package_version": "10.0.9-predeposit",
+        "package_manifest_sha256": "31e5a5aaf1a79de23e02bcdbeb585dae002834dbc981b34f38807986fbe932a9",
+        "compiled_pages": 114,
+        "numbered_references": 49,
+        "new_numerical_execution": false,
+        "final_build_issues": [],
+        "original_authoritative_revision_verification": "verification/v10_9_build"
+      },
+      "companion": {
+        "package_version": "10.0.9-predeposit",
+        "package_manifest_sha256": "da60a81461d7e3fce7717db6278071d31319b72ee6d17eb68fdea9ba1459e18b",
+        "compiled_pages": 48,
+        "numbered_references": 58,
+        "new_numerical_execution": false,
+        "final_build_issues": [],
+        "original_authoritative_revision_verification": "verification/v10_9_build"
+      },
+      "supplement2": {
+        "package_version": "10.0.9-predeposit",
+        "package_manifest_sha256": "ae3bd39e4995ab4fe7d26f64cd3b7de38d051cd7c51d7bed3738de9301093679",
+        "compiled_pages": 34,
+        "numbered_references": 12,
+        "new_numerical_execution": false,
+        "final_build_issues": [],
+        "original_authoritative_revision_verification": "verification/v10_9_build"
+      }
+    },
+    "previous_release_metadata": {
+      "repository": "https://github.com/hyrucanji77/Reciprocal-Fractal-Foam-Geometry-of-Counterspace",
+      "version": "10.0.4-predeposit",
+      "manuscript_revision": "V10.4, 29 November 2026",
+      "numerical_record_scope": "Earlier engines and results preserved; separately executed nonlinear periodic stripe/square continuation, cubic controls, and field-inverse Picard stability checks added. Residuals and potential amplitudes are in registered code units.",
+      "density_feedback_solved": false,
+      "held_out_observational_likelihood_executed": false,
+      "excluded": "LaTeX source documents, source-bearing Overleaf archives, internal revision artifacts, and third-party publication PDFs.",
+      "integrity_note": "This manifest lists all publication files other than manifest.json and SHA256SUMS. SHA256SUMS also includes this manifest.",
+      "review_record": "GEOMETRY_NONLINEAR_BRANCH_REVIEW_V10_4.md",
+      "numerical_model_program_unchanged": true,
+      "independent_numeric_values_reproduced_exactly": 304,
+      "physical_Q2_computed": false,
+      "independently_timestamped_preregistration": false,
+      "previous_review_record": "GEOMETRY_SPECTRAL_EXTERNAL_FIELD_REVIEW_V10_3.md",
+      "supplemental_control_program_added": true,
+      "supplement_verification_checks_passed": 12,
+      "methods_pdf_pages": 120,
+      "companion_pdf_pages": 44,
+      "prospective_primary_beta": 0.45,
+      "normalization_independent_of_lambda_nu_and_iterates": true,
+      "physical_execution_ready": false,
+      "complete_prefit_protocol": false,
+      "complete_kappa_L_src_calibration": false,
+      "nonlinear_branch_proved": true,
+      "primary_physical_boundary": "isolated perturbation in an independently declared nonzero external field",
+      "primary_acceleration_scale_route": "SOURCE_RULE_ONLY",
+      "local_periodic_feedback_branch_proved": true,
+      "local_periodic_feedback_branch_solved": true,
+      "nonlinear_branch_proved_scope": "Analytic local nonuniform stripe and square branches of the registered periodic positive-floor external-field scalar feedback equation.",
+      "density_feedback_solved_scope": "Legacy broad flag refers to physical isolated density feedback; the explicitly scoped local periodic branch flags above are true.",
+      "physical_density_feedback_solved": false,
+      "physical_isolated_feedback_solved": false,
+      "physical_Gate0_registration_complete": false,
+      "physical_values_registered": false,
+      "joint_registration_structure_specified": true,
+      "joint_registration_record": "joint_gate0_provenance_registration_v10_4.json",
+      "numerical_model_program_unchanged_scope": "The established V10 engine is unchanged; the separately named V10.4 supplement is new.",
+      "numerical_control_suite_complete": true,
+      "numerical_control_suite_complete_scope": "Completion of this numerical control suite only; physical Gate-0 registration remains incomplete.",
+      "normal_form_residual_units": "Source-density residual in registered code units; no physical calibration is implied.",
+      "picard_stability_scope": "Local linear orbital stability of the stated numerical iteration; no physical-time inference. Finite numerical coverage is distinct from the analytic local theorem.",
+      "methods_numbered_references": 47,
+      "companion_numbered_references": 54,
+      "bibliography_verification": {
+        "methods": {
+          "path": "references/TCGS_conservative_discrete_source_to_readout_FINAL_AMENDED_V9B_references.bib",
+          "old_bibliography_nonblank_lines_preserved_in_order": true,
+          "comment_aware_preservation": {
+            "preserved": true,
+            "missing_original_lines": [],
+            "original_lines_retained_as_comments": 1
+          },
+          "preservation_rule": "Original nonblank lines remain verbatim or as explicit percent comments; superseded cross-paper revision notes are retained beside their updates.",
+          "prior_compiled_reference_order_preserved": true,
+          "appended_bibliography_keys": [
+            "V10FourGolubitsky1988",
+            "V10FourCrandall1971",
+            "V10FourHogg1999"
+          ],
+          "compiled_numbered_references": 47,
+          "sha256": "7a20e949b2afad9baec8b8c53f490a5b344506925ffef3058924d00455b5bd89"
+        },
+        "companion": {
+          "path": "references/reciprocal_fractal_foam_core_companion_FINAL_AMENDED_V9B_references.bib",
+          "old_bibliography_nonblank_lines_preserved_in_order": true,
+          "comment_aware_preservation": {
+            "preserved": true,
+            "missing_original_lines": [],
+            "original_lines_retained_as_comments": 2
+          },
+          "preservation_rule": "Original nonblank lines remain verbatim or as explicit percent comments; superseded cross-paper revision notes are retained beside their updates.",
+          "prior_compiled_reference_order_preserved": true,
+          "appended_bibliography_keys": [
+            "V10FourGolubitsky1988",
+            "V10FourCrandall1971",
+            "V10FourHogg1999"
+          ],
+          "compiled_numbered_references": 54,
+          "sha256": "9dc6b192ab339dc71b4d3ce83724a6c7a8bb050495c4fdaa036636c621e1ce76"
+        }
+      },
+      "authoritative_package_verification": {
+        "methods": {
+          "package_version": "10.0.4-predeposit",
+          "package_manifest_sha256": "304f5342dd2e22a9484d744debcb2c4809c3ec7a4d8fb3ccd5819696800105c0",
+          "build_record_sha256": "e835f98571493144699bf18c0f4c9d404d51ea70a2d7e52940e3a30bb4349129",
+          "preservation_record_sha256": "d337a6b87017c81094233441d9889a5a6be82b300a177e042ddb134e7e00b918",
+          "build": {
+            "revision": "V10.4",
+            "version": "10.0.4-predeposit",
+            "date": "2026-11-29",
+            "entrypoint": "main.tex",
+            "compiler": "pdfLaTeX",
+            "bibliography_backend": "Biber",
+            "build_command": "latexmk -pdf -interaction=nonstopmode -halt-on-error -file-line-error main.tex",
+            "pages": 120,
+            "numbered_references": 47,
+            "reference_order": [
+              "WilliamsNishikawa2024MedianDual",
+              "TufillaroWilliamsNishikawa2026",
+              "Nishikawa2010Diffusion",
+              "Nishikawa2026ThirdDerivative",
+              "MartischangEtAl2026Lenses",
+              "Arellano2026Counterduction",
+              "Arellano2026Readability",
+              "Arellano2026NoFinalMap",
+              "Arellano2026MetaECL",
+              "BottTu1982",
+              "Hatcher2002",
+              "Bredon1972",
+              "Whitney1957",
+              "ArnoldFalkWinther2006FEEC",
+              "Hirani2003DEC",
+              "MartischangEtAl2026Data",
+              "Milnor1963Morse",
+              "EdelsbrunnerHarer2010",
+              "Arellano2026GaugeOntology",
+              "Arellano2026ReciprocalFoam",
+              "Modica1987",
+              "HutchinsonTonegawa2000",
+              "V5DLMF",
+              "V5Terras",
+              "V5RH",
+              "Schwarz1995Hodge",
+              "V5Middle",
+              "V5Simon",
+              "V9Rockafellar1970",
+              "V9Aurenhammer1987",
+              "V9Hopf1950",
+              "V9Cole1951",
+              "V9ValageasBernardeau2011",
+              "V9OhtaKawasaki1986",
+              "BekensteinMilgrom1984",
+              "V9Gurbatov1989",
+              "V9Vergassola1994",
+              "V9Hidding2012",
+              "V10Milgrom1999",
+              "V10McGaugh2016",
+              "V10Hees2014",
+              "V10Desmond2024",
+              "V10SkordisZlosnik2021",
+              "V10Park2026",
+              "V10FourGolubitsky1988",
+              "V10FourCrandall1971",
+              "V10FourHogg1999"
+            ],
+            "new_reference_keys": [
+              "V10FourGolubitsky1988",
+              "V10FourCrandall1971",
+              "V10FourHogg1999"
+            ],
+            "issues": [],
+            "out_of_page_text_blocks": [],
+            "pdf_sha256": "8b20ee15369f84eac97c33cce8c0632be2951da85537ce7f2bb55945ae514b98",
+            "visual_review": "Confirmed rendered-page review of the final title, nonlinear periodic branch derivation, coefficients, numerical controls, joint registration, conclusions and reference layout.",
+            "visual_review_pages": [
+              1,
+              2,
+              68,
+              69,
+              70,
+              71,
+              72,
+              74,
+              75,
+              76,
+              77,
+              84,
+              85,
+              100,
+              101,
+              102,
+              119,
+              120
+            ],
+            "visual_review_pdf_hash_verified_when_available": true,
+            "supplement_verification_checks_passed": 12,
+            "supplement_script_sha256": "9fdc56b3f93fb569b3822601cdc986e4ebc1b6ae64df35a330c04066a75d237f",
+            "supplement_protocol_with_execution_notes_sha256": "b7adae15a7c33ecb3797ef6b5575b0d94bc80c12e6c9bfd04956d7eea9def527",
+            "initial_pre_coefficient_protocol_sha256": "47729c0dd38c9a0c7aa51d5c249609bc2a2dd32c3888f55bba9a868bd343846f",
+            "numerical_suite_complete": true,
+            "numerical_suite_complete_scope": "Completion of this numerical control suite only; physical Gate-0 registration remains incomplete.",
+            "local_periodic_feedback_branch_proved": true,
+            "local_periodic_feedback_branch_solved": true,
+            "physical_density_feedback_solved": false,
+            "physical_execution_ready": false
+          },
+          "preservation": {
+            "all_original_nonblank_lines_preserved_in_order": true,
+            "missing_original_lines": [],
+            "commented_original_lines": [
+              "\\date{29 November 2026, V10.3: spectral thresholds and external-field registration}",
+              "the common nonlinear feedback problem and empirical transfer open.",
+              "nonlinear feedback problem remain separate obligations.",
+              "sharpen the numerical and mathematical tests while leaving nonuniform",
+              "coupled existence and the joint observational decision open.",
+              "The scalar readout density has been made self-consistent with its gravitational source. & OQ & No feedback solve; Equation~\\eqref{eq:vten-feedback-diagnostic} exposes a nonzero contrast discrepancy. \\\\"
+            ],
+            "section_order_unchanged": true,
+            "external_links_unchanged": true,
+            "numbered_equations_unchanged": true,
+            "all_existing_labels_preserved_in_order": true,
+            "new_labels": [],
+            "bibliography_original_lines_preserved": true,
+            "missing_original_bibliography_lines": [],
+            "commented_original_bibliography_lines": [
+              " note={V10 revised, 28 November 2026; complete manuscript and reproducibility package, CC BY 4.0}"
+            ],
+            "existing_bibliography_keys_and_order_preserved": true,
+            "bibliography_three_registered_keys_appended": true,
+            "bibliography_revision_notes_updated": true,
+            "prior_reference_order_is_exact_prefix": true,
+            "exactly_three_references_added": true,
+            "expected_numbered_reference_count": true,
+            "prior_reference_inventory_records_preserved": true,
+            "prior_scientific_assets_byte_identical": true,
+            "preserved_scientific_assets": [
+              "tcgs_v10_complete_geometry_verification.py",
+              "tcgs_v10_geometry_closure_results.json",
+              "tcgs_v10_geometry_closure_fields.npz",
+              "tcgs_v10_geometry_closure.png",
+              "convex_hull_shadow_foam_v9.py",
+              "convex_hull_shadow_foam_v9_results.json",
+              "convex_hull_shadow_foam_v9_fields.npz",
+              "convex_hull_shadow_foam_v9.png",
+              "convex_hull_shadow_foam_v9_figure.pdf",
+              "tcgs_constitutive_control_comparison.py",
+              "tcgs_constitutive_control_comparison_results.json",
+              "tcgs_constitutive_control_comparison_protocol.json",
+              "tcgs_constitutive_control_comparison.png",
+              "tcgs_constitutive_control_comparison.pdf",
+              "NUMERICAL_CONTROL_SUMMARY.md",
+              "constitutive_feedback_registration_v10_2.json",
+              "CONSTITUTIVE_FEEDBACK_POLICY_V10_2.md",
+              "tcgs_feedback_spectrum_external_field.py",
+              "tcgs_feedback_spectrum_external_field_protocol.json",
+              "tcgs_feedback_spectrum_external_field_results.json",
+              "tcgs_feedback_spectrum_external_field.png",
+              "tcgs_feedback_spectrum_external_field.pdf",
+              "SPECTRAL_EXTERNAL_FIELD_CONTROL_SUMMARY.md",
+              "feedback_boundary_background_registration_v10_3.json",
+              "FEEDBACK_BOUNDARY_BACKGROUND_POLICY_V10_3.md",
+              "GEOMETRY_SPECTRAL_EXTERNAL_FIELD_REVIEW_V10_3.md"
+            ],
+            "all_other_prior_files_and_history_byte_identical": true,
+            "unexpected_prior_file_changes": [],
+            "historical_126_row_ledger_byte_prefix_preserved": true,
+            "prior_numerical_summary_blocks_preserved": true,
+            "arithmetic_appendix_tail_byte_identical": true
+          }
+        },
+        "companion": {
+          "package_version": "10.0.4-predeposit",
+          "package_manifest_sha256": "a77e46742b45e89d32626814973e9323ef89a91dbc61c30e4cafe4ddc809b35e",
+          "build_record_sha256": "af7082c3793f3e5720168a103508e8fcc6963cf9288286745ffc9785739da825",
+          "preservation_record_sha256": "1fb6acb0ae681ea5fa47e66172da3401fe394340edfa7a31ca9508bf8b7b7a59",
+          "build": {
+            "revision": "V10.4",
+            "version": "10.0.4-predeposit",
+            "date": "2026-11-29",
+            "entrypoint": "main.tex",
+            "compiler": "pdfLaTeX",
+            "bibliography_backend": "Biber",
+            "build_command": "latexmk -pdf -interaction=nonstopmode -halt-on-error -file-line-error main.tex",
+            "pages": 44,
+            "numbered_references": 54,
+            "reference_order": [
+              "Arellano2026Counterduction",
+              "Arellano2026Readability",
+              "Arellano2026NoFinalMap",
+              "Arellano2026MetaECL",
+              "Steenrod1951",
+              "MilnorStasheff1974",
+              "BottTu1982",
+              "Arellano2026GaugeOntology",
+              "Hatcher2002",
+              "Bredon1972",
+              "Schwarz1995Hodge",
+              "Frankel2011",
+              "HehlObukhov2003",
+              "MartischangEtAl2026Lenses",
+              "MartischangEtAl2026Data",
+              "WilliamsNishikawa2024MedianDual",
+              "TufillaroWilliamsNishikawa2026",
+              "ArnoldFalkWinther2006FEEC",
+              "Hirani2003DEC",
+              "Nishikawa2026ThirdDerivative",
+              "Nishikawa2010Diffusion",
+              "AnderssonMarsSimon2005",
+              "AnderssonMetzger2009",
+              "Wald1984",
+              "Halsey1986",
+              "Falconer2014",
+              "V5Conservative",
+              "V5RH",
+              "V5DLMF",
+              "V5Middle",
+              "V5LapidusSound",
+              "V5LapidusMaier",
+              "V5Terras",
+              "V9Rockafellar1970",
+              "V9Hopf1950",
+              "V9Cole1951",
+              "V9Aurenhammer1987",
+              "V9ValageasBernardeau2011",
+              "Modica1987",
+              "V9OhtaKawasaki1986",
+              "EdelsbrunnerHarer2010",
+              "BekensteinMilgrom1984",
+              "V9Gurbatov1989",
+              "V9Vergassola1994",
+              "V9Hidding2012",
+              "V10Milgrom1999",
+              "V10McGaugh2016",
+              "V10Hees2014",
+              "V10Desmond2024",
+              "V10SkordisZlosnik2021",
+              "V10Park2026",
+              "V10FourGolubitsky1988",
+              "V10FourCrandall1971",
+              "V10FourHogg1999"
+            ],
+            "new_reference_keys": [
+              "V10FourGolubitsky1988",
+              "V10FourCrandall1971",
+              "V10FourHogg1999"
+            ],
+            "issues": [],
+            "out_of_page_text_blocks": [],
+            "pdf_sha256": "45e8a7e69081263e46effa66ced623eac4e41d8d11b0b486e7f61427bda5da42",
+            "visual_review": "Confirmed rendered-page review of the final title, nonlinear periodic branch derivation, coefficients, numerical controls, joint registration, conclusions and reference layout.",
+            "visual_review_pages": [
+              1,
+              2,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              39,
+              40,
+              41,
+              43,
+              44
+            ],
+            "visual_review_pdf_hash_verified_when_available": true,
+            "supplement_verification_checks_passed": 12,
+            "supplement_script_sha256": "9fdc56b3f93fb569b3822601cdc986e4ebc1b6ae64df35a330c04066a75d237f",
+            "supplement_protocol_with_execution_notes_sha256": "b7adae15a7c33ecb3797ef6b5575b0d94bc80c12e6c9bfd04956d7eea9def527",
+            "initial_pre_coefficient_protocol_sha256": "47729c0dd38c9a0c7aa51d5c249609bc2a2dd32c3888f55bba9a868bd343846f",
+            "numerical_suite_complete": true,
+            "numerical_suite_complete_scope": "Completion of this numerical control suite only; physical Gate-0 registration remains incomplete.",
+            "local_periodic_feedback_branch_proved": true,
+            "local_periodic_feedback_branch_solved": true,
+            "physical_density_feedback_solved": false,
+            "physical_execution_ready": false
+          },
+          "preservation": {
+            "all_original_nonblank_lines_preserved_in_order": true,
+            "missing_original_lines": [],
+            "commented_original_lines": [
+              "\\date{29 November 2026, V10.3: spectral thresholds and external-field registration}",
+              "C2 & Convex cellular readout & Conditional scalar/measure comparisons and executed 2D/3D fixtures; production source assignment, density feedback and sharp-observable convergence remain open.\\\\",
+              "Nonuniform coupled closure and the physical quadrupole remain uncomputed."
+            ],
+            "section_order_unchanged": true,
+            "external_links_unchanged": true,
+            "numbered_equations_unchanged": true,
+            "all_existing_labels_preserved_in_order": true,
+            "new_labels": [],
+            "bibliography_original_lines_preserved": true,
+            "missing_original_bibliography_lines": [],
+            "commented_original_bibliography_lines": [
+              " year={2026}, note={V10 revised, 28 November 2026; convex cellular readouts, prescribed-source verification and conservative registration; CC BY 4.0 manuscript}",
+              " note={V10 revised, 28 November 2026; complete manuscript and reproducibility package, CC BY 4.0}"
+            ],
+            "existing_bibliography_keys_and_order_preserved": true,
+            "bibliography_three_registered_keys_appended": true,
+            "bibliography_revision_notes_updated": true,
+            "prior_reference_order_is_exact_prefix": true,
+            "exactly_three_references_added": true,
+            "expected_numbered_reference_count": true,
+            "prior_reference_inventory_records_preserved": true,
+            "prior_scientific_assets_byte_identical": true,
+            "preserved_scientific_assets": [
+              "tcgs_v10_complete_geometry_verification.py",
+              "tcgs_v10_geometry_closure_results.json",
+              "tcgs_v10_geometry_closure_fields.npz",
+              "tcgs_v10_geometry_closure.png",
+              "convex_hull_shadow_foam_v9.py",
+              "convex_hull_shadow_foam_v9_results.json",
+              "convex_hull_shadow_foam_v9_fields.npz",
+              "convex_hull_shadow_foam_v9.png",
+              "convex_hull_shadow_foam_v9_figure.pdf",
+              "tcgs_constitutive_control_comparison.py",
+              "tcgs_constitutive_control_comparison_results.json",
+              "tcgs_constitutive_control_comparison_protocol.json",
+              "tcgs_constitutive_control_comparison.png",
+              "tcgs_constitutive_control_comparison.pdf",
+              "NUMERICAL_CONTROL_SUMMARY.md",
+              "constitutive_feedback_registration_v10_2.json",
+              "CONSTITUTIVE_FEEDBACK_POLICY_V10_2.md",
+              "tcgs_feedback_spectrum_external_field.py",
+              "tcgs_feedback_spectrum_external_field_protocol.json",
+              "tcgs_feedback_spectrum_external_field_results.json",
+              "tcgs_feedback_spectrum_external_field.png",
+              "tcgs_feedback_spectrum_external_field.pdf",
+              "SPECTRAL_EXTERNAL_FIELD_CONTROL_SUMMARY.md",
+              "feedback_boundary_background_registration_v10_3.json",
+              "FEEDBACK_BOUNDARY_BACKGROUND_POLICY_V10_3.md",
+              "GEOMETRY_SPECTRAL_EXTERNAL_FIELD_REVIEW_V10_3.md"
+            ],
+            "all_other_prior_files_and_history_byte_identical": true,
+            "unexpected_prior_file_changes": [],
+            "historical_126_row_ledger_byte_prefix_preserved": true,
+            "prior_numerical_summary_blocks_preserved": true,
+            "arithmetic_sources_byte_identical": true
+          }
+        }
+      },
+      "source_inventory": {
+        "path": "reference_papers/reference_inventory.json",
+        "sha256": "5a0bd68b320ccfd19fba7f7d9a9b10acc42b7d5557d05850b4630b011752d671",
+        "historical_source_entries_preserved": true,
+        "new_bibliographic_keys": [
+          "V10FourCrandall1971",
+          "V10FourGolubitsky1988",
+          "V10FourHogg1999"
+        ],
+        "third_party_publication_pdfs_included": false
+      },
+      "numerical_provenance": {
+        "python": "3.12.14",
+        "numpy": "2.3.5",
+        "scipy": "1.17.0",
+        "script_sha256": "9fdc56b3f93fb569b3822601cdc986e4ebc1b6ae64df35a330c04066a75d237f",
+        "protocol_with_execution_notes_sha256": "b7adae15a7c33ecb3797ef6b5575b0d94bc80c12e6c9bfd04956d7eea9def527",
+        "initial_pre_coefficient_protocol_sha256": "47729c0dd38c9a0c7aa51d5c249609bc2a2dd32c3888f55bba9a868bd343846f",
+        "unchanged_engine_sha256": "93c19e7555d1765218efa49982c48073160d9547db3af5c2fc3b2f94c81e964e"
+      },
+      "source_documents_and_archives_excluded": true
+    },
+    "build_records": {
+      "FINAL_DOCUMENT_VALIDATION.json": {
+        "path": "verification/v10_9/FINAL_DOCUMENT_VALIDATION.json",
+        "bytes": 5649,
+        "sha256": "32be77f230b541f477ae78fe1b85c19f7f9c11369488ae8752e588c8e2c6176e"
+      },
+      "FINAL_BUILD_QA_V10_9.md": {
+        "path": "verification/v10_9/FINAL_BUILD_QA_V10_9.md",
+        "bytes": 3906,
+        "sha256": "56564fb21ff9b088a8bbe533b1e25348f679d91a2185384a235814ba99beb5b6"
+      },
+      "numerical_preservation.json": {
+        "path": "verification/v10_9/numerical_preservation.json",
+        "bytes": 97048,
+        "sha256": "4217512bb2f378f089aaff44faa86c04e50644d61a4b1c41a95f8321a78cb088"
+      },
+      "methods_build.json": {
+        "path": "verification/v10_9/methods_build.json",
+        "bytes": 4158,
+        "sha256": "648cebd073baa4c374cb6abfbca220e85ed964a23a281609d798c385c731063e"
+      },
+      "companion_build.json": {
+        "path": "verification/v10_9/companion_build.json",
+        "bytes": 4119,
+        "sha256": "594f201ca240dac3b22ca71e03e5a9127ca4bf2b4bb3958b01b71b74dd6ab854"
+      },
+      "supplement_II_build.json": {
+        "path": "verification/v10_9/supplement_II_build.json",
+        "bytes": 3994,
+        "sha256": "8d893096fc21520a5c5049c59bd6ad305c6307bd41985cb35d6099b67a9b195e"
+      }
+    },
+    "source_inventory": {
+      "path": "reference_papers/reference_inventory.json",
+      "bytes": 3810,
+      "sha256": "08aa190a2db3884e69da59baf118956c71831164b7df3602e02cda9c475dbb9c",
+      "third_party_publication_pdfs_included": false
+    },
+    "bibliographies": [
+      {
+        "path": "references/TCGS_conservative_discrete_source_to_readout_FINAL_AMENDED_V9B_references.bib",
+        "bytes": 23571,
+        "sha256": "9d9a211e9a0ab4413fdd1d1f996fc65ddc60c92381e26fe96d9747820fd70836"
+      },
+      {
+        "path": "references/TCGS_periodic_feedback_bifurcation_supplement_references.bib",
+        "bytes": 23571,
+        "sha256": "9d9a211e9a0ab4413fdd1d1f996fc65ddc60c92381e26fe96d9747820fd70836"
+      },
+      {
+        "path": "references/reciprocal_fractal_foam_core_companion_FINAL_AMENDED_V9B_references.bib",
+        "bytes": 44778,
+        "sha256": "20f91f8ebafdbf835edf9b90cd29acec5b597365e2c269cd8d43e2e2eb38fe2f"
+      }
+    ]
+  },
   "publication_adaptations": [
-    "README.md updated for the repository layout while preserving historical release descriptions",
-    "references/README.md adds the Supplement II bibliography",
-    "SUPPLEMENT_II_README.md prepends a repository-location notice; the complete frozen package guide follows unchanged",
-    "Repository-specific manifest.json and SHA256SUMS regenerated"
+    "README gains the V10.11 overview, current citation guidance and an explicitly historical preceding guide.",
+    "Selected final build and visual/preservation summaries are included without LaTeX sources, source diffs or build logs.",
+    "The submitted V10.10 evidence guide gains a repository-location notice; its original text follows unchanged.",
+    "Repository-specific manifest and SHA256SUMS are regenerated."
   ],
   "documents": [
     {
       "role": "methods",
       "path": "papers/TCGS_conservative_discrete_source_to_readout_FINAL_AMENDED_V9B.pdf",
-      "bytes": 2781625,
-      "sha256": "72a117c1a98c8a17d59e74f14778da7928b799d5b50960fe521cbd68e0a5b575",
-      "pages": 114,
-      "revision": "V10.9, 29 November 2026",
-      "numbered_references": 49
+      "bytes": 2799406,
+      "sha256": "f9b08ab7c59486e6d631e10b60458190d0ff905b202d699cb94c98277ff4eb92",
+      "pages": 116,
+      "revision": "V10.11",
+      "numbered_references": 53
     },
     {
       "role": "companion",
       "path": "papers/reciprocal_fractal_foam_core_companion_FINAL_AMENDED_V9B.pdf",
-      "bytes": 3638918,
-      "sha256": "f8b80ee3fb120376e3f20e37d73eeaa729d43075e10a103b9cbe878ffaa458d2",
-      "pages": 48,
-      "revision": "V10.9, 29 November 2026",
-      "numbered_references": 58
+      "bytes": 3718004,
+      "sha256": "bc022f711e9a7b2c6cb54fe9caae64bd59ac4036f4d67ab3fbf2fb6383d96094",
+      "pages": 53,
+      "revision": "V10.11",
+      "numbered_references": 62
     },
     {
       "role": "supplement_II",
@@ -66,7 +688,7 @@
       "bytes": 652840,
       "sha256": "8f7f9e6cd041bce9bee4bdd79fc01b8c365d505cdc85582e430eeafb7a4075ba",
       "pages": 34,
-      "revision": "V10.9, 29 November 2026",
+      "revision": "V10.9, unchanged",
       "numbered_references": 12
     },
     {
@@ -75,481 +697,75 @@
       "bytes": 281536,
       "sha256": "d1f28701dac773d874acc6c0b51cfacef804f8e3c1ae45b25c1f3f82f378de5f",
       "pages": 9,
-      "revision": "V10 revised, 28 November 2026 (unchanged)"
+      "revision": "V10 revised, 28 November 2026, unchanged"
     }
   ],
   "authoritative_package_verification": {
     "methods": {
-      "package_version": "10.0.9-predeposit",
-      "package_manifest_sha256": "31e5a5aaf1a79de23e02bcdbeb585dae002834dbc981b34f38807986fbe932a9",
-      "compiled_pages": 114,
-      "numbered_references": 49,
-      "new_numerical_execution": false,
+      "package_version": "10.0.11-predeposit",
+      "package_manifest_sha256": "0f71a7ade2139ea7367b0322074e1cecb44ccfa80a8719c42df360791056126b",
+      "compiled_pages": 116,
+      "numbered_references": 53,
+      "pdf_sha256": "f9b08ab7c59486e6d631e10b60458190d0ff905b202d699cb94c98277ff4eb92",
       "final_build_issues": [],
-      "original_authoritative_revision_verification": "verification/v10_9_build"
+      "new_control_suite_execution": false
     },
     "companion": {
-      "package_version": "10.0.9-predeposit",
-      "package_manifest_sha256": "da60a81461d7e3fce7717db6278071d31319b72ee6d17eb68fdea9ba1459e18b",
-      "compiled_pages": 48,
-      "numbered_references": 58,
-      "new_numerical_execution": false,
+      "package_version": "10.0.11-predeposit",
+      "package_manifest_sha256": "2b6ff61a644001915a19eb81a83e98bd4a2fdcb0041a3183e4adb1a89c0a4cf7",
+      "compiled_pages": 53,
+      "numbered_references": 62,
+      "pdf_sha256": "bc022f711e9a7b2c6cb54fe9caae64bd59ac4036f4d67ab3fbf2fb6383d96094",
       "final_build_issues": [],
-      "original_authoritative_revision_verification": "verification/v10_9_build"
-    },
-    "supplement2": {
-      "package_version": "10.0.9-predeposit",
-      "package_manifest_sha256": "ae3bd39e4995ab4fe7d26f64cd3b7de38d051cd7c51d7bed3738de9301093679",
-      "compiled_pages": 34,
-      "numbered_references": 12,
-      "new_numerical_execution": false,
-      "final_build_issues": [],
-      "original_authoritative_revision_verification": "verification/v10_9_build"
+      "new_control_suite_execution": false
     }
   },
-  "previous_release_metadata": {
-    "repository": "https://github.com/hyrucanji77/Reciprocal-Fractal-Foam-Geometry-of-Counterspace",
-    "version": "10.0.4-predeposit",
-    "manuscript_revision": "V10.4, 29 November 2026",
-    "numerical_record_scope": "Earlier engines and results preserved; separately executed nonlinear periodic stripe/square continuation, cubic controls, and field-inverse Picard stability checks added. Residuals and potential amplitudes are in registered code units.",
-    "density_feedback_solved": false,
-    "held_out_observational_likelihood_executed": false,
-    "excluded": "LaTeX source documents, source-bearing Overleaf archives, internal revision artifacts, and third-party publication PDFs.",
-    "integrity_note": "This manifest lists all publication files other than manifest.json and SHA256SUMS. SHA256SUMS also includes this manifest.",
-    "review_record": "GEOMETRY_NONLINEAR_BRANCH_REVIEW_V10_4.md",
-    "numerical_model_program_unchanged": true,
-    "independent_numeric_values_reproduced_exactly": 304,
-    "physical_Q2_computed": false,
-    "independently_timestamped_preregistration": false,
-    "previous_review_record": "GEOMETRY_SPECTRAL_EXTERNAL_FIELD_REVIEW_V10_3.md",
-    "supplemental_control_program_added": true,
-    "supplement_verification_checks_passed": 12,
-    "methods_pdf_pages": 120,
-    "companion_pdf_pages": 44,
-    "prospective_primary_beta": 0.45,
-    "normalization_independent_of_lambda_nu_and_iterates": true,
-    "physical_execution_ready": false,
-    "complete_prefit_protocol": false,
-    "complete_kappa_L_src_calibration": false,
-    "nonlinear_branch_proved": true,
-    "primary_physical_boundary": "isolated perturbation in an independently declared nonzero external field",
-    "primary_acceleration_scale_route": "SOURCE_RULE_ONLY",
-    "local_periodic_feedback_branch_proved": true,
-    "local_periodic_feedback_branch_solved": true,
-    "nonlinear_branch_proved_scope": "Analytic local nonuniform stripe and square branches of the registered periodic positive-floor external-field scalar feedback equation.",
-    "density_feedback_solved_scope": "Legacy broad flag refers to physical isolated density feedback; the explicitly scoped local periodic branch flags above are true.",
-    "physical_density_feedback_solved": false,
-    "physical_isolated_feedback_solved": false,
-    "physical_Gate0_registration_complete": false,
-    "physical_values_registered": false,
-    "joint_registration_structure_specified": true,
-    "joint_registration_record": "joint_gate0_provenance_registration_v10_4.json",
-    "numerical_model_program_unchanged_scope": "The established V10 engine is unchanged; the separately named V10.4 supplement is new.",
-    "numerical_control_suite_complete": true,
-    "numerical_control_suite_complete_scope": "Completion of this numerical control suite only; physical Gate-0 registration remains incomplete.",
-    "normal_form_residual_units": "Source-density residual in registered code units; no physical calibration is implied.",
-    "picard_stability_scope": "Local linear orbital stability of the stated numerical iteration; no physical-time inference. Finite numerical coverage is distinct from the analytic local theorem.",
-    "methods_numbered_references": 47,
-    "companion_numbered_references": 54,
-    "bibliography_verification": {
-      "methods": {
-        "path": "references/TCGS_conservative_discrete_source_to_readout_FINAL_AMENDED_V9B_references.bib",
-        "old_bibliography_nonblank_lines_preserved_in_order": true,
-        "comment_aware_preservation": {
-          "preserved": true,
-          "missing_original_lines": [],
-          "original_lines_retained_as_comments": 1
-        },
-        "preservation_rule": "Original nonblank lines remain verbatim or as explicit percent comments; superseded cross-paper revision notes are retained beside their updates.",
-        "prior_compiled_reference_order_preserved": true,
-        "appended_bibliography_keys": [
-          "V10FourGolubitsky1988",
-          "V10FourCrandall1971",
-          "V10FourHogg1999"
-        ],
-        "compiled_numbered_references": 47,
-        "sha256": "7a20e949b2afad9baec8b8c53f490a5b344506925ffef3058924d00455b5bd89"
-      },
-      "companion": {
-        "path": "references/reciprocal_fractal_foam_core_companion_FINAL_AMENDED_V9B_references.bib",
-        "old_bibliography_nonblank_lines_preserved_in_order": true,
-        "comment_aware_preservation": {
-          "preserved": true,
-          "missing_original_lines": [],
-          "original_lines_retained_as_comments": 2
-        },
-        "preservation_rule": "Original nonblank lines remain verbatim or as explicit percent comments; superseded cross-paper revision notes are retained beside their updates.",
-        "prior_compiled_reference_order_preserved": true,
-        "appended_bibliography_keys": [
-          "V10FourGolubitsky1988",
-          "V10FourCrandall1971",
-          "V10FourHogg1999"
-        ],
-        "compiled_numbered_references": 54,
-        "sha256": "9dc6b192ab339dc71b4d3ce83724a6c7a8bb050495c4fdaa036636c621e1ce76"
-      }
+  "build_records": {
+    "companion_FINAL_DOCUMENT_VALIDATION.json": {
+      "path": "verification/v10_11/companion_FINAL_DOCUMENT_VALIDATION.json",
+      "bytes": 1678,
+      "sha256": "4ccc1809cf8f1142671347070a060db6df089209c0150f8b40160ad890d4e01f"
     },
-    "authoritative_package_verification": {
-      "methods": {
-        "package_version": "10.0.4-predeposit",
-        "package_manifest_sha256": "304f5342dd2e22a9484d744debcb2c4809c3ec7a4d8fb3ccd5819696800105c0",
-        "build_record_sha256": "e835f98571493144699bf18c0f4c9d404d51ea70a2d7e52940e3a30bb4349129",
-        "preservation_record_sha256": "d337a6b87017c81094233441d9889a5a6be82b300a177e042ddb134e7e00b918",
-        "build": {
-          "revision": "V10.4",
-          "version": "10.0.4-predeposit",
-          "date": "2026-11-29",
-          "entrypoint": "main.tex",
-          "compiler": "pdfLaTeX",
-          "bibliography_backend": "Biber",
-          "build_command": "latexmk -pdf -interaction=nonstopmode -halt-on-error -file-line-error main.tex",
-          "pages": 120,
-          "numbered_references": 47,
-          "reference_order": [
-            "WilliamsNishikawa2024MedianDual",
-            "TufillaroWilliamsNishikawa2026",
-            "Nishikawa2010Diffusion",
-            "Nishikawa2026ThirdDerivative",
-            "MartischangEtAl2026Lenses",
-            "Arellano2026Counterduction",
-            "Arellano2026Readability",
-            "Arellano2026NoFinalMap",
-            "Arellano2026MetaECL",
-            "BottTu1982",
-            "Hatcher2002",
-            "Bredon1972",
-            "Whitney1957",
-            "ArnoldFalkWinther2006FEEC",
-            "Hirani2003DEC",
-            "MartischangEtAl2026Data",
-            "Milnor1963Morse",
-            "EdelsbrunnerHarer2010",
-            "Arellano2026GaugeOntology",
-            "Arellano2026ReciprocalFoam",
-            "Modica1987",
-            "HutchinsonTonegawa2000",
-            "V5DLMF",
-            "V5Terras",
-            "V5RH",
-            "Schwarz1995Hodge",
-            "V5Middle",
-            "V5Simon",
-            "V9Rockafellar1970",
-            "V9Aurenhammer1987",
-            "V9Hopf1950",
-            "V9Cole1951",
-            "V9ValageasBernardeau2011",
-            "V9OhtaKawasaki1986",
-            "BekensteinMilgrom1984",
-            "V9Gurbatov1989",
-            "V9Vergassola1994",
-            "V9Hidding2012",
-            "V10Milgrom1999",
-            "V10McGaugh2016",
-            "V10Hees2014",
-            "V10Desmond2024",
-            "V10SkordisZlosnik2021",
-            "V10Park2026",
-            "V10FourGolubitsky1988",
-            "V10FourCrandall1971",
-            "V10FourHogg1999"
-          ],
-          "new_reference_keys": [
-            "V10FourGolubitsky1988",
-            "V10FourCrandall1971",
-            "V10FourHogg1999"
-          ],
-          "issues": [],
-          "out_of_page_text_blocks": [],
-          "pdf_sha256": "8b20ee15369f84eac97c33cce8c0632be2951da85537ce7f2bb55945ae514b98",
-          "visual_review": "Confirmed rendered-page review of the final title, nonlinear periodic branch derivation, coefficients, numerical controls, joint registration, conclusions and reference layout.",
-          "visual_review_pages": [
-            1,
-            2,
-            68,
-            69,
-            70,
-            71,
-            72,
-            74,
-            75,
-            76,
-            77,
-            84,
-            85,
-            100,
-            101,
-            102,
-            119,
-            120
-          ],
-          "visual_review_pdf_hash_verified_when_available": true,
-          "supplement_verification_checks_passed": 12,
-          "supplement_script_sha256": "9fdc56b3f93fb569b3822601cdc986e4ebc1b6ae64df35a330c04066a75d237f",
-          "supplement_protocol_with_execution_notes_sha256": "b7adae15a7c33ecb3797ef6b5575b0d94bc80c12e6c9bfd04956d7eea9def527",
-          "initial_pre_coefficient_protocol_sha256": "47729c0dd38c9a0c7aa51d5c249609bc2a2dd32c3888f55bba9a868bd343846f",
-          "numerical_suite_complete": true,
-          "numerical_suite_complete_scope": "Completion of this numerical control suite only; physical Gate-0 registration remains incomplete.",
-          "local_periodic_feedback_branch_proved": true,
-          "local_periodic_feedback_branch_solved": true,
-          "physical_density_feedback_solved": false,
-          "physical_execution_ready": false
-        },
-        "preservation": {
-          "all_original_nonblank_lines_preserved_in_order": true,
-          "missing_original_lines": [],
-          "commented_original_lines": [
-            "\\date{29 November 2026, V10.3: spectral thresholds and external-field registration}",
-            "the common nonlinear feedback problem and empirical transfer open.",
-            "nonlinear feedback problem remain separate obligations.",
-            "sharpen the numerical and mathematical tests while leaving nonuniform",
-            "coupled existence and the joint observational decision open.",
-            "The scalar readout density has been made self-consistent with its gravitational source. & OQ & No feedback solve; Equation~\\eqref{eq:vten-feedback-diagnostic} exposes a nonzero contrast discrepancy. \\\\"
-          ],
-          "section_order_unchanged": true,
-          "external_links_unchanged": true,
-          "numbered_equations_unchanged": true,
-          "all_existing_labels_preserved_in_order": true,
-          "new_labels": [],
-          "bibliography_original_lines_preserved": true,
-          "missing_original_bibliography_lines": [],
-          "commented_original_bibliography_lines": [
-            " note={V10 revised, 28 November 2026; complete manuscript and reproducibility package, CC BY 4.0}"
-          ],
-          "existing_bibliography_keys_and_order_preserved": true,
-          "bibliography_three_registered_keys_appended": true,
-          "bibliography_revision_notes_updated": true,
-          "prior_reference_order_is_exact_prefix": true,
-          "exactly_three_references_added": true,
-          "expected_numbered_reference_count": true,
-          "prior_reference_inventory_records_preserved": true,
-          "prior_scientific_assets_byte_identical": true,
-          "preserved_scientific_assets": [
-            "tcgs_v10_complete_geometry_verification.py",
-            "tcgs_v10_geometry_closure_results.json",
-            "tcgs_v10_geometry_closure_fields.npz",
-            "tcgs_v10_geometry_closure.png",
-            "convex_hull_shadow_foam_v9.py",
-            "convex_hull_shadow_foam_v9_results.json",
-            "convex_hull_shadow_foam_v9_fields.npz",
-            "convex_hull_shadow_foam_v9.png",
-            "convex_hull_shadow_foam_v9_figure.pdf",
-            "tcgs_constitutive_control_comparison.py",
-            "tcgs_constitutive_control_comparison_results.json",
-            "tcgs_constitutive_control_comparison_protocol.json",
-            "tcgs_constitutive_control_comparison.png",
-            "tcgs_constitutive_control_comparison.pdf",
-            "NUMERICAL_CONTROL_SUMMARY.md",
-            "constitutive_feedback_registration_v10_2.json",
-            "CONSTITUTIVE_FEEDBACK_POLICY_V10_2.md",
-            "tcgs_feedback_spectrum_external_field.py",
-            "tcgs_feedback_spectrum_external_field_protocol.json",
-            "tcgs_feedback_spectrum_external_field_results.json",
-            "tcgs_feedback_spectrum_external_field.png",
-            "tcgs_feedback_spectrum_external_field.pdf",
-            "SPECTRAL_EXTERNAL_FIELD_CONTROL_SUMMARY.md",
-            "feedback_boundary_background_registration_v10_3.json",
-            "FEEDBACK_BOUNDARY_BACKGROUND_POLICY_V10_3.md",
-            "GEOMETRY_SPECTRAL_EXTERNAL_FIELD_REVIEW_V10_3.md"
-          ],
-          "all_other_prior_files_and_history_byte_identical": true,
-          "unexpected_prior_file_changes": [],
-          "historical_126_row_ledger_byte_prefix_preserved": true,
-          "prior_numerical_summary_blocks_preserved": true,
-          "arithmetic_appendix_tail_byte_identical": true
-        }
-      },
-      "companion": {
-        "package_version": "10.0.4-predeposit",
-        "package_manifest_sha256": "a77e46742b45e89d32626814973e9323ef89a91dbc61c30e4cafe4ddc809b35e",
-        "build_record_sha256": "af7082c3793f3e5720168a103508e8fcc6963cf9288286745ffc9785739da825",
-        "preservation_record_sha256": "1fb6acb0ae681ea5fa47e66172da3401fe394340edfa7a31ca9508bf8b7b7a59",
-        "build": {
-          "revision": "V10.4",
-          "version": "10.0.4-predeposit",
-          "date": "2026-11-29",
-          "entrypoint": "main.tex",
-          "compiler": "pdfLaTeX",
-          "bibliography_backend": "Biber",
-          "build_command": "latexmk -pdf -interaction=nonstopmode -halt-on-error -file-line-error main.tex",
-          "pages": 44,
-          "numbered_references": 54,
-          "reference_order": [
-            "Arellano2026Counterduction",
-            "Arellano2026Readability",
-            "Arellano2026NoFinalMap",
-            "Arellano2026MetaECL",
-            "Steenrod1951",
-            "MilnorStasheff1974",
-            "BottTu1982",
-            "Arellano2026GaugeOntology",
-            "Hatcher2002",
-            "Bredon1972",
-            "Schwarz1995Hodge",
-            "Frankel2011",
-            "HehlObukhov2003",
-            "MartischangEtAl2026Lenses",
-            "MartischangEtAl2026Data",
-            "WilliamsNishikawa2024MedianDual",
-            "TufillaroWilliamsNishikawa2026",
-            "ArnoldFalkWinther2006FEEC",
-            "Hirani2003DEC",
-            "Nishikawa2026ThirdDerivative",
-            "Nishikawa2010Diffusion",
-            "AnderssonMarsSimon2005",
-            "AnderssonMetzger2009",
-            "Wald1984",
-            "Halsey1986",
-            "Falconer2014",
-            "V5Conservative",
-            "V5RH",
-            "V5DLMF",
-            "V5Middle",
-            "V5LapidusSound",
-            "V5LapidusMaier",
-            "V5Terras",
-            "V9Rockafellar1970",
-            "V9Hopf1950",
-            "V9Cole1951",
-            "V9Aurenhammer1987",
-            "V9ValageasBernardeau2011",
-            "Modica1987",
-            "V9OhtaKawasaki1986",
-            "EdelsbrunnerHarer2010",
-            "BekensteinMilgrom1984",
-            "V9Gurbatov1989",
-            "V9Vergassola1994",
-            "V9Hidding2012",
-            "V10Milgrom1999",
-            "V10McGaugh2016",
-            "V10Hees2014",
-            "V10Desmond2024",
-            "V10SkordisZlosnik2021",
-            "V10Park2026",
-            "V10FourGolubitsky1988",
-            "V10FourCrandall1971",
-            "V10FourHogg1999"
-          ],
-          "new_reference_keys": [
-            "V10FourGolubitsky1988",
-            "V10FourCrandall1971",
-            "V10FourHogg1999"
-          ],
-          "issues": [],
-          "out_of_page_text_blocks": [],
-          "pdf_sha256": "45e8a7e69081263e46effa66ced623eac4e41d8d11b0b486e7f61427bda5da42",
-          "visual_review": "Confirmed rendered-page review of the final title, nonlinear periodic branch derivation, coefficients, numerical controls, joint registration, conclusions and reference layout.",
-          "visual_review_pages": [
-            1,
-            2,
-            31,
-            32,
-            33,
-            34,
-            35,
-            36,
-            39,
-            40,
-            41,
-            43,
-            44
-          ],
-          "visual_review_pdf_hash_verified_when_available": true,
-          "supplement_verification_checks_passed": 12,
-          "supplement_script_sha256": "9fdc56b3f93fb569b3822601cdc986e4ebc1b6ae64df35a330c04066a75d237f",
-          "supplement_protocol_with_execution_notes_sha256": "b7adae15a7c33ecb3797ef6b5575b0d94bc80c12e6c9bfd04956d7eea9def527",
-          "initial_pre_coefficient_protocol_sha256": "47729c0dd38c9a0c7aa51d5c249609bc2a2dd32c3888f55bba9a868bd343846f",
-          "numerical_suite_complete": true,
-          "numerical_suite_complete_scope": "Completion of this numerical control suite only; physical Gate-0 registration remains incomplete.",
-          "local_periodic_feedback_branch_proved": true,
-          "local_periodic_feedback_branch_solved": true,
-          "physical_density_feedback_solved": false,
-          "physical_execution_ready": false
-        },
-        "preservation": {
-          "all_original_nonblank_lines_preserved_in_order": true,
-          "missing_original_lines": [],
-          "commented_original_lines": [
-            "\\date{29 November 2026, V10.3: spectral thresholds and external-field registration}",
-            "C2 & Convex cellular readout & Conditional scalar/measure comparisons and executed 2D/3D fixtures; production source assignment, density feedback and sharp-observable convergence remain open.\\\\",
-            "Nonuniform coupled closure and the physical quadrupole remain uncomputed."
-          ],
-          "section_order_unchanged": true,
-          "external_links_unchanged": true,
-          "numbered_equations_unchanged": true,
-          "all_existing_labels_preserved_in_order": true,
-          "new_labels": [],
-          "bibliography_original_lines_preserved": true,
-          "missing_original_bibliography_lines": [],
-          "commented_original_bibliography_lines": [
-            " year={2026}, note={V10 revised, 28 November 2026; convex cellular readouts, prescribed-source verification and conservative registration; CC BY 4.0 manuscript}",
-            " note={V10 revised, 28 November 2026; complete manuscript and reproducibility package, CC BY 4.0}"
-          ],
-          "existing_bibliography_keys_and_order_preserved": true,
-          "bibliography_three_registered_keys_appended": true,
-          "bibliography_revision_notes_updated": true,
-          "prior_reference_order_is_exact_prefix": true,
-          "exactly_three_references_added": true,
-          "expected_numbered_reference_count": true,
-          "prior_reference_inventory_records_preserved": true,
-          "prior_scientific_assets_byte_identical": true,
-          "preserved_scientific_assets": [
-            "tcgs_v10_complete_geometry_verification.py",
-            "tcgs_v10_geometry_closure_results.json",
-            "tcgs_v10_geometry_closure_fields.npz",
-            "tcgs_v10_geometry_closure.png",
-            "convex_hull_shadow_foam_v9.py",
-            "convex_hull_shadow_foam_v9_results.json",
-            "convex_hull_shadow_foam_v9_fields.npz",
-            "convex_hull_shadow_foam_v9.png",
-            "convex_hull_shadow_foam_v9_figure.pdf",
-            "tcgs_constitutive_control_comparison.py",
-            "tcgs_constitutive_control_comparison_results.json",
-            "tcgs_constitutive_control_comparison_protocol.json",
-            "tcgs_constitutive_control_comparison.png",
-            "tcgs_constitutive_control_comparison.pdf",
-            "NUMERICAL_CONTROL_SUMMARY.md",
-            "constitutive_feedback_registration_v10_2.json",
-            "CONSTITUTIVE_FEEDBACK_POLICY_V10_2.md",
-            "tcgs_feedback_spectrum_external_field.py",
-            "tcgs_feedback_spectrum_external_field_protocol.json",
-            "tcgs_feedback_spectrum_external_field_results.json",
-            "tcgs_feedback_spectrum_external_field.png",
-            "tcgs_feedback_spectrum_external_field.pdf",
-            "SPECTRAL_EXTERNAL_FIELD_CONTROL_SUMMARY.md",
-            "feedback_boundary_background_registration_v10_3.json",
-            "FEEDBACK_BOUNDARY_BACKGROUND_POLICY_V10_3.md",
-            "GEOMETRY_SPECTRAL_EXTERNAL_FIELD_REVIEW_V10_3.md"
-          ],
-          "all_other_prior_files_and_history_byte_identical": true,
-          "unexpected_prior_file_changes": [],
-          "historical_126_row_ledger_byte_prefix_preserved": true,
-          "prior_numerical_summary_blocks_preserved": true,
-          "arithmetic_sources_byte_identical": true
-        }
-      }
+    "companion_build_verification.json": {
+      "path": "verification/v10_11/companion_build_verification.json",
+      "bytes": 3720,
+      "sha256": "e76c307ce8d746e07f10d078d547256b1602096a320922ea791ff9a5cc586f51"
     },
-    "source_inventory": {
-      "path": "reference_papers/reference_inventory.json",
-      "sha256": "5a0bd68b320ccfd19fba7f7d9a9b10acc42b7d5557d05850b4630b011752d671",
-      "historical_source_entries_preserved": true,
-      "new_bibliographic_keys": [
-        "V10FourCrandall1971",
-        "V10FourGolubitsky1988",
-        "V10FourHogg1999"
-      ],
-      "third_party_publication_pdfs_included": false
+    "final_pixel_comparison.json": {
+      "path": "verification/v10_11/final_pixel_comparison.json",
+      "bytes": 347,
+      "sha256": "e8182919cd9a1f33b237e68d4674d9ae9c8a79cef3f144b527d2ded5dd36ce4e"
     },
-    "numerical_provenance": {
-      "python": "3.12.14",
-      "numpy": "2.3.5",
-      "scipy": "1.17.0",
-      "script_sha256": "9fdc56b3f93fb569b3822601cdc986e4ebc1b6ae64df35a330c04066a75d237f",
-      "protocol_with_execution_notes_sha256": "b7adae15a7c33ecb3797ef6b5575b0d94bc80c12e6c9bfd04956d7eea9def527",
-      "initial_pre_coefficient_protocol_sha256": "47729c0dd38c9a0c7aa51d5c249609bc2a2dd32c3888f55bba9a868bd343846f",
-      "unchanged_engine_sha256": "93c19e7555d1765218efa49982c48073160d9547db3af5c2fc3b2f94c81e964e"
+    "methods_FINAL_DOCUMENT_VALIDATION.json": {
+      "path": "verification/v10_11/methods_FINAL_DOCUMENT_VALIDATION.json",
+      "bytes": 1307,
+      "sha256": "f962849c7a0b9356a5567dadd62018bb1aee35e8dbeba4730278da37c6fd2549"
     },
-    "source_documents_and_archives_excluded": true
+    "methods_build_verification.json": {
+      "path": "verification/v10_11/methods_build_verification.json",
+      "bytes": 3687,
+      "sha256": "4e3d7574e937c0dd13cd18ffc9517808e4077cf7c5af0b8f802e92aa47565f1b"
+    },
+    "preservation_report.md": {
+      "path": "verification/v10_11/preservation_report.md",
+      "bytes": 1570,
+      "sha256": "39c7fd41286727f8cb07e9135b7963d10276a35fd80343275b8ae7c037b66a38"
+    },
+    "preservation_summary.json": {
+      "path": "verification/v10_11/preservation_summary.json",
+      "bytes": 1483,
+      "sha256": "f4694a5e1d7225ac1b21150bd2ee74c79c1ec8cb85870cff218c5347cf2942f5"
+    },
+    "review_summary.md": {
+      "path": "verification/v10_11/review_summary.md",
+      "bytes": 2069,
+      "sha256": "42afc7da67433fc3713dbad5cee7bbe73ee9b3e39bccb1e1b61657b7a7475e87"
+    },
+    "scientific_review.json": {
+      "path": "verification/v10_11/scientific_review.json",
+      "bytes": 4976,
+      "sha256": "59c499943a37a8e6bbfd1c3bdb1536c5917d15a15bd98e5fc46952bb0afbff46"
+    }
   },
   "files": [
     {
@@ -558,14 +774,19 @@
       "sha256": "56457817781c6cc7f7dc38e25c42727d1de201c568b24c9b035a131a042b89ff"
     },
     {
+      "path": "CHANGELOG_V10_11.md",
+      "bytes": 2811,
+      "sha256": "475cd99e75f27688764461a4b49d76c91058f51cbd66ce4afa07a1e54484e2d1"
+    },
+    {
       "path": "CITATION.cff",
-      "bytes": 4782,
-      "sha256": "e66476a68ef7f7c20973178458a196af61484819fdf89dc683c77bd5a3c7440a"
+      "bytes": 4281,
+      "sha256": "11e67f93eb9a54f0afe3d11b3bb35283200c71ce3f5f7078f57803c845c642b8"
     },
     {
       "path": "CLAIM_STATUS_LEDGER.csv",
-      "bytes": 58340,
-      "sha256": "4cbf08650ff2adc7df012daf876cd59f3bd16349f1ca6ecc6d9ca9b1c9ff7911"
+      "bytes": 63107,
+      "sha256": "ac17fc3f24ba01647d9a9b988d1623d7aa4211ae0e79dfc3957de8a28a1cdff0"
     },
     {
       "path": "CLAIM_STATUS_VOCABULARY.csv",
@@ -581,6 +802,11 @@
       "path": "CONSTITUTIVE_METRIC_READOUT_SUMMARY.md",
       "bytes": 8283,
       "sha256": "4d359f349c98df02f51e0b9dadb33f5a9c2f67d8a5d63a5a2f918b1f0c44dd5d"
+    },
+    {
+      "path": "DUALITY_MORPHOLOGY_CONTROL_SUMMARY.md",
+      "bytes": 6716,
+      "sha256": "f1488cb48591c866a7305ab7326d82ef40f37e869edaac7f822ba2a909b1782b"
     },
     {
       "path": "FEEDBACK_BOUNDARY_BACKGROUND_POLICY_V10_3.md",
@@ -659,13 +885,18 @@
     },
     {
       "path": "NUMERICAL_RESULTS_SUMMARY.json",
-      "bytes": 1301491,
-      "sha256": "3b8c3f5637e7565239aa25cd5044ea47b80bf722736b56a6f643df56cb12e49c"
+      "bytes": 1332101,
+      "sha256": "21f4858a108484526f14f2d404c0d1c3d5dc73e8422f66e6690f34f2ca470bfe"
     },
     {
       "path": "README.md",
-      "bytes": 43275,
-      "sha256": "094d63eef2fc9b4e048abe6b5c5e6d86bb95b79bd417d68ca27d3f839d5ab5be"
+      "bytes": 46642,
+      "sha256": "41f2f8fb513d83de156cede684a4f45e192c7647fe36e6218f5887a6c399a74d"
+    },
+    {
+      "path": "README_V10_10_CLOSURE.md",
+      "bytes": 5972,
+      "sha256": "c66bbfbc3091fbcf593434661a6400d06d5ba07a22299953ff6c0acb689bd8f7"
     },
     {
       "path": "SPECTRAL_EXTERNAL_FIELD_CONTROL_SUMMARY.md",
@@ -678,9 +909,24 @@
       "sha256": "bb99f4e85f92686daf8653436ddbb66ca723cef0e530fef08d2f549bac9e9e1f"
     },
     {
+      "path": "V10_10_RESULTS_REVIEW.md",
+      "bytes": 19448,
+      "sha256": "8f8fc63e5ff2dc0a770f6b290ceaa8788cfdbd68e241d3e1bccddbdde341354f"
+    },
+    {
+      "path": "V10_11_SCOPE_REVIEW.md",
+      "bytes": 7321,
+      "sha256": "5353a85b524c6635c19570a4c5c3305652d5794f227d02d7368e9151c7feef4c"
+    },
+    {
       "path": "VERSION",
-      "bytes": 68,
-      "sha256": "de1196fd6aeb2f4e8c78eb67cb92a252897c0b2665c1ac4db74d0e3666b1fc66"
+      "bytes": 98,
+      "sha256": "799fdb4ce69c966f2a644560b955f04b8ecbd164ff75cbd7c1536d5d013ed5ec"
+    },
+    {
+      "path": "appendix_scope_registration_v10_11.json",
+      "bytes": 6728,
+      "sha256": "a955d9806842d6ca661b19949cae06aea4d3a2a9c5e961074b361a333ce59a55"
     },
     {
       "path": "code/consistency_recipe_audit.py",
@@ -833,6 +1079,31 @@
       "sha256": "c3751648cbaea5b12acfbf58a0a61b0b65188a0c9c6f03b0a486410ffe56739b"
     },
     {
+      "path": "data/v10_10_submitted/README_V10_10_CLOSURE.md",
+      "bytes": 2009,
+      "sha256": "cb09bc71180e9b6cd8a098997c10e08135312606d4e406a27ff259412439ec0e"
+    },
+    {
+      "path": "data/v10_10_submitted/tcgs_v10_10_duality_morphology_and_torus_em.png",
+      "bytes": 351418,
+      "sha256": "1df6e5ca83e7ceb048635bb0dd6411189f77e28be40d84ecb8f3f2477476e8f7"
+    },
+    {
+      "path": "data/v10_10_submitted/tcgs_v10_10_duality_morphology_and_torus_em.py",
+      "bytes": 15915,
+      "sha256": "5ac1ecd95bfe50636e1eb0489c21670676de487ea44b2a430df26482fb775a7e"
+    },
+    {
+      "path": "data/v10_10_submitted/tcgs_v10_10_duality_morphology_protocol.json",
+      "bytes": 284,
+      "sha256": "b55d4b0b60828c629dec29a58fb03db1eec68ae15a1eee09239453ffeb516255"
+    },
+    {
+      "path": "data/v10_10_submitted/tcgs_v10_10_duality_morphology_results.json",
+      "bytes": 1498,
+      "sha256": "df831e1c4f56043765196936a3fe8f77d07b137f544ad016d88f353f7aa09d69"
+    },
+    {
       "path": "data/v10_submitted/README.txt",
       "bytes": 465,
       "sha256": "cc8ccd848bd69f4dd43975e42922073eea8157e1c3d2581f6f3a1f28fb566552"
@@ -851,6 +1122,11 @@
       "path": "data/z1_fixture_summary.csv",
       "bytes": 876,
       "sha256": "68a66c90c128cb8dbd8ab4fbbdd027b4c870a8c531223e3d96bb140f332f03f1"
+    },
+    {
+      "path": "duality_morphology_registration_v10_10.json",
+      "bytes": 33824,
+      "sha256": "f5000caff53383f37b5588a62b1bf16130f5163c9ab56dd183ece631c29b4bc2"
     },
     {
       "path": "environment.yml",
@@ -904,28 +1180,28 @@
     },
     {
       "path": "metadata/methods/CITATION.cff",
-      "bytes": 4846,
-      "sha256": "5a5795cd8ea7cc113c5c62ffb8db2d62f03fb5649564a78570bfbc2d067e871c"
+      "bytes": 4382,
+      "sha256": "773fad04b52a44372a851cd990ea27213afbfec4724ee7331b9e68a68753c2f9"
     },
     {
       "path": "metadata/methods/CLAIM_STATUS_LEDGER.csv",
-      "bytes": 58415,
-      "sha256": "3571266f5706e88732873106d5241901089c5f27990db4f0c34972f1d8e8364d"
+      "bytes": 63182,
+      "sha256": "ce8218f3d1b2e9595154626eb1a1b4de2ccbf85aaf84998b5a7581e37073013b"
     },
     {
       "path": "metadata/methods/NUMERICAL_RESULTS_SUMMARY.json",
-      "bytes": 1305429,
-      "sha256": "a1bb363395f1d386bdba45543ac3d091d41e9f8a2e2c058e122544dd6f1c1e5f"
+      "bytes": 1336039,
+      "sha256": "23861da84d4c947ed4b029e05135e8e4fb5a1ab2df4169535ec55f9565d67497"
     },
     {
       "path": "metadata/methods/zenodo.json",
-      "bytes": 4105,
-      "sha256": "ef54951e4e6a16ce84620ca44ad25f0dd32d2664a6df9b979d345bc2e4f16754"
+      "bytes": 3863,
+      "sha256": "36a30fbaeb3e21ae7dc9b8d066a4c93fe558e6f05cec32b2ccd9dc2d25b82bfd"
     },
     {
       "path": "papers/TCGS_conservative_discrete_source_to_readout_FINAL_AMENDED_V9B.pdf",
-      "bytes": 2781625,
-      "sha256": "72a117c1a98c8a17d59e74f14778da7928b799d5b50960fe521cbd68e0a5b575"
+      "bytes": 2799406,
+      "sha256": "f9b08ab7c59486e6d631e10b60458190d0ff905b202d699cb94c98277ff4eb92"
     },
     {
       "path": "papers/TCGS_periodic_feedback_bifurcation_supplement.pdf",
@@ -939,8 +1215,8 @@
     },
     {
       "path": "papers/reciprocal_fractal_foam_core_companion_FINAL_AMENDED_V9B.pdf",
-      "bytes": 3638918,
-      "sha256": "f8b80ee3fb120376e3f20e37d73eeaa729d43075e10a103b9cbe878ffaa458d2"
+      "bytes": 3718004,
+      "sha256": "bc022f711e9a7b2c6cb54fe9caae64bd59ac4036f4d67ab3fbf2fb6383d96094"
     },
     {
       "path": "reference_papers/README.txt",
@@ -959,8 +1235,8 @@
     },
     {
       "path": "references/TCGS_conservative_discrete_source_to_readout_FINAL_AMENDED_V9B_references.bib",
-      "bytes": 23571,
-      "sha256": "9d9a211e9a0ab4413fdd1d1f996fc65ddc60c92381e26fe96d9747820fd70836"
+      "bytes": 25724,
+      "sha256": "6bcc232e855fb9d9c3e2c6a17f7f496fa44175271b25a0e6bfc5fafb6f11442f"
     },
     {
       "path": "references/TCGS_periodic_feedback_bifurcation_supplement_references.bib",
@@ -969,13 +1245,18 @@
     },
     {
       "path": "references/reciprocal_fractal_foam_core_companion_FINAL_AMENDED_V9B_references.bib",
-      "bytes": 44778,
-      "sha256": "20f91f8ebafdbf835edf9b90cd29acec5b597365e2c269cd8d43e2e2eb38fe2f"
+      "bytes": 47369,
+      "sha256": "1f2f3c411d69c322e80cd3722266739287f730cfc45b4f908955b494d264285f"
     },
     {
       "path": "requirements-arithmetic.txt",
       "bytes": 41,
       "sha256": "4b9e8258d2945cac6b69a295c9871188b18adf1233b8920bc0677d86dfc5e723"
+    },
+    {
+      "path": "requirements-v10_10.txt",
+      "bytes": 130,
+      "sha256": "b90443878db408610a71de8ee457743469a87f1777e99be4284e52d0ef6f5d2e"
     },
     {
       "path": "requirements.txt",
@@ -1108,6 +1389,36 @@
       "sha256": "99a82e440b1a43dcf7046af3dec4015fbfeedc7a467fa71f7da72874f3346a54"
     },
     {
+      "path": "tcgs_v10_10_duality_morphology_and_torus_em.pdf",
+      "bytes": 49742,
+      "sha256": "9dec6c0d94fe6bfb8d62ad14562eb00efd38be701e7efe0078c6f7f08b6d755e"
+    },
+    {
+      "path": "tcgs_v10_10_duality_morphology_and_torus_em.png",
+      "bytes": 224374,
+      "sha256": "2fdf7663e63cd0b1db25302863fe2a2e9b6735b8dfc66c8ba4f6fda28b57f534"
+    },
+    {
+      "path": "tcgs_v10_10_duality_morphology_and_torus_em.py",
+      "bytes": 23101,
+      "sha256": "c3a79052b68866e7d32fae52e402d637147333a4a8601bbeb51f54e4cf249a61"
+    },
+    {
+      "path": "tcgs_v10_10_duality_morphology_frozen_inputs.npz",
+      "bytes": 628737,
+      "sha256": "3fc43eadc10e19707debb50c17bb09e7cc21cc615ec7e55751036edcba00f9f1"
+    },
+    {
+      "path": "tcgs_v10_10_duality_morphology_protocol.json",
+      "bytes": 2711,
+      "sha256": "e9be3c4b4131bc04d0386091828bb34916c57b8b89dac742ae49278fd309f187"
+    },
+    {
+      "path": "tcgs_v10_10_duality_morphology_results.json",
+      "bytes": 26834,
+      "sha256": "3e919eb2a0a8ec31e5a61183b173828dfa76f246edc4824dd17eb75e0d8728c2"
+    },
+    {
       "path": "tcgs_v10_complete_geometry_verification.py",
       "bytes": 25690,
       "sha256": "93c19e7555d1765218efa49982c48073160d9547db3af5c2fc3b2f94c81e964e"
@@ -1126,6 +1437,66 @@
       "path": "tcgs_v10_geometry_closure_results.json",
       "bytes": 16054,
       "sha256": "f8085dce428390d1ef6870982f5d9fbb221bf03b0a07117101e98a68a7002ea2"
+    },
+    {
+      "path": "v10_10_independent_verification.py",
+      "bytes": 3999,
+      "sha256": "0ab731d63fc855898274852f1227376bd3f6533222801768d0dd0b8eb1221fd5"
+    },
+    {
+      "path": "verification/v10_10_controls/v10_10_independent_verification.json",
+      "bytes": 1282,
+      "sha256": "fc4003c9bf351b8ed22ebad870b901f7aa25a8ec866e86432b963883fbfc3d8f"
+    },
+    {
+      "path": "verification/v10_10_controls/v10_10_submitted_reproduction_comparison.json",
+      "bytes": 5222,
+      "sha256": "96ff5f861aae77a313e8296b6b53e98b1c578ab4d281d6c9676eeff741a6227b"
+    },
+    {
+      "path": "verification/v10_11/companion_FINAL_DOCUMENT_VALIDATION.json",
+      "bytes": 1678,
+      "sha256": "4ccc1809cf8f1142671347070a060db6df089209c0150f8b40160ad890d4e01f"
+    },
+    {
+      "path": "verification/v10_11/companion_build_verification.json",
+      "bytes": 3720,
+      "sha256": "e76c307ce8d746e07f10d078d547256b1602096a320922ea791ff9a5cc586f51"
+    },
+    {
+      "path": "verification/v10_11/final_pixel_comparison.json",
+      "bytes": 347,
+      "sha256": "e8182919cd9a1f33b237e68d4674d9ae9c8a79cef3f144b527d2ded5dd36ce4e"
+    },
+    {
+      "path": "verification/v10_11/methods_FINAL_DOCUMENT_VALIDATION.json",
+      "bytes": 1307,
+      "sha256": "f962849c7a0b9356a5567dadd62018bb1aee35e8dbeba4730278da37c6fd2549"
+    },
+    {
+      "path": "verification/v10_11/methods_build_verification.json",
+      "bytes": 3687,
+      "sha256": "4e3d7574e937c0dd13cd18ffc9517808e4077cf7c5af0b8f802e92aa47565f1b"
+    },
+    {
+      "path": "verification/v10_11/preservation_report.md",
+      "bytes": 1570,
+      "sha256": "39c7fd41286727f8cb07e9135b7963d10276a35fd80343275b8ae7c037b66a38"
+    },
+    {
+      "path": "verification/v10_11/preservation_summary.json",
+      "bytes": 1483,
+      "sha256": "f4694a5e1d7225ac1b21150bd2ee74c79c1ec8cb85870cff218c5347cf2942f5"
+    },
+    {
+      "path": "verification/v10_11/review_summary.md",
+      "bytes": 2069,
+      "sha256": "42afc7da67433fc3713dbad5cee7bbe73ee9b3e39bccb1e1b61657b7a7475e87"
+    },
+    {
+      "path": "verification/v10_11/scientific_review.json",
+      "bytes": 4976,
+      "sha256": "59c499943a37a8e6bbfd1c3bdb1536c5917d15a15bd98e5fc46952bb0afbff46"
     },
     {
       "path": "verification/v10_9/FINAL_BUILD_QA_V10_9.md",
@@ -1159,53 +1530,15 @@
     },
     {
       "path": "zenodo.json",
-      "bytes": 4086,
-      "sha256": "eff8ce241fab7699c2f7720cc9a1ffe7384d5f3c4356b7e776201a5775a6d459"
+      "bytes": 3809,
+      "sha256": "cf796727a6c24f0a6b9a8851ad0d8a907efc45f17e81e05f1d4b129ad18a5227"
     }
   ],
-  "build_records": {
-    "FINAL_DOCUMENT_VALIDATION.json": {
-      "path": "verification/v10_9/FINAL_DOCUMENT_VALIDATION.json",
-      "bytes": 5649,
-      "sha256": "32be77f230b541f477ae78fe1b85c19f7f9c11369488ae8752e588c8e2c6176e"
-    },
-    "FINAL_BUILD_QA_V10_9.md": {
-      "path": "verification/v10_9/FINAL_BUILD_QA_V10_9.md",
-      "bytes": 3906,
-      "sha256": "56564fb21ff9b088a8bbe533b1e25348f679d91a2185384a235814ba99beb5b6"
-    },
-    "numerical_preservation.json": {
-      "path": "verification/v10_9/numerical_preservation.json",
-      "bytes": 97048,
-      "sha256": "4217512bb2f378f089aaff44faa86c04e50644d61a4b1c41a95f8321a78cb088"
-    },
-    "methods_build.json": {
-      "path": "verification/v10_9/methods_build.json",
-      "bytes": 4158,
-      "sha256": "648cebd073baa4c374cb6abfbca220e85ed964a23a281609d798c385c731063e"
-    },
-    "companion_build.json": {
-      "path": "verification/v10_9/companion_build.json",
-      "bytes": 4119,
-      "sha256": "594f201ca240dac3b22ca71e03e5a9127ca4bf2b4bb3958b01b71b74dd6ab854"
-    },
-    "supplement_II_build.json": {
-      "path": "verification/v10_9/supplement_II_build.json",
-      "bytes": 3994,
-      "sha256": "8d893096fc21520a5c5049c59bd6ad305c6307bd41985cb35d6099b67a9b195e"
-    }
-  },
-  "source_inventory": {
-    "path": "reference_papers/reference_inventory.json",
-    "bytes": 3810,
-    "sha256": "08aa190a2db3884e69da59baf118956c71831164b7df3602e02cda9c475dbb9c",
-    "third_party_publication_pdfs_included": false
-  },
   "bibliographies": [
     {
       "path": "references/TCGS_conservative_discrete_source_to_readout_FINAL_AMENDED_V9B_references.bib",
-      "bytes": 23571,
-      "sha256": "9d9a211e9a0ab4413fdd1d1f996fc65ddc60c92381e26fe96d9747820fd70836"
+      "bytes": 25724,
+      "sha256": "6bcc232e855fb9d9c3e2c6a17f7f496fa44175271b25a0e6bfc5fafb6f11442f"
     },
     {
       "path": "references/TCGS_periodic_feedback_bifurcation_supplement_references.bib",
@@ -1214,8 +1547,8 @@
     },
     {
       "path": "references/reciprocal_fractal_foam_core_companion_FINAL_AMENDED_V9B_references.bib",
-      "bytes": 44778,
-      "sha256": "20f91f8ebafdbf835edf9b90cd29acec5b597365e2c269cd8d43e2e2eb38fe2f"
+      "bytes": 47369,
+      "sha256": "1f2f3c411d69c322e80cd3722266739287f730cfc45b4f908955b494d264285f"
     }
   ]
 }

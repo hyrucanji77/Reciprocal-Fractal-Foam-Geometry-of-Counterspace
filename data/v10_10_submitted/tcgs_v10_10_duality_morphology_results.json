@@ -1,0 +1,49 @@
+{
+  "compton_schwarzschild_duality": {
+    "m_star_kg": 1.5389714820716337e-08,
+    "r_star_m": 2.2857297750934068e-35,
+    "product_identity_rel_err": 2.220446049250313e-16,
+    "involution_rel_err": 1.1102230246251565e-16,
+    "exchange_rS_to_lambdaC_rel_err": 2.220446049250313e-16,
+    "exchange_lambdaC_to_rS_rel_err": 1.1102230246251565e-16,
+    "fixed_point_rel_err": 2.220446049250313e-16,
+    "log_convex_wedge_err": 2.2204460492503136e-16
+  },
+  "unified_3d_morphology_preflight_N33": {
+    "isolated_bubble_4d_cylinder": {
+      "min_psi": 0.018315638888734182,
+      "min_hessian_eig": 0.624107,
+      "mass_err": 3.121281011431165e-12,
+      "min_rho": 0.246701,
+      "max_rho": 1.1155
+    },
+    "toroidal_donut_S1": {
+      "min_psi": 0.01831560446928693,
+      "min_hessian_eig": 0.467233,
+      "mass_err": 4.073485326827608e-09,
+      "min_rho": 0.218024,
+      "max_rho": 2.1683
+    },
+    "thin_filament_line": {
+      "min_psi": 0.018315599789506077,
+      "min_hessian_eig": 0.455772,
+      "mass_err": 0.0,
+      "min_rho": 0.211802,
+      "max_rho": 1.3505
+    },
+    "multiscale_foam_3d": {
+      "min_psi": 0.04412713503175196,
+      "min_hessian_eig": 0.543817,
+      "mass_err": 1.1880776251693703e-07,
+      "min_rho": 0.316014,
+      "max_rho": 2.4125
+    },
+    "mixed_singular_domain": {
+      "min_psi": 0.037958729543319726,
+      "min_hessian_eig": 0.534901,
+      "mass_err": 7.121823153433127e-08,
+      "min_rho": 0.316416,
+      "max_rho": 2.2926
+    }
+  }
+}

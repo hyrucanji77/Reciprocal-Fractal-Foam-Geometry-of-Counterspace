@@ -1,0 +1,64 @@
+{
+  "version": "V10.10 amended prescribed-fixture controls",
+  "written_utc": "2026-11-30T14:00:10.287290+00:00",
+  "written_before_this_amended_execution": true,
+  "independent_preregistration": false,
+  "provenance_note": "Thresholds and extra checks declared after inspecting the submitted results; no pre-observation or independent preregistration is asserted.",
+  "grid": {
+    "N": 33,
+    "L": 6.283185307179586,
+    "parity": "odd",
+    "refinement_grids": [
+      33,
+      65,
+      97
+    ]
+  },
+  "operator_parameters": {
+    "lambda": 0.12,
+    "nu": 0.25,
+    "osc_norm": 2.0
+  },
+  "source_policy": "Freeze normalized N33 trigonometric interpolants; resample their Fourier coefficients without random regeneration or renormalization.",
+  "source_is_physically_registered": false,
+  "torus_geometry": {
+    "major_radius_R0": 1.2,
+    "scalar_width": 0.38,
+    "cochain_envelope_width": 0.65,
+    "axis_denominator_epsilon": 1e-12
+  },
+  "seed": 20261130,
+  "legacy_fixture_key_meanings": {
+    "isolated_bubble_4d_cylinder": "Localized Gaussian input",
+    "toroidal_donut_S1": "Ring-shaped input",
+    "thin_filament_line": "Transverse Gaussian input (z-invariant)",
+    "multiscale_foam_3d": "Band-limited multiscale input",
+    "mixed_singular_domain": "Mixed prescribed input"
+  },
+  "thresholds": {
+    "algebra_max_abs_or_relative": 1e-13,
+    "cochain_identity_max_abs": 1e-11,
+    "exact_sector_period_max_abs": 1e-11,
+    "sampled_heat_and_hessian_minimum_strictly_greater_than": 0.0,
+    "finest_raw_mass_error": 1e-08,
+    "finest_chain_rule_relative_hessian_error": 1e-05,
+    "independent_determinant_max_absolute_error": 1e-12
+  },
+  "refinement_scope": "Finite-grid consistency diagnostics; no rigorous continuum-error or global convexity certificate and no output topology extraction.",
+  "no_density_renormalization": true,
+  "weighted_coclosure_or_interface_solve": false,
+  "submitted_input_hashes": {
+    "tcgs_v10_10_duality_morphology_and_torus_em.py": "5ac1ecd95bfe50636e1eb0489c21670676de487ea44b2a430df26482fb775a7e",
+    "tcgs_v10_10_duality_morphology_results.json": "df831e1c4f56043765196936a3fe8f77d07b137f544ad016d88f353f7aa09d69",
+    "tcgs_v10_10_duality_morphology_protocol.json": "b55d4b0b60828c629dec29a58fb03db1eec68ae15a1eee09239453ffeb516255"
+  },
+  "runtime": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "numpy": "2.3.5",
+    "matplotlib": "3.10.8",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "float_dtype": "float64"
+  },
+  "runtime_sha256": "9b4a6934b1cbc832b5cc0b45ed4bbb4c15029dd948f75fe4e3cfb3e08e8375a2",
+  "executed_driver_sha256": "c3a79052b68866e7d32fae52e402d637147333a4a8601bbeb51f54e4cf249a61"
+}

@@ -1,0 +1,18 @@
+{
+  "version": "V10.10",
+  "grid": {
+    "N": 33,
+    "L": 6.283185307179586,
+    "parity": "odd"
+  },
+  "operator_parameters": {
+    "lambda": 0.12,
+    "nu": 0.25,
+    "osc_norm": 2.0
+  },
+  "torus_geometry": {
+    "major_radius_R0": 1.2,
+    "width": 0.38
+  },
+  "seed": 20261130
+}
