@@ -1,28 +1,20 @@
 cff-version: 1.2.0
-message: Please cite the relevant manuscript, V10.11 attribution, dimensional scope, and appendix placement. This
+message: Please cite the relevant manuscript, V10.12 adopted foundations and application scope. This
   preprint revision has no assigned DOI. CC BY 4.0 applies to authored material; cited publications retain their
   own rights.
 title: 'Conservative Discrete Source-to-Readout Maps in Four Dimensions: Accountability Conditions, Median-Dual
   Geometry, Convex-Hull Cellular Readouts, Singular-Orbit Topology, and Boundary Completion, with a TCGS–SEQUENTION
   Application'
 type: software
-version: 10.0.11-predeposit
+version: 10.0.12-predeposit
 date-released: '2026-11-30'
 authors:
 - family-names: Arellano-Peña
   given-names: Henry
   email: harellano@unal.edu.co
 license: CC-BY-4.0
-abstract: V10.11 is a surgical attribution and scope revision under TCGS–SEQUENTION Core19. The auxiliary reciprocal-scale
-  and prescribed-morphology material is moved to companion Appendix A and methods Appendix F; methods Section
-  14.10 retains a short registration summary. The mass involution is explicitly attributed to the established
-  Compton–Schwarzschild/BHUP literature, with the exact coefficients stated as a normalization convention. Its
-  dimensional restriction is qualified by the stipulated inverse-mass Compton law and the three-spatial-dimensional
-  carrier radius. Lake–Carr effective localization alternatives are distinguished, and the four-dimensional source
-  is not assigned a Lorentzian 4+1 black-hole model. A short heat-minimum clarification separates the strict continuum
-  maximum principle from sampled spectral collocation diagnostics. Existing numerical results, source inputs,
-  Supplement II and the arithmetic supplement remain unchanged. No simulation, continuation, new physical fixture
-  or empirical likelihood is run. Physical Gate 0 and isolated nonlinear self-source existence remain open.
+abstract: >-
+  The methods and companion papers adopt the foundational logical derivation and A1–A4 source–Shadow architecture of TCGS–SEQUENTION as their starting point. They develop conservative source-to-readout constructions and state the mathematical and physical registration requirements specific to those constructions.
 keywords:
 - TCGS-SEQUENTION
 - 4D-Counterduction
@@ -95,9 +87,7 @@ preferred-citation:
     email: harellano@unal.edu.co
   year: 2026
   month: 11
-  version: V10.11 attribution, dimensional scope, and appendix placement
-  notes: V10.11, 30 November 2026; package 10.0.11-predeposit. Attribution, carrier-dimensional scope and appendix
-    relocation; previous equations and reference numbers preserved. The numerical record, Supplement II and arithmetic
-    remain unchanged. No physical registration or isolated existence claim is added.
+  version: V10.12 adopted foundations and application scope
+  notes: V10.12, 30 November 2026. Equations, reference numbering, numerical records and supplements retained.
 repository-code: https://github.com/hyrucanji77/Reciprocal-Fractal-Foam-Geometry-of-Counterspace
 url: https://github.com/hyrucanji77/Reciprocal-Fractal-Foam-Geometry-of-Counterspace

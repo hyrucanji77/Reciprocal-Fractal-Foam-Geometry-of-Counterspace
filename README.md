@@ -8,13 +8,13 @@
 NUEVO ESTANDAR BIOTROPICAL NEBIOT, Colombia  
 [harellano@unal.edu.co](mailto:harellano@unal.edu.co)
 
-**Version:** `10.0.11-predeposit` · **Accepted mathematical record:** V10.11, 30 November 2026 · **Supplements:** previously accepted versions, retained unchanged · **License:** [CC BY 4.0](LICENSE.txt)
+**Version:** `10.0.12-predeposit` · **Accepted mathematical record:** V10.12, 30 November 2026 · **Supplements:** previously accepted versions, retained unchanged · **License:** [CC BY 4.0](LICENSE.txt)
 
 This repository accompanies two papers on reciprocal-foam geometry, conservative four-dimensional discretization, and conditional convex scalar readouts, together with a separate arithmetic supplement and Supplement II on scalar feedback and isolated-domain compatibility. It contains the compiled PDFs, Python programs, numerical records, figures, bibliographies, and the claim-status ledger. **LaTeX source documents are not included.**
 
-## Accepted V10.11 update
+## V10.12 update
 
-The repository now contains the accepted V10.11 manuscripts and the cumulative supporting materials added since its V10.9 snapshot. The governing framework remains **TCGS–SEQUENTION Core19**. The papers retain their established filenames.
+The methods and companion papers adopt the foundational logical derivation and A1–A4 source–Shadow architecture of TCGS–SEQUENTION as their starting point. They develop conservative source-to-readout constructions and state the mathematical and physical registration requirements specific to those constructions. The papers retain their established filenames.
 
 | Document | Current extent |
 |---|---|
@@ -300,7 +300,7 @@ The manuscripts state the correspondence between the adhesion growth factor and 
 
 ## Citation and license
 
-Please cite the relevant main manuscript as **V10.11, 30 November 2026**, and repository/package version **10.0.11-predeposit** when using its code or numerical records. Supplement II and the arithmetic supplement retain their separately recorded revisions. The [CITATION.cff](CITATION.cff) file provides machine-readable citation metadata. **DOI deposition remains pending.**
+Please cite the relevant main manuscript as **V10.12, 30 November 2026**, and repository/package version **10.0.12-predeposit** when using its code or numerical records. Supplement II and the arithmetic supplement retain their separately recorded revisions. The [CITATION.cff](CITATION.cff) file provides machine-readable citation metadata. **DOI deposition remains pending.**
 
 Copyright © 2026 Henry Arellano-Peña. The authored manuscript material and supporting material are distributed under the [Creative Commons Attribution 4.0 International License](LICENSE.txt). Cited third-party works retain their own authorship and rights.
 

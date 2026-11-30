@@ -1,10 +1,10 @@
 {
   "repository": "https://github.com/hyrucanji77/Reciprocal-Fractal-Foam-Geometry-of-Counterspace",
-  "version": "10.0.11-predeposit",
-  "manuscript_revision": "V10.11 attribution, dimensional scope and appendix placement, 30 November 2026",
+  "version": "10.0.12-predeposit",
+  "manuscript_revision": "V10.12 adopted foundations and application scope, 30 November 2026",
   "publication_update_date": "2026-11-30",
-  "previous_repository_commit": "bebbcbbafcb1fe7baabcf6d948dd14e3861c083e",
-  "numerical_record_scope": "The previously executed V10.10 prescribed morphology and cochain controls are added to the repository. V10.11 adds literature attribution, dimensional and heat-minimum qualifications and appendix placement. No numerical control suite is rerun for this repository update.",
+  "previous_repository_commit": "3d33b1c2771ff381bef022577b9201c0bed10e22",
+  "numerical_record_scope": "V10.12 revises application scope and framework wording. Numerical records retain their original execution scope.",
   "new_numerical_execution_in_V10_9": false,
   "numerical_controls_rerun_for_repository_push": false,
   "mathematical_record_frozen_for_this_release": true,
@@ -43,7 +43,7 @@
   },
   "new_numerical_execution_for_repository_push": false,
   "new_control_suite_execution_in_V10_11": false,
-  "accepted_scientific_revision": "V10.11",
+  "accepted_scientific_revision": "V10.12",
   "github_release_created_by_this_update": false,
   "doi_work_deferred": true,
   "repository_visibility_changed": false,
@@ -667,19 +667,19 @@
     {
       "role": "methods",
       "path": "papers/TCGS_conservative_discrete_source_to_readout_FINAL_AMENDED_V9B.pdf",
-      "bytes": 2799406,
-      "sha256": "f9b08ab7c59486e6d631e10b60458190d0ff905b202d699cb94c98277ff4eb92",
+      "bytes": 3042501,
+      "sha256": "939d76ee11fbec3622bafb3c76643cacae457ab9a1bfd4169ed9025596747090",
       "pages": 116,
-      "revision": "V10.11",
+      "revision": "V10.12",
       "numbered_references": 53
     },
     {
       "role": "companion",
       "path": "papers/reciprocal_fractal_foam_core_companion_FINAL_AMENDED_V9B.pdf",
-      "bytes": 3718004,
-      "sha256": "bc022f711e9a7b2c6cb54fe9caae64bd59ac4036f4d67ab3fbf2fb6383d96094",
+      "bytes": 3835823,
+      "sha256": "3eb1eab126d9746f99cbca3bce45e7b58e45cca670a76339e221ebf27dd18d73",
       "pages": 53,
-      "revision": "V10.11",
+      "revision": "V10.12",
       "numbered_references": 62
     },
     {
@@ -700,73 +700,6 @@
       "revision": "V10 revised, 28 November 2026, unchanged"
     }
   ],
-  "authoritative_package_verification": {
-    "methods": {
-      "package_version": "10.0.11-predeposit",
-      "package_manifest_sha256": "0f71a7ade2139ea7367b0322074e1cecb44ccfa80a8719c42df360791056126b",
-      "compiled_pages": 116,
-      "numbered_references": 53,
-      "pdf_sha256": "f9b08ab7c59486e6d631e10b60458190d0ff905b202d699cb94c98277ff4eb92",
-      "final_build_issues": [],
-      "new_control_suite_execution": false
-    },
-    "companion": {
-      "package_version": "10.0.11-predeposit",
-      "package_manifest_sha256": "2b6ff61a644001915a19eb81a83e98bd4a2fdcb0041a3183e4adb1a89c0a4cf7",
-      "compiled_pages": 53,
-      "numbered_references": 62,
-      "pdf_sha256": "bc022f711e9a7b2c6cb54fe9caae64bd59ac4036f4d67ab3fbf2fb6383d96094",
-      "final_build_issues": [],
-      "new_control_suite_execution": false
-    }
-  },
-  "build_records": {
-    "companion_FINAL_DOCUMENT_VALIDATION.json": {
-      "path": "verification/v10_11/companion_FINAL_DOCUMENT_VALIDATION.json",
-      "bytes": 1678,
-      "sha256": "4ccc1809cf8f1142671347070a060db6df089209c0150f8b40160ad890d4e01f"
-    },
-    "companion_build_verification.json": {
-      "path": "verification/v10_11/companion_build_verification.json",
-      "bytes": 3720,
-      "sha256": "e76c307ce8d746e07f10d078d547256b1602096a320922ea791ff9a5cc586f51"
-    },
-    "final_pixel_comparison.json": {
-      "path": "verification/v10_11/final_pixel_comparison.json",
-      "bytes": 347,
-      "sha256": "e8182919cd9a1f33b237e68d4674d9ae9c8a79cef3f144b527d2ded5dd36ce4e"
-    },
-    "methods_FINAL_DOCUMENT_VALIDATION.json": {
-      "path": "verification/v10_11/methods_FINAL_DOCUMENT_VALIDATION.json",
-      "bytes": 1307,
-      "sha256": "f962849c7a0b9356a5567dadd62018bb1aee35e8dbeba4730278da37c6fd2549"
-    },
-    "methods_build_verification.json": {
-      "path": "verification/v10_11/methods_build_verification.json",
-      "bytes": 3687,
-      "sha256": "4e3d7574e937c0dd13cd18ffc9517808e4077cf7c5af0b8f802e92aa47565f1b"
-    },
-    "preservation_report.md": {
-      "path": "verification/v10_11/preservation_report.md",
-      "bytes": 1570,
-      "sha256": "39c7fd41286727f8cb07e9135b7963d10276a35fd80343275b8ae7c037b66a38"
-    },
-    "preservation_summary.json": {
-      "path": "verification/v10_11/preservation_summary.json",
-      "bytes": 1483,
-      "sha256": "f4694a5e1d7225ac1b21150bd2ee74c79c1ec8cb85870cff218c5347cf2942f5"
-    },
-    "review_summary.md": {
-      "path": "verification/v10_11/review_summary.md",
-      "bytes": 2069,
-      "sha256": "42afc7da67433fc3713dbad5cee7bbe73ee9b3e39bccb1e1b61657b7a7475e87"
-    },
-    "scientific_review.json": {
-      "path": "verification/v10_11/scientific_review.json",
-      "bytes": 4976,
-      "sha256": "59c499943a37a8e6bbfd1c3bdb1536c5917d15a15bd98e5fc46952bb0afbff46"
-    }
-  },
   "files": [
     {
       "path": ".gitignore",
@@ -779,9 +712,14 @@
       "sha256": "475cd99e75f27688764461a4b49d76c91058f51cbd66ce4afa07a1e54484e2d1"
     },
     {
+      "path": "CHANGELOG_V10_12.md",
+      "bytes": 564,
+      "sha256": "71ccc04c767f69b0f3fca684ea03834b564f68d084fb208fe3b5e3e397535969"
+    },
+    {
       "path": "CITATION.cff",
-      "bytes": 4281,
-      "sha256": "11e67f93eb9a54f0afe3d11b3bb35283200c71ce3f5f7078f57803c845c642b8"
+      "bytes": 3239,
+      "sha256": "57bb467d52653cdfa56445c57b91774fba396cb6e0d03de4704438290d39e922"
     },
     {
       "path": "CLAIM_STATUS_LEDGER.csv",
@@ -890,8 +828,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 46642,
-      "sha256": "41f2f8fb513d83de156cede684a4f45e192c7647fe36e6218f5887a6c399a74d"
+      "bytes": 46758,
+      "sha256": "eddcb3789b6b939f3924e8a7bbdee4093d51f639205ba267b0f0747722fb8be6"
     },
     {
       "path": "README_V10_10_CLOSURE.md",
@@ -1180,8 +1118,8 @@
     },
     {
       "path": "metadata/methods/CITATION.cff",
-      "bytes": 4382,
-      "sha256": "773fad04b52a44372a851cd990ea27213afbfec4724ee7331b9e68a68753c2f9"
+      "bytes": 3340,
+      "sha256": "8d945ce8b8ddded299e263dac4f5dd0405475fc58c820d9780da4155dc23f405"
     },
     {
       "path": "metadata/methods/CLAIM_STATUS_LEDGER.csv",
@@ -1200,8 +1138,8 @@
     },
     {
       "path": "papers/TCGS_conservative_discrete_source_to_readout_FINAL_AMENDED_V9B.pdf",
-      "bytes": 2799406,
-      "sha256": "f9b08ab7c59486e6d631e10b60458190d0ff905b202d699cb94c98277ff4eb92"
+      "bytes": 3042501,
+      "sha256": "939d76ee11fbec3622bafb3c76643cacae457ab9a1bfd4169ed9025596747090"
     },
     {
       "path": "papers/TCGS_periodic_feedback_bifurcation_supplement.pdf",
@@ -1215,8 +1153,8 @@
     },
     {
       "path": "papers/reciprocal_fractal_foam_core_companion_FINAL_AMENDED_V9B.pdf",
-      "bytes": 3718004,
-      "sha256": "bc022f711e9a7b2c6cb54fe9caae64bd59ac4036f4d67ab3fbf2fb6383d96094"
+      "bytes": 3835823,
+      "sha256": "3eb1eab126d9746f99cbca3bce45e7b58e45cca670a76339e221ebf27dd18d73"
     },
     {
       "path": "reference_papers/README.txt",
@@ -1235,8 +1173,8 @@
     },
     {
       "path": "references/TCGS_conservative_discrete_source_to_readout_FINAL_AMENDED_V9B_references.bib",
-      "bytes": 25724,
-      "sha256": "6bcc232e855fb9d9c3e2c6a17f7f496fa44175271b25a0e6bfc5fafb6f11442f"
+      "bytes": 25889,
+      "sha256": "b81ddb461e9aeedc1284208cebd3b7496efbc4ef506edd7c20b9907ddd72eb5e"
     },
     {
       "path": "references/TCGS_periodic_feedback_bifurcation_supplement_references.bib",
@@ -1245,8 +1183,8 @@
     },
     {
       "path": "references/reciprocal_fractal_foam_core_companion_FINAL_AMENDED_V9B_references.bib",
-      "bytes": 47369,
-      "sha256": "1f2f3c411d69c322e80cd3722266739287f730cfc45b4f908955b494d264285f"
+      "bytes": 47764,
+      "sha256": "942a48aeb0a67486a40908dbff0f11f25cbf719f2f4cfbf3241ef4ddce09161f"
     },
     {
       "path": "requirements-arithmetic.txt",
@@ -1537,8 +1475,8 @@
   "bibliographies": [
     {
       "path": "references/TCGS_conservative_discrete_source_to_readout_FINAL_AMENDED_V9B_references.bib",
-      "bytes": 25724,
-      "sha256": "6bcc232e855fb9d9c3e2c6a17f7f496fa44175271b25a0e6bfc5fafb6f11442f"
+      "bytes": 25889,
+      "sha256": "b81ddb461e9aeedc1284208cebd3b7496efbc4ef506edd7c20b9907ddd72eb5e"
     },
     {
       "path": "references/TCGS_periodic_feedback_bifurcation_supplement_references.bib",
@@ -1547,8 +1485,76 @@
     },
     {
       "path": "references/reciprocal_fractal_foam_core_companion_FINAL_AMENDED_V9B_references.bib",
-      "bytes": 47369,
-      "sha256": "1f2f3c411d69c322e80cd3722266739287f730cfc45b4f908955b494d264285f"
+      "bytes": 47764,
+      "sha256": "942a48aeb0a67486a40908dbff0f11f25cbf719f2f4cfbf3241ef4ddce09161f"
     }
-  ]
+  ],
+  "new_control_suite_execution_in_V10_12": false,
+  "v10_11_package_verification": {
+    "methods": {
+      "package_version": "10.0.11-predeposit",
+      "package_manifest_sha256": "0f71a7ade2139ea7367b0322074e1cecb44ccfa80a8719c42df360791056126b",
+      "compiled_pages": 116,
+      "numbered_references": 53,
+      "pdf_sha256": "f9b08ab7c59486e6d631e10b60458190d0ff905b202d699cb94c98277ff4eb92",
+      "final_build_issues": [],
+      "new_control_suite_execution": false
+    },
+    "companion": {
+      "package_version": "10.0.11-predeposit",
+      "package_manifest_sha256": "2b6ff61a644001915a19eb81a83e98bd4a2fdcb0041a3183e4adb1a89c0a4cf7",
+      "compiled_pages": 53,
+      "numbered_references": 62,
+      "pdf_sha256": "bc022f711e9a7b2c6cb54fe9caae64bd59ac4036f4d67ab3fbf2fb6383d96094",
+      "final_build_issues": [],
+      "new_control_suite_execution": false
+    }
+  },
+  "v10_11_build_records": {
+    "companion_FINAL_DOCUMENT_VALIDATION.json": {
+      "path": "verification/v10_11/companion_FINAL_DOCUMENT_VALIDATION.json",
+      "bytes": 1678,
+      "sha256": "4ccc1809cf8f1142671347070a060db6df089209c0150f8b40160ad890d4e01f"
+    },
+    "companion_build_verification.json": {
+      "path": "verification/v10_11/companion_build_verification.json",
+      "bytes": 3720,
+      "sha256": "e76c307ce8d746e07f10d078d547256b1602096a320922ea791ff9a5cc586f51"
+    },
+    "final_pixel_comparison.json": {
+      "path": "verification/v10_11/final_pixel_comparison.json",
+      "bytes": 347,
+      "sha256": "e8182919cd9a1f33b237e68d4674d9ae9c8a79cef3f144b527d2ded5dd36ce4e"
+    },
+    "methods_FINAL_DOCUMENT_VALIDATION.json": {
+      "path": "verification/v10_11/methods_FINAL_DOCUMENT_VALIDATION.json",
+      "bytes": 1307,
+      "sha256": "f962849c7a0b9356a5567dadd62018bb1aee35e8dbeba4730278da37c6fd2549"
+    },
+    "methods_build_verification.json": {
+      "path": "verification/v10_11/methods_build_verification.json",
+      "bytes": 3687,
+      "sha256": "4e3d7574e937c0dd13cd18ffc9517808e4077cf7c5af0b8f802e92aa47565f1b"
+    },
+    "preservation_report.md": {
+      "path": "verification/v10_11/preservation_report.md",
+      "bytes": 1570,
+      "sha256": "39c7fd41286727f8cb07e9135b7963d10276a35fd80343275b8ae7c037b66a38"
+    },
+    "preservation_summary.json": {
+      "path": "verification/v10_11/preservation_summary.json",
+      "bytes": 1483,
+      "sha256": "f4694a5e1d7225ac1b21150bd2ee74c79c1ec8cb85870cff218c5347cf2942f5"
+    },
+    "review_summary.md": {
+      "path": "verification/v10_11/review_summary.md",
+      "bytes": 2069,
+      "sha256": "42afc7da67433fc3713dbad5cee7bbe73ee9b3e39bccb1e1b61657b7a7475e87"
+    },
+    "scientific_review.json": {
+      "path": "verification/v10_11/scientific_review.json",
+      "bytes": 4976,
+      "sha256": "59c499943a37a8e6bbfd1c3bdb1536c5917d15a15bd98e5fc46952bb0afbff46"
+    }
+  }
 }
