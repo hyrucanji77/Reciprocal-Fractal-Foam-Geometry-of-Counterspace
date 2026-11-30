@@ -1,0 +1,50 @@
+{
+  "version": "V10.5",
+  "status": "Execution protocol for a new periodic-lattice numerical control. Written before new numerical coefficient evaluation. The analytic triad formula is supplied independently; no observational or independently timestamped preregistration is asserted.",
+  "model": "F_norm(h,lambda)=V*A(U_star*h)/(4*pi*G)-(rho[h;lambda]-1)=0, mean(h)=0; A(u)=-div(mu(|p_e+grad(u)|/a_star)*(p_e+grad(u))). The source-density residual is in registered code units, not physically calibrated.",
+  "readout": "Phi0=-h; C=2*nu*log(exp(nu*lambda*Delta)*exp(-h/(2*nu))); rho=det_cartesian(I+lambda*Hess_cartesian(C)). The readout receives the perturbation only, and the constitutive flux retains p_e+U_star*grad(h).",
+  "constants": {
+    "beta": 0.45,
+    "delta": 0.0001,
+    "a_star": 0.13270503772713213,
+    "U_star": 0.1706249626380529,
+    "G": 1.0,
+    "nu": 0.05,
+    "y_external": 1.8,
+    "p_external_expression": "(0,0,-1.8*a_star)"
+  },
+  "lattice": {
+    "angular_periods": "theta1,theta2,theta3 in [0,2*pi)",
+    "reciprocal_basis_columns": ["(1,0,0)", "(-1/2,sqrt(3)/2,0)", "(0,0,2/sqrt(3))"],
+    "physical_coordinate_map": "x=theta1; y=(theta1+2*theta2)/sqrt(3); z=sqrt(3)*theta3/2",
+    "physical_direct_basis_columns": ["(2*pi,2*pi/sqrt(3),0)", "(0,4*pi/sqrt(3),0)", "(0,0,sqrt(3)*pi)"],
+    "physical_cell_height": "L_z=sqrt(3)*pi",
+    "physical_cell_volume": "V=(2*pi)^3 exactly, because det(reciprocal_basis)=1",
+    "reference_mass": 1.0,
+    "reference_density": "1/(2*pi)^3, unchanged from V10.4",
+    "transverse_squared_wave_number": "q(m,n)=m^2+n^2-m*n",
+    "full_squared_wave_number": "q(m,n,l)=m^2+n^2-m*n+4*l^2/3",
+    "critical_integer_vectors": [[1,0],[-1,0],[0,1],[0,-1],[1,1],[-1,-1]],
+    "normalization_reason": "Changing the planar primitive lattice alone would change its area and hence V for fixed height. The explicitly chosen height preserves the old volume and reference mass density, so lambda_star_perp and lambda_c retain their previous numerical values. This is a new mathematical torus registration, not a derived physical geometry."
+  },
+  "amplitude_convention": "h=s*(cos(theta1)+cos(theta2)+cos(theta1+theta2))+w; every critical real cosine coefficient equals signed s. The complex Fourier coefficient is z_j=s/2. The remainder w has zero mean and no critical component.",
+  "normal_form": "For F=A-D, the real-cosine projection is G_i=alpha*(lambda-lambda_c)*A_i+gamma*A_j*A_k+O(3). At equal amplitudes, lambda(s)-lambda_c=-(gamma/alpha)*s+O(s^2). A complex-amplitude convention uses coefficient 2*gamma. A fixed-space branch theorem alone supplies no full stability claim.",
+  "symmetry_restriction": "Steady solves use the exact z-independent D6-fixed subspace, built from complete reciprocal-vector orbits under (m,n)->(m-n,m) and reflection (m,n)->(n,m). Both signs of s are required; the full complex stability problem is not restricted to this fixed space.",
+  "signed_amplitude_magnitudes": [0.0005,0.001,0.002,0.004,0.008],
+  "coefficient_difference_amplitudes": [0.008,0.004,0.002,0.001],
+  "initial_branch_discretizations": [{"physical_reciprocal_radius":6,"odd_angular_grid":25},{"physical_reciprocal_radius":8,"odd_angular_grid":33}],
+  "initial_stability_discretizations": {"physical_transverse_reciprocal_radii":[4,6],"signed_amplitude_magnitudes":[0.0005,0.001,0.004],"longitudinal_integer_modes":[0,1,2]},
+  "acceptance": {
+    "heat_floor_relative_to_peak": "64*machine_epsilon",
+    "minimum_cartesian_hessian_eigenvalue": ">0",
+    "absolute_raw_mass_defect": "<=1e-10",
+    "refined_full_feedback_relative_residual": "<=2e-9",
+    "independent_selector_difference": "<=5e-9",
+    "picard_phase_vector_residual": "<=2e-7 at both accepted stability cutoffs",
+    "picard_spectral_refinement_difference": "<=2e-6",
+    "clipping_or_density_renormalization": false
+  },
+  "stability": "The actual source/readout Picard map is P(u)=A^{-1}((4*pi*G/V)*(rho[u]-1)), at fixed lambda and mean-zero gauge. Its derivative is J_A(u)^{-1}*(4*pi*G/V)*D rho. Full complex transverse modes, two neutral translations, the locked triad phase, and amplitude-symmetry-breaking directions are retained; nonzero longitudinal sectors use physical wave number 2*l/sqrt(3). This is numerical-iteration stability, never physical time.",
+  "refinement_rule": "If an initial numerical screen fails, retain the failure and refine the affected spatial cutoff, grid or amplitude resolution. Do not tune nu, the lattice normalization, the law, or acceptance thresholds to change the bifurcation or stability outcome. Mark any later execution refinements as such.",
+  "prohibited_inferences": ["Preferred or physically selected hexagons", "A wall or honeycomb network without a separate geometric extraction rule", "Physical-time instability", "Isolated physical source or calibrated Gate-0 solution", "Continuum existence or all-mode stability proved by numerical residuals alone"]
+}

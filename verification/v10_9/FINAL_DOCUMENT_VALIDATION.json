@@ -1,0 +1,182 @@
+{
+  "revision": "V10.9",
+  "display_date": "29 November 2026",
+  "verified_utc": "2026-11-30T04:52:47.403618+00:00",
+  "status": "passed",
+  "inherited_numerical_suite_executed": false,
+  "new_numerical_control_executed": false,
+  "new_periodic_continuation_executed": false,
+  "arithmetic_supplement_rebuilt": false,
+  "physical_calibration_supplied": false,
+  "documents": {
+    "methods": {
+      "pages": 114,
+      "references": 49,
+      "pdf_sha256": "72a117c1a98c8a17d59e74f14778da7928b799d5b50960fe521cbd68e0a5b575",
+      "final_log_checks": {
+        "undefined_reference_warnings": 0,
+        "overfull_boxes": 0,
+        "latex_warnings": 0,
+        "biblatex_warnings": 0,
+        "biber_requested": 0,
+        "crossreference_rerun_requested": 0,
+        "latex_errors": 0
+      },
+      "canonical_pdf": "papers/methods/TCGS_conservative_discrete_source_to_readout_FINAL_AMENDED_V9B.pdf",
+      "pdf_bytes": 2781625
+    },
+    "supplement": {
+      "pages": 34,
+      "references": 12,
+      "pdf_sha256": "8f7f9e6cd041bce9bee4bdd79fc01b8c365d505cdc85582e430eeafb7a4075ba",
+      "final_log_checks": {
+        "undefined_reference_warnings": 0,
+        "overfull_boxes": 0,
+        "latex_warnings": 0,
+        "biblatex_warnings": 0,
+        "biber_requested": 0,
+        "crossreference_rerun_requested": 0,
+        "latex_errors": 0
+      },
+      "canonical_pdf": "papers/methods/TCGS_periodic_feedback_bifurcation_supplement.pdf",
+      "pdf_bytes": 652840
+    },
+    "companion": {
+      "pages": 48,
+      "references": 58,
+      "pdf_sha256": "f8b80ee3fb120376e3f20e37d73eeaa729d43075e10a103b9cbe878ffaa458d2",
+      "final_log_checks": {
+        "undefined_reference_warnings": 0,
+        "overfull_boxes": 0,
+        "latex_warnings": 0,
+        "biblatex_warnings": 0,
+        "biber_requested": 0,
+        "crossreference_rerun_requested": 0,
+        "latex_errors": 0
+      },
+      "canonical_pdf": "papers/companion/reciprocal_fractal_foam_core_companion_FINAL_AMENDED_V9B.pdf",
+      "pdf_bytes": 3638918
+    }
+  },
+  "checks": {
+    "methods": {
+      "v10_8_aux_labels_checked": 634,
+      "all_old_label_numbers_preserved": true,
+      "label_number_changes": [],
+      "original_reference_prefix_count": 49,
+      "reference_prefix_preserved": true,
+      "reference_order_exactly_unchanged": true,
+      "new_bibliography_keys": []
+    },
+    "supplement": {
+      "v10_8_aux_labels_checked": 98,
+      "all_old_label_numbers_preserved": true,
+      "label_number_changes": [],
+      "original_reference_prefix_count": 12,
+      "reference_prefix_preserved": true,
+      "reference_order_exactly_unchanged": true,
+      "new_bibliography_keys": []
+    },
+    "companion": {
+      "v10_8_aux_labels_checked": 172,
+      "all_old_label_numbers_preserved": true,
+      "label_number_changes": [],
+      "original_reference_prefix_count": 58,
+      "reference_prefix_preserved": true,
+      "reference_order_exactly_unchanged": true,
+      "new_bibliography_keys": []
+    },
+    "supplement_numbering": {
+      "all_original_S2_1_through_S2_22_preserved": true,
+      "cross_document_equations_180_181_preserved": true,
+      "cross_document_figure_8_preserved": true,
+      "all_prior_theorem_and_lemma_numbers_preserved": true,
+      "conclusion_section_8_preserved": true,
+      "new_results": [
+        "Remark 7.8"
+      ],
+      "new_numbered_equations": []
+    },
+    "selective_external_labels": {
+      "exact_final_aux_match": true,
+      "label_count": 4,
+      "sha256": "fb1cbc9e078ff0f29f741bfa71466216095a752442cc32d8e82b65e5a8eca8cb",
+      "unchanged_from_v10_8": true,
+      "page_metadata_refreshed": false
+    },
+    "independent_preservation_records": {
+      "files": [
+        "numerical_preservation.json",
+        "archive_preservation.json",
+        "source_line_preservation.json"
+      ],
+      "reviewer": "isolated_flux_proof",
+      "scope": "Prior scientific source lines, inherited numerical files, and release archives; independent records retained without modification by build QA."
+    },
+    "inherited_numerical_artifacts": {
+      "all_unchanged": true,
+      "methods_files": 81,
+      "companion_files": 84,
+      "prior_registration_records_per_package": 7,
+      "verification": "numerical_preservation.json"
+    },
+    "source_line_preservation": {
+      "all_preserved": true,
+      "files_checked": 23,
+      "old_nonblank_lines_checked": 13246,
+      "verification": "source_line_preservation.json"
+    }
+  },
+  "compilation_source_fixes": [
+    "Added the unitary Fourier-transform convention for the unit-norm Weyl sequence in the new remark.",
+    "Explicitly defined C_nu before introducing the heat-log remainder in the new remark."
+  ],
+  "visual_review": {
+    "supplement": {
+      "full_size_pages": [
+        31,
+        32,
+        33
+      ],
+      "boundary_contact_sheet_pages": [
+        1,
+        2,
+        33,
+        34
+      ],
+      "new_mathematical_pages_all_reviewed": true,
+      "independent_peer_review_pages": [
+        31,
+        32,
+        33
+      ],
+      "independent_root_review_pages": [
+        31,
+        32
+      ]
+    },
+    "methods": {
+      "full_size_pages": [
+        64,
+        65
+      ],
+      "boundary_contact_sheet_pages": [
+        1,
+        111,
+        114
+      ]
+    },
+    "companion": {
+      "full_size_pages": [
+        35,
+        36
+      ],
+      "boundary_contact_sheet_pages": [
+        1,
+        44,
+        48
+      ]
+    },
+    "result": "No clipping, overlapping text, missing glyphs, broken radicals, or equation-number collisions on inspected pages; no layout correction was required."
+  }
+}

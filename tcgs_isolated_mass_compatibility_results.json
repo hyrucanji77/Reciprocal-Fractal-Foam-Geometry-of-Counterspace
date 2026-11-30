@@ -1,0 +1,428 @@
+{
+  "revision": "V10.7",
+  "scope": "Prescribed anisotropic-monopole angular-flux and absolute-tail controls; no coupled isolated solve and no periodic continuation.",
+  "script_file": "tcgs_isolated_mass_compatibility.py",
+  "script_sha256": "117d499a9b9abae994b7e2721c397a817859098b8a5827b5766a4f881187a4b6",
+  "new_periodic_computation": false,
+  "physical_calibration_supplied": false,
+  "normalization": "G*M=1 for signed flux and Laplacian; absolute coefficients are per G*abs(M).",
+  "fixture_file": "tcgs_hexagonal_feedback_bifurcation_results.json",
+  "fixture_sha256": "9a815ac87ace894817847dd5aeab97613c081a9b5497061d8b24ae30b5bab32b",
+  "tensor_controls": {
+    "diag_1_1_2": {
+      "A": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          2.0
+        ]
+      ],
+      "orders": [
+        {
+          "polar_order": 48,
+          "azimuthal_nodes": 96,
+          "ordinary_gradient_flux_per_GM": -9.869604401089369,
+          "minus_integral_inverse_A_form": -9.869604401089344,
+          "identity_absolute_error": 2.4868995751603507e-14,
+          "A_weighted_spherical_flux_per_GM": -12.566370614359222,
+          "Gauss_weighted_flux_error": 4.973799150320701e-14,
+          "ordinary_gradient_flux_A_metric_ellipsoid_per_GM": -10.471975511965962,
+          "laplacian_signed_angular_integral_per_GM": -1.0058620603103918e-13,
+          "laplacian_absolute_angular_integral_grid_per_absGM": 4.840406722990561,
+          "trace_inverse_mean_ellipsoid_flux_closed": -10.471975511965978
+        },
+        {
+          "polar_order": 96,
+          "azimuthal_nodes": 192,
+          "ordinary_gradient_flux_per_GM": -9.869604401089347,
+          "minus_integral_inverse_A_form": -9.869604401089372,
+          "identity_absolute_error": 2.4868995751603507e-14,
+          "A_weighted_spherical_flux_per_GM": -12.566370614359126,
+          "Gauss_weighted_flux_error": 4.618527782440651e-14,
+          "ordinary_gradient_flux_A_metric_ellipsoid_per_GM": -10.47197551196599,
+          "laplacian_signed_angular_integral_per_GM": 8.482103908136196e-14,
+          "laplacian_absolute_angular_integral_grid_per_absGM": 4.837716745238273,
+          "trace_inverse_mean_ellipsoid_flux_closed": -10.471975511965978
+        },
+        {
+          "polar_order": 192,
+          "azimuthal_nodes": 384,
+          "ordinary_gradient_flux_per_GM": -9.869604401089386,
+          "minus_integral_inverse_A_form": -9.869604401089317,
+          "identity_absolute_error": 6.927791673660977e-14,
+          "A_weighted_spherical_flux_per_GM": -12.566370614359306,
+          "Gauss_weighted_flux_error": 1.3322676295501878e-13,
+          "ordinary_gradient_flux_A_metric_ellipsoid_per_GM": -10.47197551196593,
+          "laplacian_signed_angular_integral_per_GM": -2.6778579353958776e-13,
+          "laplacian_absolute_angular_integral_grid_per_absGM": 4.837029999981386,
+          "trace_inverse_mean_ellipsoid_flux_closed": -10.471975511965978
+        }
+      ]
+    },
+    "diag_0p3_1p2_4": {
+      "A": [
+        [
+          0.3,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.2,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          4.0
+        ]
+      ],
+      "orders": [
+        {
+          "polar_order": 48,
+          "azimuthal_nodes": 96,
+          "ordinary_gradient_flux_per_GM": -9.989383075630652,
+          "minus_integral_inverse_A_form": -9.989383075626112,
+          "identity_absolute_error": 4.54036808150704e-12,
+          "A_weighted_spherical_flux_per_GM": -12.566370614338322,
+          "Gauss_weighted_flux_error": 2.085087658088014e-11,
+          "ordinary_gradient_flux_A_metric_ellipsoid_per_GM": -18.50049007113983,
+          "laplacian_signed_angular_integral_per_GM": 1.7986878653175609e-09,
+          "laplacian_absolute_angular_integral_grid_per_absGM": 27.241222891553065,
+          "trace_inverse_mean_ellipsoid_flux_closed": -18.500490071139893
+        },
+        {
+          "polar_order": 96,
+          "azimuthal_nodes": 192,
+          "ordinary_gradient_flux_per_GM": -9.989383075630771,
+          "minus_integral_inverse_A_form": -9.98938307563083,
+          "identity_absolute_error": 5.861977570020827e-14,
+          "A_weighted_spherical_flux_per_GM": -12.566370614358956,
+          "Gauss_weighted_flux_error": 2.1671553440683056e-13,
+          "ordinary_gradient_flux_A_metric_ellipsoid_per_GM": -18.500490071139943,
+          "laplacian_signed_angular_integral_per_GM": 7.922551503725117e-13,
+          "laplacian_absolute_angular_integral_grid_per_absGM": 27.22625620317391,
+          "trace_inverse_mean_ellipsoid_flux_closed": -18.500490071139893
+        },
+        {
+          "polar_order": 192,
+          "azimuthal_nodes": 384,
+          "ordinary_gradient_flux_per_GM": -9.989383075630922,
+          "minus_integral_inverse_A_form": -9.98938307563073,
+          "identity_absolute_error": 1.9184653865522705e-13,
+          "A_weighted_spherical_flux_per_GM": -12.566370614359919,
+          "Gauss_weighted_flux_error": 7.460698725481052e-13,
+          "ordinary_gradient_flux_A_metric_ellipsoid_per_GM": -18.500490071139723,
+          "laplacian_signed_angular_integral_per_GM": -3.1668001554407965e-12,
+          "laplacian_absolute_angular_integral_grid_per_absGM": 27.230435409573783,
+          "trace_inverse_mean_ellipsoid_flux_closed": -18.500490071139893
+        }
+      ]
+    },
+    "rotated_diag_0p3_1p2_4": {
+      "A": [
+        [
+          0.9429906838965041,
+          0.0,
+          1.4020087413562623
+        ],
+        [
+          0.0,
+          1.2,
+          0.0
+        ],
+        [
+          1.4020087413562623,
+          0.0,
+          3.3570093161034955
+        ]
+      ],
+      "orders": [
+        {
+          "polar_order": 48,
+          "azimuthal_nodes": 96,
+          "ordinary_gradient_flux_per_GM": -9.989383075631078,
+          "minus_integral_inverse_A_form": -9.989383075634446,
+          "identity_absolute_error": 3.367972567502875e-12,
+          "A_weighted_spherical_flux_per_GM": -12.566370614387395,
+          "Gauss_weighted_flux_error": 2.822275746439118e-11,
+          "ordinary_gradient_flux_A_metric_ellipsoid_per_GM": -18.50049007113986,
+          "laplacian_signed_angular_integral_per_GM": -2.4435919954157725e-09,
+          "laplacian_absolute_angular_integral_grid_per_absGM": 27.237037879568355,
+          "trace_inverse_mean_ellipsoid_flux_closed": -18.500490071139897
+        },
+        {
+          "polar_order": 96,
+          "azimuthal_nodes": 192,
+          "ordinary_gradient_flux_per_GM": -9.9893830756308,
+          "minus_integral_inverse_A_form": -9.989383075630828,
+          "identity_absolute_error": 2.842170943040401e-14,
+          "A_weighted_spherical_flux_per_GM": -12.566370614359153,
+          "Gauss_weighted_flux_error": 1.9539925233402755e-14,
+          "ordinary_gradient_flux_A_metric_ellipsoid_per_GM": -18.50049007113992,
+          "laplacian_signed_angular_integral_per_GM": -1.2922996006636822e-13,
+          "laplacian_absolute_angular_integral_grid_per_absGM": 27.229851627758336,
+          "trace_inverse_mean_ellipsoid_flux_closed": -18.500490071139897
+        },
+        {
+          "polar_order": 192,
+          "azimuthal_nodes": 384,
+          "ordinary_gradient_flux_per_GM": -9.989383075630828,
+          "minus_integral_inverse_A_form": -9.989383075630737,
+          "identity_absolute_error": 9.059419880941277e-14,
+          "A_weighted_spherical_flux_per_GM": -12.566370614359208,
+          "Gauss_weighted_flux_error": 3.552713678800501e-14,
+          "ordinary_gradient_flux_A_metric_ellipsoid_per_GM": -18.5004900711398,
+          "laplacian_signed_angular_integral_per_GM": 4.654054919228656e-13,
+          "laplacian_absolute_angular_integral_grid_per_absGM": 27.22996534712983,
+          "trace_inverse_mean_ellipsoid_flux_closed": -18.500490071139897
+        }
+      ]
+    },
+    "fixture": {
+      "A": [
+        [
+          0.9880198001564251,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.9880198001564251,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.1039066692832942
+        ]
+      ],
+      "orders": [
+        {
+          "polar_order": 48,
+          "azimuthal_nodes": 96,
+          "ordinary_gradient_flux_per_GM": -12.253782155656388,
+          "minus_integral_inverse_A_form": -12.253782155656385,
+          "identity_absolute_error": 3.552713678800501e-15,
+          "A_weighted_spherical_flux_per_GM": -12.566370614359176,
+          "Gauss_weighted_flux_error": 3.552713678800501e-15,
+          "ordinary_gradient_flux_A_metric_ellipsoid_per_GM": -12.27367727987114,
+          "laplacian_signed_angular_integral_per_GM": -1.3850032232198828e-14,
+          "laplacian_absolute_angular_integral_grid_per_absGM": 1.0287749813775264,
+          "trace_inverse_mean_ellipsoid_flux_closed": -12.273677279871142
+        },
+        {
+          "polar_order": 96,
+          "azimuthal_nodes": 192,
+          "ordinary_gradient_flux_per_GM": -12.253782155656381,
+          "minus_integral_inverse_A_form": -12.25378215565639,
+          "identity_absolute_error": 8.881784197001252e-15,
+          "A_weighted_spherical_flux_per_GM": -12.566370614359165,
+          "Gauss_weighted_flux_error": 7.105427357601002e-15,
+          "ordinary_gradient_flux_A_metric_ellipsoid_per_GM": -12.273677279871144,
+          "laplacian_signed_angular_integral_per_GM": 7.605027718682322e-15,
+          "laplacian_absolute_angular_integral_grid_per_absGM": 1.027844718604984,
+          "trace_inverse_mean_ellipsoid_flux_closed": -12.273677279871142
+        },
+        {
+          "polar_order": 192,
+          "azimuthal_nodes": 384,
+          "ordinary_gradient_flux_per_GM": -12.253782155656392,
+          "minus_integral_inverse_A_form": -12.253782155656378,
+          "identity_absolute_error": 1.4210854715202004e-14,
+          "A_weighted_spherical_flux_per_GM": -12.566370614359187,
+          "Gauss_weighted_flux_error": 1.4210854715202004e-14,
+          "ordinary_gradient_flux_A_metric_ellipsoid_per_GM": -12.27367727987113,
+          "laplacian_signed_angular_integral_per_GM": -3.416711358283919e-14,
+          "laplacian_absolute_angular_integral_grid_per_absGM": 1.0278169778968507,
+          "trace_inverse_mean_ellipsoid_flux_closed": -12.273677279871142
+        }
+      ]
+    },
+    "isotropic_2I": {
+      "A": [
+        [
+          2.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          2.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          2.0
+        ]
+      ],
+      "orders": [
+        {
+          "polar_order": 48,
+          "azimuthal_nodes": 96,
+          "ordinary_gradient_flux_per_GM": -6.283185307179586,
+          "minus_integral_inverse_A_form": -6.283185307179586,
+          "identity_absolute_error": 0.0,
+          "A_weighted_spherical_flux_per_GM": -12.566370614359172,
+          "Gauss_weighted_flux_error": 0.0,
+          "ordinary_gradient_flux_A_metric_ellipsoid_per_GM": -6.283185307179586,
+          "laplacian_signed_angular_integral_per_GM": -5.47462883162371e-16,
+          "laplacian_absolute_angular_integral_grid_per_absGM": 5.47462883162371e-16,
+          "trace_inverse_mean_ellipsoid_flux_closed": -6.283185307179586
+        },
+        {
+          "polar_order": 96,
+          "azimuthal_nodes": 192,
+          "ordinary_gradient_flux_per_GM": -6.283185307179586,
+          "minus_integral_inverse_A_form": -6.283185307179586,
+          "identity_absolute_error": 0.0,
+          "A_weighted_spherical_flux_per_GM": -12.566370614359172,
+          "Gauss_weighted_flux_error": 0.0,
+          "ordinary_gradient_flux_A_metric_ellipsoid_per_GM": -6.283185307179585,
+          "laplacian_signed_angular_integral_per_GM": -6.048304165959728e-16,
+          "laplacian_absolute_angular_integral_grid_per_absGM": 6.048304165959728e-16,
+          "trace_inverse_mean_ellipsoid_flux_closed": -6.283185307179586
+        },
+        {
+          "polar_order": 192,
+          "azimuthal_nodes": 384,
+          "ordinary_gradient_flux_per_GM": -6.283185307179586,
+          "minus_integral_inverse_A_form": -6.283185307179586,
+          "identity_absolute_error": 0.0,
+          "A_weighted_spherical_flux_per_GM": -12.566370614359172,
+          "Gauss_weighted_flux_error": 0.0,
+          "ordinary_gradient_flux_A_metric_ellipsoid_per_GM": -6.283185307179585,
+          "laplacian_signed_angular_integral_per_GM": -5.351484136556635e-16,
+          "laplacian_absolute_angular_integral_grid_per_absGM": 5.351484136556635e-16,
+          "trace_inverse_mean_ellipsoid_flux_closed": -6.283185307179586
+        }
+      ]
+    }
+  },
+  "diag_1_1_2_exact": {
+    "mu": 1.0,
+    "L": 1.0,
+    "kappa": 0.7853981633974483,
+    "anisotropy_selector_factor": 1.2732395447351628,
+    "ordinary_gradient_flux_per_GM_closed": -9.869604401089358,
+    "laplacian_signed_angular_integral_quadrature_per_GM": -3.487868498008632e-16,
+    "laplacian_absolute_angular_integral_quadrature_per_absGM": 4.836798304624579,
+    "laplacian_absolute_angular_integral_closed_per_absGM": 4.836798304624581,
+    "absolute_tail_coefficient_error": 1.7763568394002505e-15,
+    "absolute_density_tail_per_absM_per_logR_at_formal_selector": 0.49007012926381516,
+    "absolute_laplacian_shell_integral_per_absGM": [
+      {
+        "outer_inner_radius_ratio": 10,
+        "value": 11.137139674047434
+      },
+      {
+        "outer_inner_radius_ratio": 100,
+        "value": 22.27427934809487
+      },
+      {
+        "outer_inner_radius_ratio": 1000,
+        "value": 33.4114190221423
+      },
+      {
+        "outer_inner_radius_ratio": 10000,
+        "value": 44.54855869618974
+      }
+    ]
+  },
+  "fixture_axial": {
+    "mu": 0.9880198001564251,
+    "L": 0.11729205134200915,
+    "kappa": 0.9751250008219875,
+    "anisotropy_selector_factor": 1.03794432968941,
+    "ordinary_gradient_flux_per_GM_closed": -12.253782155656388,
+    "laplacian_signed_angular_integral_quadrature_per_GM": -1.634938358441546e-16,
+    "laplacian_absolute_angular_integral_quadrature_per_absGM": 1.0278368830678364,
+    "laplacian_absolute_angular_integral_closed_per_absGM": 1.0278368830678366,
+    "absolute_tail_coefficient_error": 2.220446049250313e-16,
+    "absolute_density_tail_per_absM_per_logR_at_formal_selector": 0.08387915420818735,
+    "absolute_laplacian_shell_integral_per_absGM": [
+      {
+        "outer_inner_radius_ratio": 10,
+        "value": 2.366681884981465
+      },
+      {
+        "outer_inner_radius_ratio": 100,
+        "value": 4.73336376996293
+      },
+      {
+        "outer_inner_radius_ratio": 1000,
+        "value": 7.1000456549443935
+      },
+      {
+        "outer_inner_radius_ratio": 10000,
+        "value": 9.46672753992586
+      }
+    ],
+    "conditional_reference_density_1_over_V": 0.004031441804149937,
+    "formal_selector_if_bar_rho_equals_1_over_V": 3.4539179710676997,
+    "physical_background_selected": false,
+    "formal_selector_assumes_background_density_one_over_V": true,
+    "formal_selector_is_an_admissible_nonzero_L1_self_source_selector": false,
+    "physical_calibration_supplied": false,
+    "zero_external_field_floor_selector_if_bar_rho_equals_1_over_V": 0.0003368001764376469,
+    "mu_floor_zero_comparison": {
+      "mu": 0.9880186020166267,
+      "L": 0.11730392397087269,
+      "kappa": 0.975122678438487,
+      "anisotropy_selector_factor": 1.0379480603771654,
+      "ordinary_gradient_flux_per_GM_closed": -12.253752971724612,
+      "laplacian_signed_angular_integral_quadrature_per_GM": 0.0,
+      "laplacian_absolute_angular_integral_quadrature_per_absGM": 1.0279312470804896,
+      "laplacian_absolute_angular_integral_closed_per_absGM": 1.0279312470804893,
+      "absolute_tail_coefficient_error": 2.220446049250313e-16,
+      "absolute_density_tail_per_absM_per_logR_at_formal_selector": 0.08388705480291861,
+      "absolute_laplacian_shell_integral_per_absGM": [
+        {
+          "outer_inner_radius_ratio": 10,
+          "value": 2.366899166150314
+        },
+        {
+          "outer_inner_radius_ratio": 100,
+          "value": 4.733798332300628
+        },
+        {
+          "outer_inner_radius_ratio": 1000,
+          "value": 7.100697498450941
+        },
+        {
+          "outer_inner_radius_ratio": 10000,
+          "value": 9.467596664601256
+        }
+      ]
+    },
+    "formal_external_selector_floor_zero_if_bar_rho_equals_1_over_V": 3.45392619702971
+  },
+  "interpretation": {
+    "ordinary_flux_identity_verified": true,
+    "trace_inverse_mean_formula_is_spherical_flux_in_general": false,
+    "trace_inverse_mean_formula_is_A_metric_ellipsoid_flux": true,
+    "signed_ordinary_flux_exhaustion_shape_independent": false,
+    "finite_signed_spherical_flux_implies_L1_excess": false,
+    "nonzero_axial_anisotropy_produces_logarithmic_absolute_tail": true,
+    "formal_selector_proves_existence": false,
+    "physical_gate0_completed": false
+  },
+  "verification": {
+    "angular_identity_max_absolute_error": 1.9184653865522705e-13,
+    "weighted_Gauss_flux_max_absolute_error": 7.460698725481052e-13,
+    "ellipsoid_trace_flux_max_absolute_error": 1.7053025658242404e-13,
+    "laplacian_absolute_tail_closed_form_verified": true,
+    "all_controls_passed": true
+  }
+}

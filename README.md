@@ -2,15 +2,15 @@
 
 **Research papers, numerical experiments, data, and claim-status records for the TCGS–SEQUENTION geometry programme.**
 
-**[V10 Python calculation](tcgs_v10_complete_geometry_verification.py)** · **[V9-B Python calculation](convex_hull_shadow_foam_v9.py)** · **[Companion paper](papers/reciprocal_fractal_foam_core_companion_FINAL_AMENDED_V9B.pdf)** · **[Methods paper](papers/TCGS_conservative_discrete_source_to_readout_FINAL_AMENDED_V9B.pdf)** · **[Arithmetic supplement](papers/reciprocal_fractal_foam_arithmetic_supplement.pdf)**
+**[V10 Python calculation](tcgs_v10_complete_geometry_verification.py)** · **[V9-B Python calculation](convex_hull_shadow_foam_v9.py)** · **[Companion paper](papers/reciprocal_fractal_foam_core_companion_FINAL_AMENDED_V9B.pdf)** · **[Methods paper](papers/TCGS_conservative_discrete_source_to_readout_FINAL_AMENDED_V9B.pdf)** · **[Arithmetic supplement](papers/reciprocal_fractal_foam_arithmetic_supplement.pdf)** · **[Supplement II](papers/TCGS_periodic_feedback_bifurcation_supplement.pdf)**
 
 **Henry Arellano-Peña**  
 NUEVO ESTANDAR BIOTROPICAL NEBIOT, Colombia  
 [harellano@unal.edu.co](mailto:harellano@unal.edu.co)
 
-**Version:** `10.0.4-predeposit` · **Main manuscripts:** V10.4, 29 November 2026 · **Arithmetic supplement:** V10 revised, retained unchanged · **License:** [CC BY 4.0](LICENSE.txt)
+**Version:** `10.0.9-predeposit` · **Mathematical freeze:** V10.9, 29 November 2026 · **Arithmetic supplement:** V10 revised, retained unchanged · **License:** [CC BY 4.0](LICENSE.txt)
 
-This repository accompanies two papers on reciprocal-foam geometry, conservative four-dimensional discretization, and conditional convex scalar readouts, together with a separate arithmetic supplement. It contains the compiled PDFs, Python programs, numerical records, figures, bibliographies, and the claim-status ledger. **LaTeX source documents are not included.**
+This repository accompanies two papers on reciprocal-foam geometry, conservative four-dimensional discretization, and conditional convex scalar readouts, together with a separate arithmetic supplement and Supplement II on scalar feedback and isolated-domain compatibility. It contains the compiled PDFs, Python programs, numerical records, figures, bibliographies, and the claim-status ledger. **LaTeX source documents are not included.**
 
 ## Papers
 
@@ -19,10 +19,38 @@ This repository accompanies two papers on reciprocal-foam geometry, conservative
 | [Companion paper — PDF](papers/reciprocal_fractal_foam_core_companion_FINAL_AMENDED_V9B.pdf) | **Reciprocal Fractal-Foam Geometry of Counterspace: Core Geometry, Conservative Discretization, Domain-Merger Benchmark, and Falsification Guide — Convex-Hull and Hopf–Cole Shadow Readouts.** Geometry, model interpretation, numerical examples, and explicit falsification conditions. |
 | [Methods paper — PDF](papers/TCGS_conservative_discrete_source_to_readout_FINAL_AMENDED_V9B.pdf) | **Conservative Discrete Source-to-Readout Maps in Four Dimensions: Accountability Conditions, Median-Dual Geometry, Convex-Hull Cellular Readouts, Singular-Orbit Topology, and Boundary Completion, with a TCGS–SEQUENTION Application.** Conservative geometry, source-to-readout registration, exact scalar comparisons, transport, and boundary obligations. |
 | [Arithmetic supplement — PDF](papers/reciprocal_fractal_foam_arithmetic_supplement.pdf) | **Reciprocal Fractal-Foam Geometry of Counterspace: Supplementary Material: Primitive-Scale and Spectral Readouts.** Standalone context in Sections S1–S3 and arithmetic material in Appendix SA. Finite algebraic checks are distinguished from open source-selected continuum constructions. |
+| [Supplement II — PDF](papers/TCGS_periodic_feedback_bifurcation_supplement.pdf) | **Periodic Scalar Feedback, Local Bifurcations, and Lattice-Conditioned Patterns.** Periodic branch proofs and controls, the whole-space linear scale limit, isolated finite-excess compatibility, and the separately registered constant-metric readout candidate. |
 
 The preceding **V9-B revised / 9.0.2-predeposit** release fixed the sign of the gravitational candidate to $s_U=-1$, supplied its local sign checks, and made the arithmetic supplement self-contained. No numerical program or physical experiment was rerun for that release. **V10 adds separately executed cochain and three-dimensional scalar calculations**, while preserving the V9-B numerical files and the arithmetic mathematics. The established paper filenames are retained for compatibility; the PDFs and citation metadata identify their respective revisions.
 
-## V10.4 local nonlinear branches and joint source registration
+## V10.9 stable mathematical record and Gate-0 handoff
+
+This update brings the repository from V10.4 to the **frozen V10.9 mathematical record**. The compiled methods paper has **114 pages and 49 numbered references**, the companion **48 pages and 58 references**, and Supplement II **34 pages and 12 references**. The **9-page arithmetic supplement is unchanged**. Canonical PDF filenames are retained. Supplement II is placed beside the methods PDF so its existing cross-document links can resolve; shared Equations (180) and (181), Figure 8, and supplementary Equations (S2.1)–(S2.22) retain their established meanings.
+
+The repository now includes the V10.5 triangular-lattice continuation and the V10.7–V10.8 isolated-source controls. **V10.9 itself adds no numerical execution or physical calibration.** It qualifies the remaining existence problem, preserves the earlier programs and recorded outputs, and identifies the physical registration work that remains. See the [stable mathematical record](stable_mathematical_record_v10_9.json), [Gate-0 handoff](GATE0_HANDOFF_V10_9.md), and repository [manifest](manifest.json). Source filenames and archived-package paths mentioned in the retained provenance records identify the separately maintained manuscript stack; those sources and archives are not distributed in this repository.
+
+| Result carried into the freeze | Scope and supporting records |
+|---|---|
+| Lattice-conditioned periodic branches | The cubic-torus stripe/square result and the primitive triangular-torus hexagonal result concern their respective admitted wavevectors and the stated Picard iteration. Both sufficiently small signed hexagonal branches are saddles. The triangular suite records 18 passing checks; this does not establish a stable physical hexagonal morphology. [Summary](HEXAGONAL_FEEDBACK_BIFURCATION_SUMMARY.md), [Python control](tcgs_hexagonal_feedback_bifurcation.py), [results](tcgs_hexagonal_feedback_bifurcation_results.json), [protocol](tcgs_hexagonal_feedback_bifurcation_protocol.json), [figure](tcgs_hexagonal_feedback_bifurcation.pdf), and [lattice policy](LATTICE_PATTERN_POLICY_V10_5.md). |
+| Whole-space scale and source specification | The separately normalized uniform whole-space linear comparison has a long-wave first threshold and no positive finite onset wavenumber. Nonlinear processing can contribute scale, and Fourier power alone does not specify source phases or a complete realization. [Source and scale registration](gate0_source_scale_registration_v10_6.json) and Supplement II, Section 6. |
+| Euclidean finite-excess obstruction | Under the stated uniform-background/excess and integrable-remainder hypotheses, a nonscalar external-field tangent excludes nonzero total integrable self-source excess for the original Euclidean readout. A finite spherical monopole flux is insufficient: the anisotropic angular tail is not absolutely integrable. [Summary](ISOLATED_MASS_COMPATIBILITY_SUMMARY.md), [Python control](tcgs_isolated_mass_compatibility.py), [results](tcgs_isolated_mass_compatibility_results.json), and [registration](isolated_mass_compatibility_registration_v10_7.json). |
+| Separate constant-metric candidate | Matching the constant readout and constitutive tensors removes the directional mismatch. The exact matrix condition is necessary; the sufficient-decay lemma proves admissibility for its prescribed-source class, without establishing a coupled isolated fixed point. Physical mass remains measured per $dX$, with the required density factor under coordinate conjugacy. [Summary](CONSTITUTIVE_METRIC_READOUT_SUMMARY.md), [Python control](tcgs_constitutive_metric_readout.py), [results](tcgs_constitutive_metric_readout_results.json), and [registration](constitutive_metric_readout_registration_v10_8.json). |
+
+The necessary compatibility identity for the constant-metric candidate is
+
+$$
+(M-M_0)A_e=\frac{4\pi G\bar\rho\Lambda}{U_*}\,M B.
+$$
+
+For zero reference excess and nonzero integrable mass, it requires $\Lambda B=[U_*/(4\pi G\bar\rho)]A_e$. With the declared choice $B=A_e$, the scalar label $\Lambda_0=U_*/(4\pi G\bar\rho)$ is necessary only: the admissible set may still be empty. The candidate was motivated retrospectively by the Euclidean obstruction and requires prospective physical registration before target use. None of the previous Euclidean or periodic results is transferred to it without a new argument.
+
+**Remark 7.8 states the remaining mathematical limitation.** For a uniform reference, at the necessary matched selector and fixed positive $\nu$, the linear density multiplier is $e^{-\nu\Lambda_0|k_Y|^2}$. Its unit gain occurs at the edge of the continuous spectrum; the fixed-point residual derivative $I-H_t$ is injective with nonclosed range and has no bounded inverse in the stated density space. The usual finite-mode Crandall–Rabinowitz and bounded-inverse implicit-function arguments therefore do not apply there. Diffuse nonlinear small-amplitude structures are not excluded. The sharp linear limit is strong but not operator-norm convergence, and the nonlinear heat–log remainder must remain in the pointwise balance; the full sharp readout has the stated Hopf–Lax form. Cancellation from a scalar selector label does not prove that the complete map is independent of the constitutive floor or heat regularization.
+
+**Physical Gate 0 remains incomplete.** The next inputs are an independent channel for $\xi$, the registered source reduction with its amplitudes and phases or complete statistical specification, the reference measure and background/excess formulation, the physical scales and normalization, and the external-field background fixing $A_e$. The [Gate-0 handoff](GATE0_HANDOFF_V10_9.md) records these dependencies. No isolated coupled existence theorem, physical-time stability, observational likelihood, physical parameter assignment, or empirical validation is claimed by this release.
+
+The historical release descriptions below are retained. Their page counts, statements of “new” work, and numerical execution claims refer to their named revisions. The present freeze and manifest determine the current repository status.
+
+## Historical V10.4 local nonlinear branches and joint source registration
 
 The methods paper is now **120 pages with 47 numbered references** and the companion **44 pages with 54 numbered references**. This revision establishes analytic local stripe and square branches of the registered positive-floor, external-field periodic feedback equation and independently continues their nonlinear solutions. The proof restricts the critical eigenspace to the relevant symmetry spaces, verifies the simple-eigenvalue and transversality conditions, and includes quadratic complement slaving in the cubic reduction. Prior manuscript lines, numbered equations, labels, external links, and reference order are preserved; three supporting references are appended. The arithmetic material, earlier numerical engines, and earlier numerical results remain unchanged.
 

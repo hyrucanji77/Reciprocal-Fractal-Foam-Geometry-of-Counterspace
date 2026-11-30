@@ -1,28 +1,32 @@
 cff-version: 1.2.0
-message: Please cite the relevant manuscript, V10.4 nonlinear branch and joint registration review. This preprint revision has no assigned DOI. CC BY
-  4.0 applies to authored material; cited publications retain their own rights.
+message: Please cite the relevant manuscript, V10.9 stable mathematical freeze. This preprint revision has no assigned
+  DOI. CC BY 4.0 applies to authored material; cited publications retain their own rights.
 title: 'Reciprocal Fractal-Foam Geometry of Counterspace: Core Geometry, Conservative Discretization, Domain-Merger
   Benchmark, and Falsification Guide — Convex-Hull and Hopf–Cole Shadow Readouts'
 type: software
-version: 10.0.4-predeposit
+version: 10.0.9-predeposit
 date-released: '2026-11-29'
 authors:
 - family-names: Arellano-Peña
   given-names: Henry
   email: harellano@unal.edu.co
 license: CC-BY-4.0
-abstract: 'A conditional scalar readout within TCGS–SEQUENTION combines Hopf–Cole strict convexity, reference-mass
-  conservation, power diagrams, exact scalar comparisons, density transport and sharp-first limits. The V10
-  extension adds exact-form cochain and boundary-restriction verification on regular and affine-skew four-ball
-  fixtures, a conditional common surface-functional variation, and a prescribed-source three-dimensional periodic
-  nonlinear AQUAL-to-convex calculation. The gravitational candidate retains the required sign s_U=-1. The
-  new scalar computation is sequential: its determinant density does not feed back into the gravitational source.
-  The declared interpolation family is assessed through analytic RAR-template comparisons, without claiming
-  a SPARC-catalogue likelihood or Cassini acceptance from an algebraic quadrupole proxy. AeST is an external
-  covariant comparison class, not a derived source completion. Production source registration, singular topology,
-  full reciprocal boundary and junction compatibility, source-selected boundary data, total traction, coupled
-  source equilibrium and held-out physical transfer remain open. The accepted two-dimensional numerical results
-  and arithmetic mathematics are retained. Exact source-selected arithmetic identification remains open. V10.2 adds matched Newtonian and exterior controls, amplitude and shape decomposition, finite-selector response analysis, and a fixed-scale template-monotonicity result. It records beta=0.45 and fixed source normalization as prospective model choices. Nonuniform feedback, the physical external-field quadrupole and empirical joint fitting remain open; unreliable low-viscosity readouts are rejected. V10.3 derives the two linear critical selectors, their domain-dependent mode ordering, the external-field tangent, and the affine translation and phase law. Manufactured spectral and kernel controls verify these statements. The prospective physical choice uses a localized source with a nonzero external field and a source-derived acceleration scale; its reference measure and physical calibration remain unclosed, and physical execution is blocked until those requirements are supplied. V10.4 establishes analytic local nonuniform stripe and square branches of the registered periodic scalar feedback problem, including quadratic slaving and supercritical cubic coefficients, and numerically continues those branches. Linear orbital stability is stated only for the specified numerical Picard iteration. A joint Gate-0 provenance record fixes coefficient identification before target curvature and joins density typing, physical mass, acceleration and potential normalizations, environment and shared inputs. The isolated physical density-feedback model, physical calibration, quadrupole and observational joint test remain open.'
+abstract: A conditional scalar readout within TCGS-SEQUENTION combines Hopf-Cole strict convexity, reference-mass
+  conservation, power diagrams, exact scalar comparisons, density transport and sharp-first limits. The main companion
+  retains its geometric interpretation and existing arithmetic supplement. V10.9 freezes the established mathematical
+  record after adding a short qualification of coupled existence and the sharp limit. The exact nonlinear compatibility
+  condition remains (M-M0) A_e = (4*pi*G*bar_rho*Lambda/U_star) M B. Matching the constant readout tensor B to A_e
+  gives only the necessary scalar selector Lambda_0 = U_star/(4*pi*G*bar_rho); prescribed-source integrability does
+  not establish an isolated self-source. About a uniform reference sigma=0, the density gain is (Lambda/Lambda_0)
+  exp(-nu*Lambda*|k_Y|^2). At the necessary selector and positive nu, its L2 threshold is continuous and the fixed-point
+  derivative has nonclosed range; the usual finite-mode bifurcation and bounded-inverse implicit-function arguments
+  do not apply, without excluding all small-amplitude nonlinear branches. The linear sharp limit is strong but not
+  operator-norm convergence. The nonlinear heat-log remainder remains in a sharp-limit balance, and no independence
+  of the complete model from delta or nu is asserted. Physical mass remains measured in dX with the established
+  coordinate-density factor. Earlier Euclidean and periodic results and all numerical records remain unchanged;
+  no new runs are added. The mathematical freeze and Gate-0 handoff do not complete physical registration or establish
+  isolated existence. The metric candidate is retrospectively motivated, and no physical inputs or empirical calibration
+  are assigned.
 keywords:
 - TCGS-SEQUENTION
 - 4D-Counterduction
@@ -56,6 +60,23 @@ keywords:
 - three-dimensional AQUAL
 - prescribed-source computation
 - conditional boundary variation
+- physical scale registration
+- source phases
+- finite excess mass
+- asymptotic volume contribution
+- periodic feedback supplement
+- directional mass compatibility
+- anisotropic external field
+- absolute integrability
+- exhaustion dependence
+- constant constitutive metric
+- matched readout tensor
+- mass-matrix compatibility
+- coordinate density normalization
+- prescribed-source integrability
+- stable mathematical record
+- continuous-spectrum threshold
+- physical Gate-0 handoff
 preferred-citation:
   type: article
   status: preprint
@@ -67,10 +88,11 @@ preferred-citation:
     email: harellano@unal.edu.co
   year: 2026
   month: 11
-  version: V10.4 nonlinear branch and joint registration review
-  notes: V10.4 nonlinear branch and joint registration review, 29 November 2026; package 10.0.4-predeposit. No DOI assigned to this revision. The new
-    exact-form and prescribed-source three-dimensional computations have their own numerical records; earlier
-    V9-B and arithmetic records retain their original scope. Full bibliography and public publication links
-    accompany the manuscript.
+  version: V10.9 stable mathematical freeze
+  notes: V10.9 stable mathematical freeze, 29 November 2026; package 10.0.9-predeposit. No DOI is assigned to this
+    revision. The new short remark distinguishes necessary compatibility from coupled existence and qualifies the
+    linear and nonlinear sharp limits. Existing numerical records are preserved without new runs. Physical Gate
+    0 and prospective physical registration remain incomplete; no parameter values or empirical assignments are
+    introduced. Complete bibliography and public source links accompany the manuscript.
 repository-code: https://github.com/hyrucanji77/Reciprocal-Fractal-Foam-Geometry-of-Counterspace
 url: https://github.com/hyrucanji77/Reciprocal-Fractal-Foam-Geometry-of-Counterspace

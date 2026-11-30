@@ -1,0 +1,553 @@
+{
+  "revision": "V10.8",
+  "scope": "Constant constitutive-metric controls for a prescribed smooth source; no coupled solve.",
+  "script_file": "tcgs_constitutive_metric_readout.py",
+  "script_sha256": "db8c110783a82dcde84defe1ff6cbd3b123815b0d23cb1d34d0c50dcf449010a",
+  "fixture_file": "tcgs_hexagonal_feedback_bifurcation_results.json",
+  "fixture_sha256": "9a815ac87ace894817847dd5aeab97613c081a9b5497061d8b24ae30b5bab32b",
+  "new_periodic_computation": false,
+  "coupled_self_source_solved": false,
+  "physical_calibration_supplied": false,
+  "physical_background_selected": false,
+  "auxiliary_input_gradient_is_sharp_heatlog_limit": false,
+  "parameters": {
+    "a": 1.25,
+    "G": 1.0,
+    "M": 1.0,
+    "U_star": 1.0,
+    "nu": 0.2,
+    "selector": 0.3,
+    "illustrative_bar_rho": 1.0
+  },
+  "tensors": {
+    "diag_1_1_2": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        2.0
+      ]
+    ],
+    "dense_SPD": [
+      [
+        1.4,
+        0.2,
+        -0.1
+      ],
+      [
+        0.2,
+        0.9,
+        0.15
+      ],
+      [
+        -0.1,
+        0.15,
+        1.8
+      ]
+    ]
+  },
+  "coordinate_and_heat_log_controls": [
+    {
+      "tensor": "diag_1_1_2",
+      "Y": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "X": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "quadrature": [
+        {
+          "order": 12,
+          "nodes": 1728,
+          "conjugacy_error": 2.7755575615628914e-17,
+          "last_increment": null
+        },
+        {
+          "order": 20,
+          "nodes": 8000,
+          "conjugacy_error": 1.3877787807814457e-17,
+          "last_increment": 6.5522482717295105e-09
+        },
+        {
+          "order": 32,
+          "nodes": 32768,
+          "conjugacy_error": 1.3877787807814457e-17,
+          "last_increment": 1.2616935274323282e-11
+        }
+      ],
+      "jacobian_determinant": 1.2373549498669378,
+      "physical_jacobian_asymmetry": 8.323085857282916e-20,
+      "minimum_Y_jacobian_eigenvalue": 1.0735726359510473,
+      "analytic_uniform_lower_bound": 0.2431167344342143,
+      "physical_density": 0.08643036635108219,
+      "Y_mass_density": 0.12223099629457564,
+      "Y_field_coupling_G_over_D": 0.7071067811865475
+    },
+    {
+      "tensor": "diag_1_1_2",
+      "Y": [
+        0.4,
+        -0.3,
+        0.7
+      ],
+      "X": [
+        0.4,
+        -0.3,
+        0.9899494936611666
+      ],
+      "quadrature": [
+        {
+          "order": 12,
+          "nodes": 1728,
+          "conjugacy_error": 2.220446049250313e-16,
+          "last_increment": null
+        },
+        {
+          "order": 20,
+          "nodes": 8000,
+          "conjugacy_error": 2.914335439641036e-16,
+          "last_increment": 1.3465410175772519e-09
+        },
+        {
+          "order": 32,
+          "nodes": 32768,
+          "conjugacy_error": 1.5265566588595902e-16,
+          "last_increment": 1.545194527885485e-12
+        }
+      ],
+      "jacobian_determinant": 1.1102700239483545,
+      "physical_jacobian_asymmetry": 0.009700599988338417,
+      "minimum_Y_jacobian_eigenvalue": 1.0114538317467205,
+      "analytic_uniform_lower_bound": 0.2431167344342143,
+      "physical_density": 0.032788180838460294,
+      "Y_mass_density": 0.04636949002729219,
+      "Y_field_coupling_G_over_D": 0.7071067811865475
+    },
+    {
+      "tensor": "diag_1_1_2",
+      "Y": [
+        1.5,
+        0.2,
+        -0.6
+      ],
+      "X": [
+        1.5,
+        0.2,
+        -0.848528137423857
+      ],
+      "quadrature": [
+        {
+          "order": 12,
+          "nodes": 1728,
+          "conjugacy_error": 1.6479873021779667e-17,
+          "last_increment": null
+        },
+        {
+          "order": 20,
+          "nodes": 8000,
+          "conjugacy_error": 1.8041124150158794e-16,
+          "last_increment": 3.6240815903809676e-11
+        },
+        {
+          "order": 32,
+          "nodes": 32768,
+          "conjugacy_error": 1.1102230246251565e-16,
+          "last_increment": 1.4009626791988694e-14
+        }
+      ],
+      "jacobian_determinant": 1.0288116611352116,
+      "physical_jacobian_asymmetry": 0.009004727712013392,
+      "minimum_Y_jacobian_eigenvalue": 0.9846715615275482,
+      "analytic_uniform_lower_bound": 0.2431167344342143,
+      "physical_density": 0.007242135299854656,
+      "Y_mass_density": 0.010241925961595396,
+      "Y_field_coupling_G_over_D": 0.7071067811865475
+    },
+    {
+      "tensor": "dense_SPD",
+      "Y": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "X": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "quadrature": [
+        {
+          "order": 12,
+          "nodes": 1728,
+          "conjugacy_error": 4.996003610813204e-16,
+          "last_increment": null
+        },
+        {
+          "order": 20,
+          "nodes": 8000,
+          "conjugacy_error": 1.5543122344752192e-15,
+          "last_increment": 4.923921187449665e-09
+        },
+        {
+          "order": 32,
+          "nodes": 32768,
+          "conjugacy_error": 2.3869795029440866e-15,
+          "last_increment": 1.1537215627299702e-11
+        }
+      ],
+      "jacobian_determinant": 1.2279512459196054,
+      "physical_jacobian_asymmetry": 8.198479336507129e-17,
+      "minimum_Y_jacobian_eigenvalue": 1.0708460557146235,
+      "analytic_uniform_lower_bound": 0.2555985294184015,
+      "physical_density": 0.0833705423935372,
+      "Y_mass_density": 0.12223099629457561,
+      "Y_field_coupling_G_over_D": 0.682073654972221
+    },
+    {
+      "tensor": "dense_SPD",
+      "Y": [
+        0.4,
+        -0.3,
+        0.7
+      ],
+      "X": [
+        0.413128746160577,
+        -0.1968727552766743,
+        0.9003142547608366
+      ],
+      "quadrature": [
+        {
+          "order": 12,
+          "nodes": 1728,
+          "conjugacy_error": 3.3306690738754696e-16,
+          "last_increment": null
+        },
+        {
+          "order": 20,
+          "nodes": 8000,
+          "conjugacy_error": 9.992007221626409e-16,
+          "last_increment": 1.185734524455917e-09
+        },
+        {
+          "order": 32,
+          "nodes": 32768,
+          "conjugacy_error": 6.661338147750939e-16,
+          "last_increment": 1.435920826686754e-12
+        }
+      ],
+      "jacobian_determinant": 1.1063222410862852,
+      "physical_jacobian_asymmetry": 0.011753616409475604,
+      "minimum_Y_jacobian_eigenvalue": 1.0111274258583278,
+      "analytic_uniform_lower_bound": 0.2555985294184015,
+      "physical_density": 0.031627407542113135,
+      "Y_mass_density": 0.04636949002729219,
+      "Y_field_coupling_G_over_D": 0.682073654972221
+    },
+    {
+      "tensor": "dense_SPD",
+      "Y": [
+        1.5,
+        0.2,
+        -0.6
+      ],
+      "X": [
+        1.8123806624236534,
+        0.2912887264015103,
+        -0.8534794738856851
+      ],
+      "quadrature": [
+        {
+          "order": 12,
+          "nodes": 1728,
+          "conjugacy_error": 4.163336342344337e-16,
+          "last_increment": null
+        },
+        {
+          "order": 20,
+          "nodes": 8000,
+          "conjugacy_error": 2.498001805406602e-16,
+          "last_increment": 3.7108913164551893e-11
+        },
+        {
+          "order": 32,
+          "nodes": 32768,
+          "conjugacy_error": 4.718447854656915e-16,
+          "last_increment": 1.2358170042858774e-14
+        }
+      ],
+      "jacobian_determinant": 1.027819748746789,
+      "physical_jacobian_asymmetry": 0.004294690545942056,
+      "minimum_Y_jacobian_eigenvalue": 0.9852094881387168,
+      "analytic_uniform_lower_bound": 0.2555985294184015,
+      "physical_density": 0.006985747874580251,
+      "Y_mass_density": 0.010241925961595394,
+      "Y_field_coupling_G_over_D": 0.682073654972221
+    }
+  ],
+  "source_mass": {
+    "radial_quadrature": 1.0,
+    "quadrature_error_estimate": 3.8965082356844695e-13,
+    "coordinate_density_rule": "rho_Y(Y)=sqrt(det A)*rho_X(SY)",
+    "transformed_field_rule": "-Delta_Y u(SY)=4*pi*(G/sqrt(det A))*rho_Y(Y)"
+  },
+  "far_field_controls": [
+    {
+      "ray": "transverse",
+      "metric": "matched_A",
+      "expected_power": 5,
+      "expected_leading_coefficient": 0.9943689110435822,
+      "observed_auxiliary_power": 4.997438258928201,
+      "observed_positive_nu_power": 5.00080551183346,
+      "rows": [
+        {
+          "metric_radius": 16.0,
+          "auxiliary_contrast": 9.261817984537656e-07,
+          "positive_nu_contrast": 9.459300328382482e-07,
+          "auxiliary_scaled_coefficient": 0.9711720054954557,
+          "positive_nu_scaled_coefficient": 0.9918795301133989
+        },
+        {
+          "metric_radius": 32.0,
+          "auxiliary_contrast": 2.9396983442382703e-08,
+          "positive_nu_contrast": 2.968028335637724e-08,
+          "auxiliary_scaled_coefficient": 0.9863990819225563,
+          "positive_nu_scaled_coefficient": 0.9959050496222919
+        },
+        {
+          "metric_radius": 64.0,
+          "auxiliary_contrast": 9.232348599802741e-10,
+          "positive_nu_contrast": 9.274243531732974e-10,
+          "auxiliary_scaled_coefficient": 0.9913158825356041,
+          "positive_nu_scaled_coefficient": 0.9958143165983165
+        },
+        {
+          "metric_radius": 128.0,
+          "auxiliary_contrast": 2.8902364714046454e-11,
+          "positive_nu_contrast": 2.896583378776886e-11,
+          "auxiliary_scaled_coefficient": 0.9930776897911513,
+          "positive_nu_scaled_coefficient": 0.9952584705587124
+        }
+      ]
+    },
+    {
+      "ray": "transverse",
+      "metric": "euclidean_I",
+      "expected_power": 3,
+      "expected_leading_coefficient": -0.10606601717798211,
+      "observed_auxiliary_power": 2.996907208173557,
+      "observed_positive_nu_power": 2.9969637779310205,
+      "rows": [
+        {
+          "metric_radius": 16.0,
+          "auxiliary_contrast": -2.473226884551644e-05,
+          "positive_nu_contrast": -2.473639942673795e-05,
+          "auxiliary_scaled_coefficient": -0.10130337319123534,
+          "positive_nu_scaled_coefficient": -0.10132029205191864
+        },
+        {
+          "metric_radius": 32.0,
+          "auxiliary_contrast": -3.2000656981436504e-06,
+          "positive_nu_contrast": -3.200593037185527e-06,
+          "auxiliary_scaled_coefficient": -0.10485975279677114,
+          "positive_nu_scaled_coefficient": -0.10487703264249534
+        },
+        {
+          "metric_radius": 64.0,
+          "auxiliary_contrast": -4.034547749689521e-07,
+          "positive_nu_contrast": -4.034766753693153e-07,
+          "auxiliary_scaled_coefficient": -0.10576324852946098,
+          "positive_nu_scaled_coefficient": -0.10576898958801378
+        },
+        {
+          "metric_radius": 128.0,
+          "auxiliary_contrast": -5.054007661170854e-08,
+          "positive_nu_contrast": -5.054083823255158e-08,
+          "auxiliary_scaled_coefficient": -0.10599022274639779,
+          "positive_nu_scaled_coefficient": -0.10599181998107202
+        }
+      ]
+    },
+    {
+      "ray": "longitudinal",
+      "metric": "matched_A",
+      "expected_power": 5,
+      "expected_leading_coefficient": 0.9943689110435822,
+      "observed_auxiliary_power": 4.997438258926881,
+      "observed_positive_nu_power": 5.000805511878264,
+      "rows": [
+        {
+          "metric_radius": 16.0,
+          "auxiliary_contrast": 9.261817984538469e-07,
+          "positive_nu_contrast": 9.459300328385057e-07,
+          "auxiliary_scaled_coefficient": 0.971172005495541,
+          "positive_nu_scaled_coefficient": 0.9918795301136689
+        },
+        {
+          "metric_radius": 32.0,
+          "auxiliary_contrast": 2.939698344238101e-08,
+          "positive_nu_contrast": 2.9680283356323033e-08,
+          "auxiliary_scaled_coefficient": 0.9863990819224995,
+          "positive_nu_scaled_coefficient": 0.995905049620473
+        },
+        {
+          "metric_radius": 64.0,
+          "auxiliary_contrast": 9.232348599802741e-10,
+          "positive_nu_contrast": 9.274243531974379e-10,
+          "auxiliary_scaled_coefficient": 0.9913158825356041,
+          "positive_nu_scaled_coefficient": 0.9958143166242373
+        },
+        {
+          "metric_radius": 128.0,
+          "auxiliary_contrast": 2.8902364714072924e-11,
+          "positive_nu_contrast": 2.8965833787623275e-11,
+          "auxiliary_scaled_coefficient": 0.9930776897920608,
+          "positive_nu_scaled_coefficient": 0.9952584705537102
+        }
+      ]
+    },
+    {
+      "ray": "longitudinal",
+      "metric": "euclidean_I",
+      "expected_power": 3,
+      "expected_leading_coefficient": 0.21213203435596423,
+      "observed_auxiliary_power": 2.999998612368916,
+      "observed_positive_nu_power": 2.999905162147832,
+      "rows": [
+        {
+          "metric_radius": 16.0,
+          "auxiliary_contrast": 5.178389505794598e-05,
+          "positive_nu_contrast": 5.171615335389298e-05,
+          "auxiliary_scaled_coefficient": 0.21210683415734674,
+          "positive_nu_scaled_coefficient": 0.21182936413754563
+        },
+        {
+          "metric_radius": 32.0,
+          "auxiliary_contrast": 6.473686242130837e-06,
+          "positive_nu_contrast": 6.4714822135895e-06,
+          "auxiliary_scaled_coefficient": 0.21212975078214327,
+          "positive_nu_scaled_coefficient": 0.21205752917490073
+        },
+        {
+          "metric_radius": 64.0,
+          "auxiliary_contrast": 8.09218617471688e-07,
+          "positive_nu_contrast": 8.091485501230505e-07,
+          "auxiliary_scaled_coefficient": 0.21213180525849817,
+          "positive_nu_scaled_coefficient": 0.21211343752345696
+        },
+        {
+          "metric_radius": 128.0,
+          "auxiliary_contrast": 1.0115242447561094e-07,
+          "positive_nu_contrast": 1.0115021781721687e-07,
+          "auxiliary_scaled_coefficient": 0.21213200929387643,
+          "positive_nu_scaled_coefficient": 0.212127381595812
+        }
+      ]
+    }
+  ],
+  "necessary_mass_normalization": {
+    "necessary_matched_selector": 0.07957747154594767,
+    "auxiliary_integrals": [
+      {
+        "selector": 0.3,
+        "integrated_auxiliary_readout_excess": 3.769911184307751,
+        "mass_identity_value": 3.7699111843077517,
+        "quadrature_error_estimate": 1.864240404393401e-13
+      },
+      {
+        "selector": 0.07957747154594767,
+        "integrated_auxiliary_readout_excess": 0.9999999999999998,
+        "mass_identity_value": 1.0,
+        "quadrature_error_estimate": 2.726765567370226e-13
+      }
+    ],
+    "positive_nu_center_source_density": 0.08643036635108219,
+    "positive_nu_center_readout_density_at_necessary_selector": 0.0788454562201958,
+    "pointwise_self_source_residual_at_center": -0.007584910130886385,
+    "condition_is_sufficient": false
+  },
+  "heat_source_controls": {
+    "tau": 0.06,
+    "initial_gaussian_variance_in_Y": 0.48999999999999994,
+    "heated_gaussian_variance_in_Y": 0.6099999999999999,
+    "heated_gaussian_total_mass": 0.9999999999999999,
+    "gaussian_initial_support": "all of R^3",
+    "compact_ball_radius_in_Y": 1.0,
+    "outside_radius_in_Y": 1.5,
+    "outside_initial_compact_support": true,
+    "heat_probability_ncx2": 0.041947158805326235,
+    "heat_probability_radial_quadrature": 0.04194715880532625,
+    "heated_compact_source_physical_density": 0.007081070904162831,
+    "general_integrable_source_has_gaussian_tail": false
+  },
+  "regularization_normalization": {
+    "isotropic_metric_floor": 0.2,
+    "equivalent_euclidean_selector": 0.06,
+    "registered_fixture_floor": 0.0001,
+    "registered_fixture_A": [
+      [
+        0.9880198001564251,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.9880198001564251,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.1039066692832942
+      ]
+    ],
+    "zero_floor_fixture_A": [
+      [
+        0.9880186020166267,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.9880186020166267,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.1039170609893931
+      ]
+    ],
+    "fixture_tensor_relative_change": 5.91271605661066e-06,
+    "matched_selector_if_background_density_one_over_V": 3.3680017643764684,
+    "formal_selector_assumes_background_density_one_over_V": true,
+    "selector_label_cancellation_implies_complete_floor_independence": false
+  },
+  "verification": {
+    "coordinate_gradient_max_error": 2.7755575615628914e-17,
+    "coordinate_hessian_max_error": 4.996003610813204e-16,
+    "heat_log_conjugacy_max_error": 2.3869795029440866e-15,
+    "barycenter_identity_max_error": 1.6431300764452317e-14,
+    "covariance_jacobian_identity_max_error": 3.907985046680551e-14,
+    "quadrature_last_increment_max_error": 1.2616935274323282e-11,
+    "source_mass_error": 0.0,
+    "auxiliary_mass_identity_max_error": 8.881784197001252e-16,
+    "tail_quadrature_order12_order20_max_difference": 1.260385025514399e-18,
+    "gaussian_heat_mass_error": 1.1102230246251565e-16,
+    "compact_ball_heat_probability_error": 1.3877787807814457e-17,
+    "isotropic_floor_rescaling_error": 0.0,
+    "all_passed": true
+  }
+}

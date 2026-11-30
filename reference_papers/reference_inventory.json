@@ -52,6 +52,18 @@
       "public_source_url": "https://arxiv.org/abs/astro-ph/9905116v4",
       "verification_scope": "Equation (5), printed page 2, density-parameter definition only; no numerical cosmology values adopted.",
       "included_in_package": false
+    },
+    {
+      "bib_key": "V10FiveCross1993",
+      "title": "Pattern Formation Outside of Equilibrium",
+      "authors": "M. C. Cross and P. C. Hohenberg",
+      "year": 1993,
+      "doi": "10.1103/RevModPhys.65.851",
+      "source_url": "https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.65.851",
+      "accessible_text_url": "https://www.damtp.cam.ac.uk/user/gold/pdfs/teaching/old_literature/CrossHohenberg1993.pdf",
+      "included_in_package": false,
+      "verification_scope": "Publisher and Caltech repository metadata; relevant original text at printed page 878, equations (4.39)-(4.41), including the distinction between unstable infinitesimal hexagons, mode competition and finite-amplitude stabilization. No claim to have reviewed the complete article.",
+      "verification_date": "2026-11-29"
     }
   ]
 }

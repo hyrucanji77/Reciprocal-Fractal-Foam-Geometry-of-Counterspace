@@ -1,0 +1,173 @@
+{
+  "record_id": "tcgs-isolated-mass-compatibility-v10.7",
+  "schema_version": "1.0",
+  "model_revision": "V10.7",
+  "recorded_on": "2026-11-29",
+  "date_provenance": "Session date; no independent preregistration timestamp is asserted.",
+  "extends": [
+    "joint_gate0_provenance_registration_v10_4.json",
+    "gate0_source_scale_registration_v10_6.json"
+  ],
+  "record_kind": "conditional_mathematical_obstruction_and_prospective_registration_requirements",
+  "historical_records_overwritten": false,
+  "physical_gate0_complete": false,
+  "physical_values_registered": false,
+  "physical_feedback_solved": false,
+  "isolated_solution_existence_proved": false,
+  "new_periodic_numerical_runs_executed": false,
+  "new_focused_flux_control_executed": true,
+  "governing_framework": {
+    "filename": "TCGS-SEQUENTION_core19.pdf",
+    "bib_key": "Arellano2026Counterduction",
+    "doi": "10.20944/preprints202511.1472.v2",
+    "scope": "The result constrains a declared scalar representation and does not alter the governing source axioms or derive missing physical calibration."
+  },
+  "formulation": {
+    "primary_finite_reference_replaced": false,
+    "new_cosmological_background_branch_selected": false,
+    "comparison": "separately formulated positive uniform background plus integrable excess",
+    "background_density": "bar_rho>0",
+    "physical_coordinates": "X",
+    "dimensional_selector": "Lambda, with dimension L^2",
+    "dimensionless_selector": "lambda=Lambda/L0^2",
+    "map_regularization": "nu>0, fixed during each asymptotic argument",
+    "readout": "C=2*nu*log(exp(nu*Lambda*Delta)*exp(-u/(2*nu*U_star))); T=X+Lambda*grad(C)",
+    "source_assignment": "Phi0=-u/U_star, residual only",
+    "affine_external_potential_removed_before_readout": true,
+    "readout_metric": "Euclidean",
+    "physical_parameters": {
+      "bar_rho": null,
+      "U_star": null,
+      "a_star": null,
+      "p_e": null,
+      "xi": null,
+      "reference_density": null
+    }
+  },
+  "exact_directional_theorem": {
+    "status": "MD",
+    "label": "thm:supp2-directional-mass",
+    "hypotheses": [
+      "G,bar_rho,Lambda,U_star>0",
+      "u in C1(R3) defines a tempered distribution",
+      "heat-log readout exists and T is a C2 orientation-preserving global diffeomorphism",
+      "self-source excess varrho and transported reference excess sigma are in L1(R3)",
+      "A_e=DF(p_e) is symmetric positive definite",
+      "N=F(p_e+grad u)-F(p_e)-A_e grad u belongs to L1(R3;R3)",
+      "R=W+(Lambda/U_star)grad u belongs to L1(R3;R3)",
+      "varrho=sigma+bar_rho*div W",
+      "-div(F(p_e+grad u)-F(p_e))=4*pi*G*varrho"
+    ],
+    "mass_definitions": {
+      "M": "integral varrho",
+      "M0": "integral sigma = integral delta_rho0 under the registered pullback"
+    },
+    "necessary_condition": "(n^T A_e n)*(M-M0)=(4*pi*G*bar_rho*Lambda/U_star)*M for every unit n",
+    "nonscalar_tangent_consequence": "M=M0=0",
+    "nonzero_integrable_excess_selector_set_for_nonscalar_tangent": [],
+    "compensated_zero_mass_source_excluded": false,
+    "compensated_source_existence_proved": false,
+    "isotropic_zero_reference_excess_necessary_selector": "Lambda=mu_e*U_star/(4*pi*G*bar_rho)",
+    "isotropic_admissible_set_equals_singleton_proved": false,
+    "isotropic_admissible_set_is_subset_of_singleton": true,
+    "proof": "Exact Fourier elimination with integrable nonlinear remainders, followed by K=epsilon*n ->0 in every direction.",
+    "global_small_amplitude_linearization_used": false,
+    "full_pointwise_monopole_expansion_required_for_theorem": false,
+    "applies_unchanged_to_finite_reference_without_background": false,
+    "applies_unchanged_to_non_Euclidean_readout": false,
+    "applies_to_conditionally_integrated_excess": false
+  },
+  "sufficient_decay_class": {
+    "status": "MD",
+    "label": "lem:supp2-isolated-decay",
+    "hypotheses": "u in C6 with bounded derivatives through order6; D^j u=O(r^(-1-j)) uniformly in direction for 0<=j<=6; constitutive quadratic Taylor remainder near p_e; fixed Lambda,nu>0",
+    "heat_correction": "D^j(Hf-f)=O(r^(-3-j)), j=0,1,2",
+    "nonlinear_heat_log_correction": "D^j(C-Hf)=O(r^(-4-j)), j=0,1,2",
+    "displacement": "v=O(r^-2), Dv=O(r^-3)",
+    "cofactor_correction": "W-v=O(r^-5)",
+    "Piola_remainder": "R=O(r^-4) and R in L1",
+    "constitutive_remainder": "N=O(r^-4) and N in L1 if locally bounded",
+    "global_diffeomorphism_proved_in_this_class": true,
+    "convexity_bound": "D2(|X|^2/2+Lambda*C) >= exp(-osc(f)/(2*nu))*I",
+    "uniform_nonlinear_nu_to_zero_limit_proved": false
+  },
+  "spherical_flux": {
+    "status": "MD",
+    "monopole": "u_A=G*M/[sqrt(det A)*sqrt(X^T A^-1 X)]",
+    "ordinary_sphere_flux": "-4*pi*G*M*kappa(A)",
+    "kappa": "average_S2[1/(n^T A n)]",
+    "axial_tangent": "A=mu*(I+L*e tensor e)",
+    "kappa_axial_L_positive": "atan(sqrt(L))/(mu*sqrt(L))",
+    "kappa_axial_L_zero": "1/mu",
+    "kappa_axial_minus1_to_zero": "atanh(sqrt(-L))/(mu*sqrt(-L))",
+    "formal_spherical_selector": "Lambda_sph=U_star/(4*pi*G*bar_rho*kappa(A))",
+    "formal_selector_is_valid_L1_compatibility_condition_for_nonscalar_A": false,
+    "formal_selector_establishes_existence": false
+  },
+  "integrability_obstruction": {
+    "status": "MD",
+    "laplacian": "Delta u_A=(G*M/sqrt(det A))*r^-3*[3*n^T A^-2 n-tr(A^-1)*n^T A^-1 n]/(n^T A^-1 n)^(5/2)",
+    "angular_signed_mean": 0,
+    "angular_factor_identically_zero_iff_A_scalar": true,
+    "Jacobian_tail": "J-1=-(Lambda/U_star)*Delta u_A+o(r^-3) under differentiated monopole asymptotics",
+    "absolute_excess_divergence": "logarithmic for M!=0 and nonscalar A",
+    "positive_and_negative_parts_each_diverge": true,
+    "integrable_reference_excess_cancels_tail": false,
+    "axial_absolute_laplacian_angular_coefficient": "16*pi*G*abs(M)*abs(L)/(3*sqrt(3)*mu*(1+L))",
+    "finite_spherical_flux_implies_L1_excess": false,
+    "sphere_vs_ellipsoid": {
+      "ellipsoids": "E_R={X:X^T A^-1 X<R^2}",
+      "ellipsoid_ordinary_flux": "-(4*pi*G*M/3)*tr(A^-1)",
+      "sphere_and_ellipsoid_coefficients_equal_iff_A_scalar": true,
+      "diag112_GM1_sphere": "-pi^2",
+      "diag112_GM1_ellipsoid": "-10*pi/3"
+    }
+  },
+  "zero_field_and_floor": {
+    "deep_MOND_class": "positive M with differentiated u~-sqrt(G*M*a_star)*log r",
+    "readout_sign": "f=-u/U_star, hence J-1~Lambda*sqrt(G*M*a_star)/(U_star*r^2)>0",
+    "background_excess_growth": "4*pi*bar_rho*Lambda*sqrt(G*M*a_star)/U_star * R +o(R)",
+    "finite_excess_in_this_class": false,
+    "positive_floor_tangent": "A0=delta*I",
+    "positive_floor_necessary_selector": "Lambda=delta*U_star/(4*pi*G*bar_rho)",
+    "floor_restores_self_source_existence_proved": false,
+    "external_field_tangent_independent_of_retained_delta": false,
+    "nu_independence_implies_delta_independence": false
+  },
+  "affine_drift": {
+    "registered_residual_assignment_retained": true,
+    "full_affine_identity": "T_b(X)=T_0(X+Lambda*b)",
+    "fixed_translation_removes_leading_anisotropic_tail": false,
+    "same_R_L1_lemma_applies_automatically_with_full_affine_tilt": false,
+    "full_affine_coordinate_comparison_requires_separate_registration": true
+  },
+  "focused_control": {
+    "status": "NR",
+    "script": "tcgs_isolated_mass_compatibility.py",
+    "results": "tcgs_isolated_mass_compatibility_results.json",
+    "summary": "ISOLATED_MASS_COMPATIBILITY_SUMMARY.md",
+    "periodic_continuation": false,
+    "isolated_PDE_solved": false,
+    "physical_calibration": false,
+    "fixture_values": {
+      "y_e": 1.8,
+      "beta": 0.45,
+      "delta": 0.0001,
+      "L_e": 0.11729205134200915,
+      "kappa_e": 0.9751250008219875,
+      "anisotropy_factor": 1.03794432968941
+    },
+    "formal_code_example": {
+      "assumptions": [
+        "G=1",
+        "L0=1",
+        "bar_rho=1/(2*pi)^3 separately imposed for comparison",
+        "U_star=0.1706249626380529"
+      ],
+      "lambda_sph": 3.4539179710676997,
+      "admissible_nonzero_L1_self_source_selector": false,
+      "absolute_tail_coefficient_per_abs_M_log_radius": 0.08387915420818735
+    }
+  },
+  "next_gate0_requirement": "Choose and justify the physical reference formulation and verify compatibility of its field tangent with the registered readout before interpreting any averaged flux as an admissible selector. Independent xi, source reduction, physical a_star,U_star and external-field registration remain unresolved."
+}

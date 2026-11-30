@@ -1,0 +1,96 @@
+{
+  "timestamp_utc": "2026-11-30T04:49:12.972105+00:00",
+  "entrypoint": "/workspace/scratch/3049b1226f48/papers/methods/TCGS_periodic_feedback_bifurcation_supplement.tex",
+  "output_directory": "/workspace/scratch/3049b1226f48/tmp/v10_9_build/supplement",
+  "source_sha256": "3d43f1e0332448590e8bce4d18332a0f79416d4687374403dbe042d30f733d82",
+  "environment": {
+    "TEXMF": "{/workspace/scratch/3049b1226f48/tmp/build_env/texmf,/workspace/scratch/3049b1226f48/tmp/build_env/var,/usr/share/texlive/texmf-dist,/usr/share/texmf}",
+    "TEXFORMATS": "/workspace/scratch/3049b1226f48/tmp/build_env/var/web2c/pdftex//",
+    "TEXMFVAR": "/workspace/scratch/3049b1226f48/tmp/build_env/var",
+    "TEXMFCONFIG": "/workspace/scratch/3049b1226f48/tmp/build_env/config",
+    "TEXINPUTS": "/workspace/scratch/3049b1226f48/papers/methods:/workspace/scratch/3049b1226f48/tmp/v10_9_build/supplement:",
+    "BIBINPUTS": "/workspace/scratch/3049b1226f48/papers/methods:"
+  },
+  "commands": [
+    {
+      "label": "pass1",
+      "argv": [
+        "pdflatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-file-line-error",
+        "-output-directory=/workspace/scratch/3049b1226f48/tmp/v10_9_build/supplement",
+        "TCGS_periodic_feedback_bifurcation_supplement.tex"
+      ],
+      "exit_code": 0,
+      "stdout_log": "/workspace/scratch/3049b1226f48/tmp/v10_9_build/supplement/TCGS_periodic_feedback_bifurcation_supplement.pass1.stdout.log"
+    },
+    {
+      "label": "biber",
+      "argv": [
+        "/workspace/scratch/3049b1226f48/tmp/build_env/bin/biber",
+        "--input-directory",
+        "/workspace/scratch/3049b1226f48/tmp/v10_9_build/supplement",
+        "--output-directory",
+        "/workspace/scratch/3049b1226f48/tmp/v10_9_build/supplement",
+        "TCGS_periodic_feedback_bifurcation_supplement"
+      ],
+      "exit_code": 0,
+      "stdout_log": "/workspace/scratch/3049b1226f48/tmp/v10_9_build/supplement/TCGS_periodic_feedback_bifurcation_supplement.biber.stdout.log"
+    },
+    {
+      "label": "pass2",
+      "argv": [
+        "pdflatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-file-line-error",
+        "-output-directory=/workspace/scratch/3049b1226f48/tmp/v10_9_build/supplement",
+        "TCGS_periodic_feedback_bifurcation_supplement.tex"
+      ],
+      "exit_code": 0,
+      "stdout_log": "/workspace/scratch/3049b1226f48/tmp/v10_9_build/supplement/TCGS_periodic_feedback_bifurcation_supplement.pass2.stdout.log"
+    },
+    {
+      "label": "pass3",
+      "argv": [
+        "pdflatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-file-line-error",
+        "-output-directory=/workspace/scratch/3049b1226f48/tmp/v10_9_build/supplement",
+        "TCGS_periodic_feedback_bifurcation_supplement.tex"
+      ],
+      "exit_code": 0,
+      "stdout_log": "/workspace/scratch/3049b1226f48/tmp/v10_9_build/supplement/TCGS_periodic_feedback_bifurcation_supplement.pass3.stdout.log"
+    },
+    {
+      "label": "pass4",
+      "argv": [
+        "pdflatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-file-line-error",
+        "-output-directory=/workspace/scratch/3049b1226f48/tmp/v10_9_build/supplement",
+        "TCGS_periodic_feedback_bifurcation_supplement.tex"
+      ],
+      "exit_code": 0,
+      "stdout_log": "/workspace/scratch/3049b1226f48/tmp/v10_9_build/supplement/TCGS_periodic_feedback_bifurcation_supplement.pass4.stdout.log"
+    }
+  ],
+  "status": "passed",
+  "final_log_checks": {
+    "undefined_reference_warnings": 0,
+    "overfull_boxes": 0,
+    "latex_warnings": 0,
+    "biblatex_warnings": 0,
+    "biber_requested": 0,
+    "crossreference_rerun_requested": 0,
+    "latex_errors": 0
+  },
+  "pages": 34,
+  "references": 12,
+  "pdf": "/workspace/scratch/3049b1226f48/tmp/v10_9_build/supplement/TCGS_periodic_feedback_bifurcation_supplement.pdf",
+  "pdf_bytes": 652840,
+  "pdf_sha256": "8f7f9e6cd041bce9bee4bdd79fc01b8c365d505cdc85582e430eeafb7a4075ba"
+}

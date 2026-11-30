@@ -1,0 +1,206 @@
+{
+  "release": "V10.5",
+  "model_revision": "V10.5",
+  "physical_completion": false,
+  "version": "10.0.5-predeposit",
+  "record_date": "2026-11-29",
+  "status": "Auxiliary periodic lattice registration, following the analytic triad proposal. The numerical execution protocol separately records its order and refinements. This is not an independently timestamped preregistration or a completed physical protocol.",
+  "registration_scope": "A new primitive triangular reciprocal torus for the existing positive-floor, external-field, perturbation-only scalar feedback equation.",
+  "registration_structure_specified": true,
+  "auxiliary_lattice_and_code_unit_values_registered": true,
+  "physical_values_registered": false,
+  "complete_prefit_protocol": false,
+  "physical_execution_ready": false,
+  "physical_density_feedback_solved": false,
+  "inherits_unchanged_physical_gate0": {
+    "files": {
+      "joint_gate0_provenance_registration_v10_4.json": "03f295ce401d85bc2bd5aa4e9e2bf925b27cc4566252e85b5ff524b2505f734d",
+      "JOINT_GATE0_PROVENANCE_POLICY_V10_4.md": "176f0b8a9fcd2a935962601f532fbcd3c9eae2112f27f24adccc39fb21ed3e0f"
+    },
+    "coefficient_order": "Freeze immutable rules, independent inputs and target exclusions; resolve xi independently; then evaluate target curvature and joint physical outputs, check compatibility, solve, and compare.",
+    "source_only_a_star_route": true,
+    "free_a_star_fit_or_prior_added": false,
+    "physical_xi_value": null,
+    "physical_a_star_value": null,
+    "physical_reference_measure": null,
+    "physical_reference_mass": null,
+    "physical_U_star_value": null,
+    "physical_external_field_value": null,
+    "physical_geometry_or_boundary_completed": false
+  },
+  "execution_protocol": {
+    "file": "tcgs_hexagonal_feedback_bifurcation_protocol.json",
+    "sha256_at_lattice_policy_creation": "f50084ad87d63d0e27ddd4369f303277dddf4bfbe94246be3c596a2954df2bba",
+    "later_execution_notes_must_remain_identifiable": true,
+    "final_numerical_results_are_separate": true,
+    "no_independent_timestamp_claim": true
+  },
+  "frozen_code_unit_constants": {
+    "beta": 0.45,
+    "delta": 0.0001,
+    "a_star": 0.13270503772713213,
+    "U_star": 0.1706249626380529,
+    "G": 1.0,
+    "nu": 0.05,
+    "y_external": 1.8,
+    "p_external_expression": "(0,0,-1.8*a_star)"
+  },
+  "constant_independence": {
+    "beta": "Retained at 0.45; no constitutive refit.",
+    "U_star": "Inherited and independent of selector, viscosity, branch amplitude and feedback iterate.",
+    "a_star": "Inherited manufactured code-unit normalization, not physical calibration or a target fit.",
+    "external_field": "Inherited axis-z constitutive background; it remains in the total flux while only the periodic perturbation enters the readout."
+  },
+  "primitive_lattice": {
+    "angular_periods": "theta1,theta2,theta3 in [0,2*pi)",
+    "reciprocal_basis_columns": [
+      "(1,0,0)",
+      "(-1/2,sqrt(3)/2,0)",
+      "(0,0,2/sqrt(3))"
+    ],
+    "physical_coordinate_map": "x=theta1; y=(theta1+2*theta2)/sqrt(3); z=sqrt(3)*theta3/2",
+    "physical_direct_basis_columns": [
+      "(2*pi,2*pi/sqrt(3),0)",
+      "(0,4*pi/sqrt(3),0)",
+      "(0,0,sqrt(3)*pi)"
+    ],
+    "physical_cell_height": "L_z=sqrt(3)*pi",
+    "physical_cell_volume": "V=(2*pi)^3 exactly, because det(reciprocal_basis)=1",
+    "reference_mass": 1.0,
+    "reference_density": "1/(2*pi)^3, unchanged from V10.4",
+    "transverse_squared_wave_number": "q(m,n)=m^2+n^2-m*n",
+    "full_squared_wave_number": "q(m,n,l)=m^2+n^2-m*n+4*l^2/3",
+    "critical_integer_vectors": [
+      [
+        1,
+        0
+      ],
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        -1,
+        -1
+      ]
+    ],
+    "normalization_reason": "Changing the planar primitive lattice alone would change its area and hence V for fixed height. The explicitly chosen height preserves the old volume and reference mass density, so lambda_star_perp and lambda_c retain their previous numerical values. This is a new mathematical torus registration, not a derived physical geometry."
+  },
+  "lattice_interpretation": {
+    "changed": [
+      "primitive transverse lattice",
+      "longitudinal period fixed to preserve physical cell volume",
+      "admissible Fourier shell and symmetry space"
+    ],
+    "retained": [
+      "volume (2*pi)^3",
+      "uniform probability reference density 1/V",
+      "reference mass one",
+      "constitutive law",
+      "external-field direction and strength",
+      "a_star",
+      "U_star",
+      "G",
+      "nu",
+      "transverse response scale and unit-mode lower crossing"
+    ],
+    "the_lattice_alone_selects_a_stable_pattern": false,
+    "comparison_rule": "Boundary conditions and reciprocal metric determine admissible modes. Equation coefficients and the explicitly defined iteration determine their competition within that space.",
+    "cubic_result_scope": "The previous square/stripe comparison is conditional on the original cubic torus, axis-aligned field and first transverse critical shell; it is retained with an explicit ledger qualification.",
+    "triad_absence_is_shell_specific": true,
+    "all_cubic_reciprocal_triads_excluded": false,
+    "same_critical_space_contains_squares_and_hexagons": false,
+    "rectangular_plot_is_solver_domain": false,
+    "unrestricted_rectangular_supercell_warning": "A 4*pi by 4*pi/sqrt(3) display rectangle additionally admits k=(1/2,0). Restricting to the primitive triangular periodicity requires m+n even in k=(m/2,sqrt(3)*n/2)."
+  },
+  "coefficient_and_branch_conventions": {
+    "normalized_unknown": "h=u/U_star",
+    "residual_sign": "F_norm=A-D",
+    "real_cosine_amplitude": "h=s*(cos(theta1)+cos(theta2)+cos(theta1+theta2))+w; every critical real cosine coefficient equals signed s. The complex Fourier coefficient is z_j=s/2. The remainder w has zero mean and no critical component.",
+    "gamma": "lambda_star_perp*(1-r)/(4*nu)-3*lambda_star_perp^2/8, with lambda_star_perp=lambda_c*r",
+    "complex_amplitude": "h=sum_j(z_j exp(i k_j.x)+conjugate); z_j=A_j/2 and resonant coefficient is 2*gamma.",
+    "transcritical_selector": "lambda(s)-lambda_c=-(gamma/alpha)*s+O(s^2), alpha=-r*(1-nu*lambda_c)",
+    "both_signed_branches_required": true,
+    "transcritical_means_stable": false
+  },
+  "stability_convention": {
+    "map": "The nonlinear field-inverse Picard map with fixed selector; its derivative is [D A]^{-1} D D in the stated normalization.",
+    "critical_multipliers": [
+      "1-gamma*s/lambda_star_perp+O(s^2)",
+      "1+2*gamma*s/lambda_star_perp+O(s^2), multiplicity two",
+      "1+3*gamma*s/lambda_star_perp+O(s^2)",
+      "1, multiplicity two, exact translations"
+    ],
+    "amplitude_difference_directions_retained": true,
+    "locked_triad_phase_retained": true,
+    "translation_phases_retained": true,
+    "nonzero_longitudinal_modes_use_physical_wave_number": "2*l/sqrt(3)",
+    "small_signed_hexagon_branches": "Saddles on both sides of the crossing: one growing radial direction for gamma*s<0; two amplitude-difference and one locked-phase direction for gamma*s>0.",
+    "iteration_is_physical_time": false,
+    "stable_finite_amplitude_hexagons_established": false,
+    "physical_morphology_preference_established": false
+  },
+  "numerical_screening": {
+    "acceptance": {
+      "heat_floor_relative_to_peak": "64*machine_epsilon",
+      "minimum_cartesian_hessian_eigenvalue": ">0",
+      "absolute_raw_mass_defect": "<=1e-10",
+      "refined_full_feedback_relative_residual": "<=2e-9",
+      "independent_selector_difference": "<=5e-9",
+      "picard_phase_vector_residual": "<=2e-7 at both accepted stability cutoffs",
+      "picard_spectral_refinement_difference": "<=2e-6",
+      "clipping_or_density_renormalization": false
+    },
+    "refinement_rule": "If an initial numerical screen fails, retain the failure and refine the affected spatial cutoff, grid or amplitude resolution. Do not tune nu, the lattice normalization, the law, or acceptance thresholds to change the bifurcation or stability outcome. Mark any later execution refinements as such.",
+    "coarse_failures_must_be_retained": true,
+    "finite_numerics_alone_prove_continuum_existence": false,
+    "complete_flag_scope": "Completion of the separately reported numerical suite only; physical Gate 0 remains incomplete."
+  },
+  "isolated_and_whole_space_scope": {
+    "weighted_pullback_tangent": "D[r0(T_h) det(DT_h)] at h=0 applied to v = -lambda*div(r0*grad(exp(nu*lambda*Delta)v))",
+    "nonuniform_reference_inherits_fourier_circle": false,
+    "separate_constant_background_gain": "m(kappa)=(lambda/c_b)*exp(-nu*lambda*kappa^2), kappa=|k_perp|>0; c_b must follow a separately declared density normalization.",
+    "first_constant_background_threshold": "Long-wave limit kappa->0, lambda->c_b; no fixed nonzero first critical circle or periodic spectral gap.",
+    "finite_neutral_radius": "kappa_c^2=log(lambda/c_b)/(nu*lambda) for lambda>c_b, with an already amplified band 0<kappa<kappa_c.",
+    "unit_mass_torus_limit_is_uniform_cosmic_density": false,
+    "positive_uniform_whole_space_density_has_finite_mass": false,
+    "unresolved": [
+      "isolated finite-mass reference",
+      "stationary background",
+      "boundary and mass compatibility",
+      "physical source-only scale calibration",
+      "physical evolution or morphology selection law",
+      "global Solar-System quadrupole",
+      "observational joint test"
+    ]
+  },
+  "source_context": {
+    "new_reference_key": "V10FiveCross1993",
+    "doi": "10.1103/RevModPhys.65.851",
+    "relevant_location": "Printed page 878, equations (4.39)-(4.41).",
+    "attribution_limit": "Context for resonant amplitude competition; not a proof for this gravitational readout, its Picard map or physical pattern selection."
+  },
+  "prohibited_inferences": [
+    "Preferred or physically selected hexagons",
+    "A wall or honeycomb network without a separate geometric extraction rule",
+    "Physical-time instability",
+    "Isolated physical source or calibrated Gate-0 solution",
+    "Continuum existence or all-mode stability proved by numerical residuals alone",
+    "The old cubic result is invalid solely because another lattice admits triads",
+    "A nonzero gamma automatically makes infinitesimal hexagons stable",
+    "An isolated nonuniform reference automatically admits an exact critical Fourier circle",
+    "The unit-mass torus normalization passes unchanged to infinite volume"
+  ]
+}

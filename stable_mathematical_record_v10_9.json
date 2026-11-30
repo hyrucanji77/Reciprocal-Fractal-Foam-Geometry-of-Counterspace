@@ -1,0 +1,559 @@
+{
+  "record_id": "tcgs-stable-mathematical-record-and-gate0-handoff-v10.9",
+  "schema_version": "1.0",
+  "model_revision": "V10.9",
+  "date_provenance": "UTC/session calendar date of this record; no independent timestamp or earlier preregistration is asserted.",
+  "record_kind": "mathematical_scope_and_artifact_freeze_with_uncompleted_physical_handoff",
+  "historical_records_overwritten": false,
+  "prior_registration_records": [
+    {
+      "file": "constitutive_feedback_registration_v10_2.json",
+      "record_id": "tcgs-constitutive-feedback-v10.2",
+      "sha256": "ea4b6b5aa95764411152784e416287f1e1f4c378f63511674b1e6ec16beb5710",
+      "preserved_unchanged": true
+    },
+    {
+      "file": "feedback_boundary_background_registration_v10_3.json",
+      "record_id": "tcgs-feedback-boundary-background-v10.3",
+      "sha256": "aeee899005f2eff69d2b9286c45f8cc1d95d618128340a917022eaf32fdba030",
+      "preserved_unchanged": true
+    },
+    {
+      "file": "joint_gate0_provenance_registration_v10_4.json",
+      "record_id": "tcgs-joint-gate0-provenance-v10.4",
+      "sha256": "03f295ce401d85bc2bd5aa4e9e2bf925b27cc4566252e85b5ff524b2505f734d",
+      "preserved_unchanged": true
+    },
+    {
+      "file": "lattice_pattern_registration_v10_5.json",
+      "record_id": null,
+      "sha256": "edbd9850ac192ec06a389cbf215e7635a57d6e363275bf768f2b17444bd9db34",
+      "preserved_unchanged": true
+    },
+    {
+      "file": "gate0_source_scale_registration_v10_6.json",
+      "record_id": "tcgs-gate0-source-scale-registration-v10.6",
+      "sha256": "45820a52397aa24fedccd3f8677593897046db0d1bd06375e8345273a66e8401",
+      "preserved_unchanged": true
+    },
+    {
+      "file": "isolated_mass_compatibility_registration_v10_7.json",
+      "record_id": "tcgs-isolated-mass-compatibility-v10.7",
+      "sha256": "47b479be6379966eff764f95641fcdcc9ab2a94204763292060a2f9cad2be2e1",
+      "preserved_unchanged": true
+    },
+    {
+      "file": "constitutive_metric_readout_registration_v10_8.json",
+      "record_id": "tcgs-constitutive-metric-readout-v10.8",
+      "sha256": "d66e69aec516eb9b731cebd71e5a6642de3a718c40e3d172b6833688d17067f5",
+      "preserved_unchanged": true
+    }
+  ],
+  "governing_framework": {
+    "canonical_citation_filename": "TCGS-SEQUENTION_core19.pdf",
+    "supplied_workspace_file": "project_sources/02-TCGS-SEQUENTION_core19-3-.pdf",
+    "sha256": "a40bdcc83c28cb8e3728c5389a9fb5b30f0a45ea910216f2337a4e36431f0b4b",
+    "bib_key": "Arellano2026Counterduction",
+    "doi": "10.20944/preprints202511.1472.v2",
+    "scope": "The supplied Core19 remains governing. The mathematical scalar representations do not replace its source axioms or identify the ECL with the effective scalar model.",
+    "Core20_substituted_as_governing": false
+  },
+  "freeze_semantics": {
+    "mathematical_scope_frozen_for_this_release": true,
+    "scope": "Statements, hypotheses, conventions, and executed control records through V10.8; V10.9 consolidates their scope and hands off the unresolved physical inputs.",
+    "new_theorem_or_numerical_result_claimed": false,
+    "new_numerical_execution": false,
+    "new_periodic_continuation": false,
+    "artifact_hashes_bind_verified_baseline_revision": "V10.8",
+    "final_V10_9_release_binding": "The final package manifest.json and SHA256SUMS bind the released V10.9 files; baseline/v10_8_before_stable_freeze/ preserves the preceding sources, PDFs, and metadata.",
+    "new_explanatory_source": "constitutive_metric_existence_remark.tex",
+    "new_explanatory_source_role": "Clarifies the still-open nonlinear isolated fixed-point problem; it does not assert a new existence result.",
+    "mathematical_document_artifact_freeze_is_physical_source_Xi_freeze": false,
+    "physical_preregistration_complete": false,
+    "independently_timestamped_physical_preregistration": false,
+    "physical_values_registered": false,
+    "physical_execution_ready": false,
+    "change_control": "Any scientific change must receive a new version with its changed assumptions and provenance identified. Earlier Euclidean controls and records remain assigned to their original model.",
+    "matched_metric_candidate_independently_registered_before_obstruction_observation": false
+  },
+  "actual_document_inventory": {
+    "independent_local_entrypoint_count": 4,
+    "trilogy_wording": "The local source stack provides the four named entry points below. This record does not infer an unseen third main paper or treat the duplicated Supplement II distribution as another manuscript.",
+    "documents": [
+      {
+        "role": "methods_article",
+        "package": "methods",
+        "title": "Conservative Discrete Source-to-Readout Maps in Four Dimensions",
+        "entrypoint": "main.tex",
+        "canonical_source": "TCGS_conservative_discrete_source_to_readout_FINAL_AMENDED_V9B.tex",
+        "canonical_pdf": "TCGS_conservative_discrete_source_to_readout_FINAL_AMENDED_V9B.pdf",
+        "baseline_revision": "V10.8 release stack",
+        "baseline_source_sha256": "c2d9994a1597815c86d79af34a0b8f64efce3440778bc7e965637be40ac0f551",
+        "baseline_pdf_sha256": "5c15ff60a37980e01bd5335d00b7f8541fbe8f69cec94d3af62218ac1206d210",
+        "baseline_pdf_pages": 114,
+        "baseline_archive_directory": "baseline/v10_8_before_stable_freeze/",
+        "baseline_numbered_references": 49
+      },
+      {
+        "role": "companion_article",
+        "package": "companion",
+        "title": "Reciprocal Fractal-Foam Geometry of Counterspace: Core Geometry, Conservative Discretization, Domain-Merger Benchmark, and Falsification Guide",
+        "entrypoint": "main.tex",
+        "canonical_source": "reciprocal_fractal_foam_core_companion_FINAL_AMENDED_V9B.tex",
+        "canonical_pdf": "reciprocal_fractal_foam_core_companion_FINAL_AMENDED_V9B.pdf",
+        "baseline_revision": "V10.8 release stack",
+        "baseline_source_sha256": "c51918bf216cd6fee8678d457c580cfe630cbf904119f22148978414918922a0",
+        "baseline_pdf_sha256": "a54f201dd46353d6ebafcf3f808a2c4f8b7980397dcd671e09ca991bb7543322",
+        "baseline_pdf_pages": 48,
+        "baseline_archive_directory": "baseline/v10_8_before_stable_freeze/",
+        "baseline_numbered_references": 58
+      },
+      {
+        "role": "arithmetic_supplement",
+        "package": "companion",
+        "title": "Reciprocal Fractal-Foam Geometry of Counterspace: Supplementary Material, Primitive-Scale and Spectral Readouts",
+        "entrypoint": "reciprocal_fractal_foam_arithmetic_supplement.tex",
+        "canonical_source": "reciprocal_fractal_foam_arithmetic_supplement.tex",
+        "canonical_pdf": "reciprocal_fractal_foam_arithmetic_supplement.pdf",
+        "baseline_revision": "V10.8 release stack",
+        "baseline_source_sha256": "2a65c4267990af7450c6d267fe9d6cb89b22a14eb768d08d2650905cf6114ad7",
+        "baseline_pdf_sha256": "d1f28701dac773d874acc6c0b51cfacef804f8e3c1ae45b25c1f3f82f378de5f",
+        "baseline_pdf_pages": 9,
+        "baseline_archive_directory": "baseline/v10_8_before_stable_freeze/",
+        "pdf_displayed_revision": "V10 revised: arithmetic supplement",
+        "pdf_displayed_date": "28 November 2026",
+        "new_build_or_scientific_revalidation_claimed": false
+      },
+      {
+        "role": "supplement_II",
+        "package": "methods",
+        "title": "Periodic Scalar Feedback, Local Bifurcations, and Lattice-Conditioned Patterns",
+        "entrypoint": "TCGS_periodic_feedback_bifurcation_supplement.tex",
+        "canonical_source": "TCGS_periodic_feedback_bifurcation_supplement.tex",
+        "canonical_pdf": "TCGS_periodic_feedback_bifurcation_supplement.pdf",
+        "baseline_revision": "V10.8 release stack",
+        "baseline_source_sha256": "60dd27e7e7c589a85b9943277d763069b4791344b2c4f01d82c37991c431a028",
+        "baseline_pdf_sha256": "a4e327522dc72e87eedf934a9049c615ad4651d095b70b65959955b0b42af466",
+        "baseline_pdf_pages": 33,
+        "baseline_archive_directory": "baseline/v10_8_before_stable_freeze/",
+        "baseline_numbered_references": 12,
+        "duplicate_standalone_distribution": {
+          "package": "supplement2",
+          "entrypoint": "main.tex",
+          "distinct_manuscript": false
+        }
+      }
+    ]
+  },
+  "frozen_evidence": {
+    "V10_8_build_validation": {
+      "package": "methods",
+      "file": "verification/v10_8_build/FINAL_DOCUMENT_VALIDATION.json",
+      "sha256": "c369a24ad08442c1c8951f5daf9380465b8021d02c6c4b2c6096ec01cc6d6e00",
+      "status": "passed",
+      "new_verification_of_earlier_numbers_claimed": false
+    },
+    "supplement_proof_inputs": [
+      {
+        "file": "supplement2_feedback_diagnostic.tex",
+        "sha256": "13cb420a5c6f75ff906ed041ba1f5117a472c451613a3b1fe8e7dfd2d41562b9"
+      },
+      {
+        "file": "supplement2_spectral_external_field.tex",
+        "sha256": "16bd354cdb74a08ac892ddd53a3ef3ed4626373a688ee9998719b114c660be8e"
+      },
+      {
+        "file": "supplement2_cubic_branches.tex",
+        "sha256": "c4cabc5b41b0c47c695eabdc4b9a27a25b1a55b31198d76214d7e33d72145e45"
+      },
+      {
+        "file": "supplement2_hexagonal_branches.tex",
+        "sha256": "4f00acfe48c9f560fdc48a1d8bf88e0657a579180ab1d10c4b833cca4e9accb7"
+      },
+      {
+        "file": "scale_regularization_proposition.tex",
+        "sha256": "d1c6d925516a1352a484228380512134f804ceefef8d8d3b6d2770b0caf7d9ec"
+      },
+      {
+        "file": "isolated_mass_compatibility.tex",
+        "sha256": "744079f8020a283f14a365fe93c1927c6e5b7f38b140b7d5448da0ec4fe2cb33"
+      },
+      {
+        "file": "isolated_mass_decay.tex",
+        "sha256": "8f63891241bddc81281b35f19283242ebb8310348c3e9340a49a500d082e649c"
+      },
+      {
+        "file": "constitutive_metric_compatibility.tex",
+        "sha256": "75483251dc59165a0586d2f48c965f6f3043be799ba9f16e95c995135965a64a"
+      },
+      {
+        "file": "constitutive_metric_decay.tex",
+        "sha256": "8f20c8144ed19ea5f3351e54e7f184b630bbc25ae3b64858791d8552f8e1032d"
+      },
+      {
+        "file": "constitutive_metric_registration.tex",
+        "sha256": "969ff95d13a7d91e4fab885321bc2de170ac77f044118d0fca06f2ad5e60c0b1"
+      }
+    ],
+    "executed_numerical_records_and_focused_drivers": [
+      {
+        "file": "NUMERICAL_RESULTS_SUMMARY.json",
+        "sha256": "a1bb363395f1d386bdba45543ac3d091d41e9f8a2e2c058e122544dd6f1c1e5f"
+      },
+      {
+        "file": "tcgs_feedback_spectrum_external_field_results.json",
+        "sha256": "b14d94046ffa41eb8fa1bf751d2c9ea77631945265c8196cb277d6ee03d97db2"
+      },
+      {
+        "file": "tcgs_nonlinear_feedback_bifurcation_results.json",
+        "sha256": "99a82e440b1a43dcf7046af3dec4015fbfeedc7a467fa71f7da72874f3346a54"
+      },
+      {
+        "file": "tcgs_hexagonal_feedback_bifurcation_results.json",
+        "sha256": "9a815ac87ace894817847dd5aeab97613c081a9b5497061d8b24ae30b5bab32b"
+      },
+      {
+        "file": "tcgs_isolated_mass_compatibility.py",
+        "sha256": "117d499a9b9abae994b7e2721c397a817859098b8a5827b5766a4f881187a4b6"
+      },
+      {
+        "file": "tcgs_isolated_mass_compatibility_results.json",
+        "sha256": "56beeb3b4df718a26d8ce1cdb7795af1cbd18c69b4d69dcf22c7228debf53a66"
+      },
+      {
+        "file": "tcgs_constitutive_metric_readout.py",
+        "sha256": "db8c110783a82dcde84defe1ff6cbd3b123815b0d23cb1d34d0c50dcf449010a"
+      },
+      {
+        "file": "tcgs_constitutive_metric_readout_results.json",
+        "sha256": "d174b840f1c37ba890cd9dfadcbf34d2ccd258db832c9a86212ca7e036c8e006"
+      }
+    ],
+    "numerical_results_reused_without_execution": true
+  },
+  "mathematical_scope_inventory": [
+    {
+      "id": "conservative_source_to_readout",
+      "status": "conditional_mathematics_and_declared_fixture_controls_retained",
+      "location": "methods article and companion",
+      "scope": "Conservative discrete/cochain constructions, convex prescribed-source readouts, and the established manufactured controls retain their stated assumptions.",
+      "does_not_establish": [
+        "source-selected physical inputs",
+        "physical calibration",
+        "general coupled source closure"
+      ]
+    },
+    {
+      "id": "arithmetic_supplement",
+      "status": "unchanged_scope_retained",
+      "location": "reciprocal_fractal_foam_arithmetic_supplement.tex",
+      "scope": "The existing primitive-scale and spectral-readout mathematics, S1-S3 and Appendix SA, remain unchanged.",
+      "does_not_establish": [
+        "source-selected completed arithmetic inputs",
+        "a new arithmetic computation or continuum realization in V10.9"
+      ]
+    },
+    {
+      "id": "periodic_feedback",
+      "status": "local_results_and_executed_controls_retained",
+      "location": "Supplement II Sections 2-5",
+      "scope": "Cubic-torus local stripe/square branches and primitive-triangular-torus resonant branches, with branch direction and Picard iteration spectra in the admitted mode spaces. Small signed hexagonal branches are saddles on both sides.",
+      "conditions": [
+        "wavelength and admitted pattern families depend on the reciprocal lattice",
+        "iteration stability is not physical-time stability"
+      ],
+      "does_not_establish": [
+        "a physical morphology or wavelength",
+        "a finite-amplitude stable hexagonal state",
+        "isolated-source existence"
+      ]
+    },
+    {
+      "id": "whole_space_scale",
+      "status": "proved_under_registered_linear_comparison",
+      "location": "Supplement II Proposition 6.1",
+      "scope": "The separately normalized uniform whole-space multiplier has a long-wave first threshold and no positive finite onset wavenumber. The sharp linear limit is strong, not operator-norm convergence.",
+      "does_not_establish": [
+        "a nonlinear sharp-limit theorem",
+        "scale independence of nonlinear processing",
+        "a complete source from Fourier power alone"
+      ]
+    },
+    {
+      "id": "euclidean_finite_excess",
+      "status": "proved_under_stated_L1_remainder_and_residual_readout_hypotheses",
+      "location": "Supplement II Proposition 7.1, Theorem 7.3 and Lemmas 7.4-7.5",
+      "scope": "Exact background/excess mass balance and directional compatibility; for B=I, a nonscalar constitutive tangent forces M=M0=0. Finite spherical monopole flux does not imply L1 excess.",
+      "does_not_establish": [
+        "a nonzero anisotropic Euclidean self-source in this class",
+        "the same obstruction for every different reference or readout formulation"
+      ]
+    },
+    {
+      "id": "constant_metric_compatibility",
+      "status": "proved_necessary_condition",
+      "location": "Supplement II Theorem 7.6",
+      "identity": "(M-M0)*A_e=(4*pi*G*bar_rho*Lambda/U_star)*M*B",
+      "zero_reference_nonzero_excess_condition": "Lambda*B=[U_star/(4*pi*G*bar_rho)]*A_e",
+      "conditions": [
+        "constant symmetric positive-definite A_e and B",
+        "integrable excesses and nonlinear remainders",
+        "registered residual readout and physical mass measure dX"
+      ],
+      "does_not_establish": [
+        "nonemptiness of the admissible isolated selector set",
+        "pointwise coupled feedback"
+      ]
+    },
+    {
+      "id": "matched_prescribed_readout",
+      "status": "proved_under_sufficient_smooth_monopole_decay_and_prescribed_source_hypotheses",
+      "location": "Supplement II Lemma 7.7",
+      "scope": "For B=A_e, constant-metric conjugacy gives a global orientation-preserving prescribed-input readout; the Jacobian contrast is integrable and obeys the input/output mass identity. The full nonlinear constitutive remainder is retained.",
+      "does_not_establish": [
+        "existence of the assumed nonlinear field solution",
+        "existence, uniqueness, or stability of a coupled isolated fixed point",
+        "uniform nonlinear nu-to-zero or constitutive-floor independence"
+      ]
+    }
+  ],
+  "retained_readout_candidates": {
+    "euclidean": {
+      "tensor": "B=I",
+      "status": "original mathematical comparison retained",
+      "prior_periodic_results_remain_attached": true,
+      "replaced_by_metric_candidate": false
+    },
+    "matched_constant_metric": {
+      "tensor_rule": "B=A_e=DF(p_e)",
+      "normalization": "chi=1 in B=chi*A_e",
+      "status": "separate mathematical candidate frozen in form",
+      "same_tensor_in_heat_and_displacement": true,
+      "updated_from_interior_solution": false,
+      "physical_tensor_value": null,
+      "physical_model_preregistration_complete": false,
+      "A4_role": "Conditional parsimony motivation; no derivation from the source axioms."
+    },
+    "physical_mass_measure": "dX",
+    "residual_assignment": "f=-u/U_star; external affine potential removed before readout",
+    "invariant_readout_parameter": "Lambda*B",
+    "full_map_floor_or_nu_independence_claimed": false,
+    "selected_physical_candidate": null
+  },
+  "open_isolated_problem": {
+    "coupled_nonlinear_fixed_point_exists": null,
+    "existence_proved": false,
+    "uniqueness_proved": false,
+    "physical_stability_proved": false,
+    "necessary_matched_label_if_M0_zero_and_M_nonzero": "Lambda=U_star/(4*pi*G*bar_rho)",
+    "admissible_set_may_be_empty": true,
+    "compensated_M_zero_sources_ruled_out": false,
+    "Gate0_completion_itself_proves_existence": false,
+    "scope": "The finite-reference primary formulation and the separately registered background/excess comparison have distinct existence and boundary questions; no silent transfer is permitted.",
+    "diffuse_long_wave_small_amplitude_branches_ruled_out": false
+  },
+  "unfilled_physical_inputs": {
+    "xi": {
+      "value": null,
+      "independent_channel": null,
+      "complete_rule_and_constants": null,
+      "provenance": null,
+      "must_be_resolved_before": [
+        "target curvature evaluation",
+        "target kinematic comparison"
+      ]
+    },
+    "curvature_average": {
+      "mean_Sigma_abs_H_inverse_m": null,
+      "carrier_and_immersion": null,
+      "curvature_convention": null,
+      "averaging_measure": null,
+      "provenance": null
+    },
+    "physical_source": {
+      "assignment": "[Phi0]=R_m0[Xi]",
+      "Xi_artifact_id": null,
+      "Xi_sha256": null,
+      "reduction_rule_id_and_hash": null,
+      "carrier_metric_and_coordinate_scale": null,
+      "amplitude_normalization": null,
+      "additive_gauge": null,
+      "spectral_amplitudes_and_phases": null,
+      "complete_statistical_law_if_used": null,
+      "morphology_extraction_rule": null,
+      "power_spectrum_alone_sufficient": false,
+      "reduction_independent_of_selector_and_nu": true
+    },
+    "r0_reference_and_background": {
+      "selected_formulation": null,
+      "finite_reference_density_or_probability_rule": null,
+      "physical_reference_mass": null,
+      "reference_volume_form": null,
+      "bar_rho_if_separate_background": null,
+      "reference_excess_and_total_mass": null,
+      "stationary_background_equations": null,
+      "boundary_and_decay_class": null,
+      "uniform_density_on_R3_is_normalized_probability": false
+    },
+    "external_field_and_Ae": {
+      "physical_p_e": null,
+      "orientation_and_sign_convention": null,
+      "physical_or_Newtonian_input_conversion": null,
+      "independent_environmental_provenance": null,
+      "physical_mu_e_and_L_e": null,
+      "physical_A_e": null,
+      "rule": "A_e=mu_e*I+y_e*mu_prime_e*e_hat tensor e_hat; y_e=|p_e|/a_star"
+    },
+    "a_star": {
+      "physical_value_m_s_minus2": null,
+      "rule": "xi*c^2*mean_Sigma(abs(H))",
+      "target_fitted_acceleration_substituted": false
+    },
+    "U_star": {
+      "physical_value_m2_s_minus2": null,
+      "independent_rule_and_provenance": null,
+      "independent_of": [
+        "Lambda",
+        "nu",
+        "feedback iterate",
+        "target residual"
+      ]
+    },
+    "physical_units_and_regularization": {
+      "physical_L0_and_units": null,
+      "constitutive_floor_policy": null,
+      "map_regularization_policy": null,
+      "boundary_removal_policy": null
+    },
+    "target_protocol": {
+      "target_identifiers_and_held_out_status": null,
+      "observables": null,
+      "likelihood_and_joint_covariance": null,
+      "acceptance_rule": null,
+      "independent_freeze_record": null
+    }
+  },
+  "immediate_gate0_deliverables": [
+    {
+      "id": "G0_D1",
+      "name": "Independent xi identification dossier",
+      "status": "unfilled",
+      "deliverable": "A specified independent value or complete rule, all constants, source identifiers, units, uncertainty, and direct/transitive provenance. No candidate channel is selected in this handoff.",
+      "acceptance": [
+        "No target acceleration, kinematics, realized target curvature, residual, or desired gain enters the coefficient rule.",
+        "Resolve and freeze xi before target curvature evaluation; a back-solved desired acceleration is not an independent channel."
+      ]
+    },
+    {
+      "id": "G0_D2",
+      "name": "Complete physical source and geometry bundle",
+      "status": "unfilled",
+      "deliverable": "Immutable Xi, the full R_m0 reduction, physical carrier/metric/immersion, amplitude and gauge, spectral phases or a complete statistical specification, curvature and averaging rules, and morphology extraction.",
+      "acceptance": [
+        "Rule and all free constants are specified independently of Lambda and nu.",
+        "Fourier power alone is not accepted as a complete realization.",
+        "Evaluate target curvature only after the xi rule and value satisfy G0_D1; retain output hashes and units."
+      ]
+    },
+    {
+      "id": "G0_D3",
+      "name": "Typed reference and boundary/background record",
+      "status": "unfilled",
+      "deliverable": "Select and define either a finite reference with its separate physical mass or an explicitly separate background/excess formulation, with equations, volume form, excess class, and asymptotic conditions.",
+      "acceptance": [
+        "Normalization and physical mass dimensions are explicit.",
+        "A positive uniform density on R3 is an infinite background, not a probability reference.",
+        "The chosen field/readout pair satisfies the compatibility hypotheses actually used; spherical flux alone is not an L1 test."
+      ]
+    },
+    {
+      "id": "G0_D4",
+      "name": "External-field, potential-scale and metric record",
+      "status": "unfilled",
+      "deliverable": "Independent physical p_e and U_star rules/values, constitutive law and regularization policy, derived A_e, candidate B and its normalization, residual convention, physical dX mass measure, and units.",
+      "acceptance": [
+        "U_star is fixed independently of selector, heat regularization, iterate and residual.",
+        "If B=A_e is selected, A_e is a registered constant SPD background tangent, not an interior-adapted tensor.",
+        "The invariant Lambda*B and the remaining constitutive-floor dependence are explicit."
+      ]
+    },
+    {
+      "id": "G0_D5",
+      "name": "Joint provenance and readiness review",
+      "status": "unfilled",
+      "deliverable": "A single versioned dependency graph and completed physical-input record, with shared uncertainties, followed by the separately registered observable and acceptance protocol.",
+      "acceptance": [
+        "All required physical inputs above are filled with evidence, dimensions and immutable identifiers.",
+        "Shared measurements enter once, with correlations retained; derived reexpressions are not independent likelihoods.",
+        "Rules, target exclusions and model choice are fixed prospectively before the target calculation.",
+        "Physical execution and observation gates remain closed until their own admissibility and well-posedness requirements are met; no empirical outcome is promised.",
+        "Already examined targets retain their exploratory status; an independent prospective claim requires an appropriate new held-out target or independently documented prior freeze."
+      ]
+    }
+  ],
+  "registration_order": [
+    "G0_R: freeze complete rules and independent reference inputs",
+    "G0_X: resolve and freeze xi before target curvature",
+    "G0_E: evaluate source geometry and physical outputs without changing upstream rules",
+    "G0_C: verify joint physical/reference/field/readout compatibility",
+    "G0_F: separate admissible physical forward or coupled calculation",
+    "G0_O: comparison under the registered target protocol"
+  ],
+  "all_physical_registration_stages_complete": false,
+  "handoff_note": "GATE0_HANDOFF_V10_9.md",
+  "release_date": "2026-11-29",
+  "release_date_provenance": "Client-retained manuscript release date: 29 November 2026. The separate recorded_on_utc_session field identifies only the UTC/session record date.",
+  "retained_model_rules": {
+    "primary_constitutive_beta": 0.45,
+    "fit_beta": false,
+    "primary_acceleration_route": "SOURCE_RULE_ONLY",
+    "a_star_rule": "xi*c^2*mean_Sigma(abs(H))",
+    "fixture_parameters_are_physical_calibration": false,
+    "new_cosmological_background_branch_selected": false
+  },
+  "recorded_on_utc_session": "2026-11-30",
+  "isolated_linearization_and_sharp_limit_remark": {
+    "location": "constitutive_metric_existence_remark.tex",
+    "scope": "Clarification of the open coupled isolated existence problem; no new numerical execution.",
+    "reference_hypothesis": "Uniform reference with transported reference excess sigma identically zero; M0=0 alone is insufficient.",
+    "matched_tensor": "A=A_e constant symmetric positive definite, B=A",
+    "necessary_selector": "Lambda0=U_star/(4*pi*G*bar_rho)",
+    "operator_definitions": {
+      "D_A": "div(A*grad)",
+      "t": "nu*Lambda0>0",
+      "H_t": "exp(t*D_A)"
+    },
+    "density_linearization": {
+      "space": "L2(R3)",
+      "derivative_at_zero": "H_t",
+      "Fourier_multiplier": "exp(-t*K^T*A*K)",
+      "finite_nonzero_wave_number_eigenkernel_of_I_minus_H_t": false,
+      "L2_kernel_of_I_minus_H_t": "{0}",
+      "range_of_I_minus_H_t_closed": false,
+      "inverse_on_range_bounded": false,
+      "standard_Crandall_Rabinowitz_applicable_from_this_linearization": false,
+      "diffuse_long_wave_small_amplitude_branches_ruled_out": false,
+      "reason": "The spectral edge at K=0 is continuous; the lack of an L2 eigenkernel is not a uniform spectral gap or a general exclusion of small-amplitude isolated branches."
+    },
+    "exact_fixed_point_residual": {
+      "equation": "(I-H_t)*varrho=(bar_rho*Lambda0/U_star)*H_t*div(N)+bar_rho*Lambda0*D_A(E_nu)+bar_rho*Q_nu",
+      "N": "F(p_e+grad u)-F(p_e)-A*grad u",
+      "f": "-u/U_star",
+      "C_nu": "2*nu*log(H_t*exp(f/(2*nu)))",
+      "E_nu": "C_nu-H_t*f",
+      "Q_nu": "det(DT_nu)-1-Lambda0*D_A(C_nu)",
+      "heat_log_remainder_may_be_dropped": false
+    },
+    "sharp_limit": {
+      "linear_heat_convergence_on_L2": "H_t -> I strongly as nu -> 0 at fixed Lambda0",
+      "linear_heat_convergence_in_operator_norm": false,
+      "operator_norm_of_I_minus_H_t_for_every_nu_positive": 1,
+      "fixed_input_hypothesis": "Fixed bounded continuous f in the regular prescribed-input setting.",
+      "heat_log_value_limit": "C0(X)=sup_Y {f(Y)-(X-Y)^T*A^(-1)*(X-Y)/(2*Lambda0)}",
+      "heat_log_value_limit_generally_equals_f": false,
+      "E_nu_or_its_derivatives_proved_to_vanish": false,
+      "fixed_nu_diffeomorphism_estimates_establish_uniform_sharp_nonlinear_limit": false,
+      "reason": "The fixed-nu estimates may lose uniform control as nu decreases. Value-level supremal-convolution behavior alone supplies no convergence of the derivatives, Jacobians, or coupled fixed points."
+    }
+  }
+}
