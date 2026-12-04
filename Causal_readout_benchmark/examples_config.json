@@ -1,0 +1,17 @@
+{
+  "length": 1.0,
+  "time": 1.0,
+  "advection": 1.0,
+  "diffusion": 0.01,
+  "spatial_nodes": [16, 32, 64, 128],
+  "linear_steps_per_node": 2,
+  "quadratic_steps_divisor": 16,
+  "wave_number_index": 1,
+  "integrated_load": 1.0,
+  "gap": 0.125,
+  "interior_event": 0.75,
+  "bump_time_width": 0.25,
+  "bump_space_center": 0.5,
+  "bump_space_radius": 0.125,
+  "roundoff_multiplier": 64.0
+}

@@ -1,0 +1,35 @@
+{
+  "log_physical_root_coefficients_theta_1_to_4": [
+    "-I*Co",
+    "-Fo",
+    "I*Co**3/12 - I*Co/12",
+    "-Co**4/8 - Co**3/6 + 5*Co**2*Fo/36 - Co**2/6 - Co/8"
+  ],
+  "symbol_coefficients_theta_0_to_4_after_substitution": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+  ],
+  "unit_circle_real_part_factors": [
+    "(1 - y)*(-(2*x/3 + 1/3)*(y + 1)/2 + 1)",
+    "(1 - x)*(-(x + 1)*(2*y + 1)/6 + 1)",
+    "(1 - x)*(-(x + 1)*(2*y + 1)/9 + 8/3)"
+  ],
+  "expansion_regime": "fixed Co,Fo; this Taylor check does not establish a uniform joint limit",
+  "physical_vs_fourier_integrated_residual_max": 7.105427357601002e-15,
+  "interior_row_vs_cubic_max": 1.7763568394002505e-15,
+  "direct_face_balance_solved_max": 1.8431436932253575e-15,
+  "periodic_mass_balance_solved_max": 5.556666238248908e-16,
+  "uniform_roots_computed": [
+    -4.23606797749979,
+    0.23606797749978967,
+    1.0000000000000013
+  ],
+  "uniform_roots_max_error": 1.3322676295501878e-15,
+  "sampled_mode_cases": 14762,
+  "sampled_max_backward_reciprocal": 0.2360679774997897,
+  "sampled_max_middle_magnitude": 1.000000000000002,
+  "sampled_degree_drops": 2
+}

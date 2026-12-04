@@ -1,19 +1,18 @@
 cff-version: 1.2.0
-message: Please cite the relevant manuscript, V10.12 adopted foundations and application scope. This
-  preprint revision has no assigned DOI. CC BY 4.0 applies to authored material; cited publications retain their
-  own rights.
-title: 'Reciprocal Fractal-Foam Geometry of Counterspace: Core Geometry, Conservative Discretization, Domain-Merger
-  Benchmark, and Falsification Guide — Convex-Hull and Hopf–Cole Shadow Readouts'
+message: Please cite the relevant manuscript, V10.15, dated 3 December 2026. Attribution
+  and licensing terms from the preceding edition apply.
+title: 'Reciprocal Fractal-Foam Geometry of Counterspace: Core Geometry, Conservative
+  Discretization, Domain-Merger Benchmark, and Falsification Guide — Convex-Hull and
+  Hopf–Cole Shadow Readouts'
 type: software
-version: 10.0.12-predeposit
-date-released: '2026-11-30'
+version: 10.0.15-predeposit
+date-released: '2026-12-03'
 authors:
 - family-names: Arellano-Peña
   given-names: Henry
   email: harellano@unal.edu.co
 license: CC-BY-4.0
-abstract: >-
-  The methods and companion papers adopt the foundational logical derivation and A1–A4 source–Shadow architecture of TCGS–SEQUENTION as their starting point. They develop conservative source-to-readout constructions and state the mathematical and physical registration requirements specific to those constructions.
+abstract: Scalar comparisons, operational-clock registration and falsification criteria for the geometry and its carrier models.
 keywords:
 - TCGS-SEQUENTION
 - 4D-Counterduction
@@ -74,18 +73,25 @@ keywords:
 - carrier dimensionality
 - appendix scope
 - strict heat minimum
+- quantized circulation
+- filament stretching
+- spectral energy transfer
+- finite-volume time faces
+- operational response
+- endpoint consistency
 preferred-citation:
   type: article
   status: preprint
-  title: 'Reciprocal Fractal-Foam Geometry of Counterspace: Core Geometry, Conservative Discretization, Domain-Merger
-    Benchmark, and Falsification Guide — Convex-Hull and Hopf–Cole Shadow Readouts'
+  title: 'Reciprocal Fractal-Foam Geometry of Counterspace: Core Geometry, Conservative
+    Discretization, Domain-Merger Benchmark, and Falsification Guide — Convex-Hull
+    and Hopf–Cole Shadow Readouts'
   authors:
   - family-names: Arellano-Peña
     given-names: Henry
     email: harellano@unal.edu.co
   year: 2026
-  month: 11
-  version: V10.12 adopted foundations and application scope
-  notes: V10.12, 30 November 2026. Equations, reference numbering, numerical records and supplements retained.
+  month: 12
+  version: 'V10.15'
+  notes: '3 December 2026. Scalar comparisons, operational-clock registration and falsification criteria for the geometry and its carrier models.'
 repository-code: https://github.com/hyrucanji77/Reciprocal-Fractal-Foam-Geometry-of-Counterspace
 url: https://github.com/hyrucanji77/Reciprocal-Fractal-Foam-Geometry-of-Counterspace

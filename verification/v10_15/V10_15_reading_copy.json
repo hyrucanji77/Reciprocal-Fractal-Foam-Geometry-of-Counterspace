@@ -1,0 +1,49 @@
+{
+  "pages": 245,
+  "works": [
+    {
+      "work": "companion",
+      "start_page": 1,
+      "pages": 60,
+      "end_page": 60
+    },
+    {
+      "work": "methods",
+      "start_page": 61,
+      "pages": 125,
+      "end_page": 185
+    },
+    {
+      "work": "arithmetic",
+      "start_page": 186,
+      "pages": 9,
+      "end_page": 194
+    },
+    {
+      "work": "supplement2",
+      "start_page": 195,
+      "pages": 34,
+      "end_page": 228
+    },
+    {
+      "work": "vortex",
+      "start_page": 229,
+      "pages": 10,
+      "end_page": 238
+    },
+    {
+      "work": "note",
+      "start_page": 239,
+      "pages": 7,
+      "end_page": 245
+    }
+  ],
+  "bookmarks_validated": 237,
+  "links_verified": {
+    "external_URI": 212,
+    "same_document": 1138,
+    "cross_document": 2
+  },
+  "match_every_page_text": true,
+  "match_every_page_render": true
+}

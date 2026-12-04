@@ -1,0 +1,26 @@
+{
+  "clean_driver_sha256": "bf4f4284ef90114737730ac80d53b4d34c507960810c8692d2ef93e4148ae053",
+  "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python uniform_verification.py",
+  "matches": [
+    {
+      "result": "central_large_blocks.csv",
+      "clean_execution_sha256": "7acc8cd9214985437fc95faee0df5e09577d66e93668d59728919a7bdce30ba2",
+      "packaged_sha256": "7acc8cd9214985437fc95faee0df5e09577d66e93668d59728919a7bdce30ba2"
+    },
+    {
+      "result": "signed_root_check.json",
+      "clean_execution_sha256": "344512112a923eec870b710515260282936ef152f5bc6ba696f7658f646ecf26",
+      "packaged_sha256": "344512112a923eec870b710515260282936ef152f5bc6ba696f7658f646ecf26"
+    },
+    {
+      "result": "spatial_modal_gains.csv",
+      "clean_execution_sha256": "df7a10f5d23e8e01a7e92ee00e1b4bb9233cf68e29be6e621d7262d5f36f3ca9",
+      "packaged_sha256": "df7a10f5d23e8e01a7e92ee00e1b4bb9233cf68e29be6e621d7262d5f36f3ca9"
+    },
+    {
+      "result": "upwind_exact_blocks.csv",
+      "clean_execution_sha256": "2af6ed752a65f722483078e93e00675526987deddc72594df9f95642812caec0",
+      "packaged_sha256": "2af6ed752a65f722483078e93e00675526987deddc72594df9f95642812caec0"
+    }
+  ]
+}

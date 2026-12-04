@@ -1,0 +1,10 @@
+{
+  "nonnegative_angle_parameter_triples": 14762,
+  "reflected_computations_including_zero": 14762,
+  "max_reciprocal_exterior_root_magnitude": 0.2360679774997897,
+  "attaining_nonnegative_theta": 0.0,
+  "exterior_root_magnitude_at_attaining_angle": 4.23606797749979,
+  "max_reflected_reciprocal": 0.2360679774997897,
+  "max_paired_reciprocal_discrepancy": 0.0,
+  "scope": "sample maximum; exact zero-mode exterior root is -(2+sqrt(5))"
+}

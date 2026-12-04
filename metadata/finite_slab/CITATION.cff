@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Please cite this verification note when using its finite-slab analysis."
+type: software
+title: "Finite-Slab Response of a Coupled Space–Time Finite-Volume Scheme"
+version: "1"
+date-released: "2026-12-03"
+authors:
+  - family-names: Arellano-Peña
+    given-names: Henry
+    affiliation: "NUEVO ESTANDAR BIOTROPICAL NEBIOT, Colombia"
+    email: harellano@unal.edu.co
+license: CC-BY-4.0
+preferred-citation:
+  type: article
+  title: "Finite-Slab Response of a Coupled Space–Time Finite-Volume Scheme"
+  authors:
+    - family-names: Arellano-Peña
+      given-names: Henry
+  year: 2026
+  month: 12
+  status: preprint
+  version: "1"

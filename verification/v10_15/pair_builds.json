@@ -1,0 +1,32 @@
+{
+  "methods": {
+    "numbered_entries": 57,
+    "inherited_label_numbers_checked": 329,
+    "inherited_bib_ordinals_checked": 56,
+    "compiled_pages": 125,
+    "compiled_file": "TCGS_conservative_discrete_source_to_readout_FINAL_AMENDED_V9B.pdf",
+    "compiled_sha256": "2d6169e93613d678edb23990dc2fa7ea762cc81f05a46fad978fa1bba87d05a4",
+    "latex_or_biber_warnings": [],
+    "relevant_pages_visually_reviewed": [
+      19,
+      101,
+      102,
+      125
+    ]
+  },
+  "companion": {
+    "numbered_entries": 67,
+    "inherited_label_numbers_checked": 102,
+    "inherited_bib_ordinals_checked": 66,
+    "compiled_pages": 60,
+    "compiled_file": "reciprocal_fractal_foam_core_companion_FINAL_AMENDED_V9B.pdf",
+    "compiled_sha256": "e800d811b544a93013742945c8e86096cc54a07683eefb8cc78735ea9085c898",
+    "latex_or_biber_warnings": [],
+    "relevant_pages_visually_reviewed": [
+      22,
+      40,
+      41,
+      60
+    ]
+  }
+}

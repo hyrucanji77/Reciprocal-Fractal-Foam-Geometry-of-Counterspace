@@ -1,5 +1,5 @@
 {
-  "scope": "Verified bibliographic source register. External publication PDFs were consulted during verification and are not distributed in this package.",
+  "scope": "Bibliographic records for source papers used in the geometry manuscripts and companion notes. Where a specific supporting PDF was supplied, its SHA-256 and byte count identify the edition.",
   "sources": [
     {
       "bib_key": "V9Gurbatov1989",
@@ -64,6 +64,162 @@
       "included_in_package": false,
       "verification_scope": "Publisher and Caltech repository metadata; relevant original text at printed page 878, equations (4.39)-(4.41), including the distinction between unstable infinitesimal hexagons, mode competition and finite-amplitude stabilization. No claim to have reviewed the complete article.",
       "verification_date": "2026-11-29"
+    },
+    {
+      "bib_key": "walmsley",
+      "bibliography": "references/Quantized_Vortex_Filaments_references.bib",
+      "title": "Dynamics of quantum turbulence of different spectra",
+      "doi_url": "https://doi.org/10.1073/pnas.1312544110",
+      "public_source_url": "https://arxiv.org/abs/1306.3419v2",
+      "edition_note": "Author preprint, arXiv:1306.3419v2.",
+      "consulted_copy_sha256": "458ff2e11d7785473ee22cb610c8f986c53ff35ac6e5b953f1db09a6e7931674",
+      "consulted_copy_bytes": 576801,
+      "included_in_package": false
+    },
+    {
+      "bib_key": "found",
+      "bibliography": "references/Quantized_Vortex_Filaments_references.bib",
+      "title": "Timeless Counterspace & Shadow Gravity\u2014A Unified Framework: 4D-Counterduction, Foundational Consistency, and Cartographic Inquiry",
+      "doi_url": "https://doi.org/10.20944/preprints202511.1472.v2",
+      "edition_note": "Version 2, 11 August 2026.",
+      "consulted_copy_sha256": "f5246d5df1ea08383f3a515858b30fd5b3355639db317ea2eb97adf7879b5af0",
+      "consulted_copy_bytes": 1212123,
+      "included_in_package": false
+    },
+    {
+      "bib_key": "read",
+      "bibliography": "references/Quantized_Vortex_Filaments_references.bib",
+      "title": "Singular-Set-Mediated Readability and the Extrinsic Constitutive Law: A Cartographic Clarification of Operational Time in TCGS\u2013SEQUENTION",
+      "doi_url": "https://doi.org/10.13140/RG.2.2.30475.45602",
+      "edition_note": "24 July 2026, August edition.",
+      "consulted_copy_sha256": "7873aefa30d2709915a697147d4c860fc89a06d4b294d92eeda0a9e79bc8cfe5",
+      "consulted_copy_bytes": 592486,
+      "included_in_package": false
+    },
+    {
+      "bib_key": "comp",
+      "bibliography": "references/Quantized_Vortex_Filaments_references.bib",
+      "title": "Reciprocal Fractal-Foam Geometry of Counterspace",
+      "edition_note": "V10.13, 3 December 2026, Appendices A\u2013B.",
+      "consulted_copy_sha256": "be44c6b5b6f3f636cbba140d6ade849d5a0bcaf5e70e59c4cedf3f3ea16bb68b",
+      "consulted_copy_bytes": 3764606,
+      "included_in_package": false
+    },
+    {
+      "bib_key": "bott",
+      "bibliography": "references/Quantized_Vortex_Filaments_references.bib",
+      "title": "Differential Forms in Algebraic Topology",
+      "doi_url": "https://doi.org/10.1007/978-1-4757-3951-0",
+      "edition_note": "Section 6, Springer, 1982.",
+      "included_in_package": false
+    },
+    {
+      "bib_key": "meth",
+      "bibliography": "references/Quantized_Vortex_Filaments_references.bib",
+      "title": "Conservative Discrete Source-to-Readout Maps in Four Dimensions",
+      "edition_note": "V10.13, 3 December 2026, Appendix G.",
+      "consulted_copy_sha256": "b49caec24c7c1875e66f92006dee002f16143f74010d086f6c529744d1b6f622",
+      "consulted_copy_bytes": 2822724,
+      "included_in_package": false
+    },
+    {
+      "bib_key": "hatcher",
+      "bibliography": "references/Quantized_Vortex_Filaments_references.bib",
+      "title": "Algebraic Topology",
+      "public_source_url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+      "edition_note": "Section 3.3, Cambridge University Press, 2002.",
+      "included_in_package": false
+    },
+    {
+      "bib_key": "derham",
+      "bibliography": "references/Quantized_Vortex_Filaments_references.bib",
+      "title": "Differentiable Manifolds: Forms, Currents, Harmonic Forms",
+      "doi_url": "https://doi.org/10.1007/978-3-642-61752-2",
+      "edition_note": "Springer, 1984.",
+      "included_in_package": false
+    },
+    {
+      "bib_key": "bes",
+      "bibliography": "references/Quantized_Vortex_Filaments_references.bib",
+      "title": "Nonlocal Energy Transfer Mechanism in Three-Dimensional Quantum Turbulence",
+      "doi_url": "https://doi.org/10.1103/bfg4-qq4w",
+      "public_source_url": "https://arxiv.org/abs/2603.21979v2",
+      "edition_note": "The equation and supplemental-figure numbers follow arXiv:2603.21979v2.",
+      "consulted_copy_sha256": "233f10ee5a7f10dd672e2370cf5121f16b2be5c35130cef8693857780da38aa5",
+      "consulted_copy_bytes": 9599753,
+      "included_in_package": false
+    },
+    {
+      "bib_key": "kalb",
+      "bibliography": "references/Quantized_Vortex_Filaments_references.bib",
+      "title": "Classical direct interstring action",
+      "doi_url": "https://doi.org/10.1103/PhysRevD.9.2273",
+      "included_in_package": false
+    },
+    {
+      "bib_key": "lund",
+      "bibliography": "references/Quantized_Vortex_Filaments_references.bib",
+      "title": "Unified approach to strings and vortices with soliton solutions",
+      "doi_url": "https://doi.org/10.1103/PhysRevD.14.1524",
+      "included_in_package": false
+    },
+    {
+      "bib_key": "ds88",
+      "bibliography": "references/Quantized_Vortex_Filaments_references.bib",
+      "title": "Antisymmetric tensors and spontaneous symmetry breaking",
+      "doi_url": "https://doi.org/10.1016/0370-2693(88)91472-4",
+      "public_source_url": "https://lib-extopc.kek.jp/preprints/PDF/2000/0036/0036396.pdf",
+      "edition_note": "Author preprint of the 1988 Physics Letters B article.",
+      "consulted_copy_sha256": "9e3b89954cb6a217fe1e5ac6948d06438d6337259d46c225c83f810422e8ef05",
+      "consulted_copy_bytes": 157035,
+      "included_in_package": false
+    },
+    {
+      "bib_key": "ds89",
+      "bibliography": "references/Quantized_Vortex_Filaments_references.bib",
+      "title": "Global strings and superfluid vortices",
+      "doi_url": "https://doi.org/10.1103/PhysRevLett.63.2021",
+      "public_source_url": "https://lib-extopc.kek.jp/preprints/PDF/2000/0036/0036732.pdf",
+      "edition_note": "March 1989 preprint MIT-CTP-1728, titled Global String Lifetimes: Never Say Forever!; DOI identifies the published article.",
+      "consulted_copy_sha256": "21e59842c61b792c56278bbc379c6a3aa674bbb034ec7e0364499b965e593cf6",
+      "consulted_copy_bytes": 411464,
+      "included_in_package": false
+    },
+    {
+      "bib_key": "schwarz",
+      "bibliography": "references/Quantized_Vortex_Filaments_references.bib",
+      "title": "Three-dimensional vortex dynamics in superfluid helium-4: Line-line and line-boundary interactions",
+      "doi_url": "https://doi.org/10.1103/PhysRevB.31.5782",
+      "included_in_package": false
+    },
+    {
+      "bib_key": "sergeev",
+      "bibliography": "references/Quantized_Vortex_Filaments_references.bib",
+      "title": "Mutual friction in bosonic superfluids: A review",
+      "doi_url": "https://doi.org/10.1007/s10909-023-02972-4",
+      "edition_note": "Journal of Low Temperature Physics 212 (2023), 251\u2013305, Eq. (27).",
+      "consulted_copy_sha256": "6b11230b9f64a648e6c0b05f38cafbfb658735a5b9685acfe60634d5cd6c423c",
+      "consulted_copy_bytes": 3250321,
+      "included_in_package": false
+    },
+    {
+      "bib_key": "Nishikawa2026",
+      "bibliography": "references/Finite_Slab_Response_references.bib",
+      "title": "On the Effects of Acausality in Finite-Volume Space-Time Discretization",
+      "doi_url": "https://doi.org/10.13140/RG.2.2.36620.68483",
+      "edition_note": "National Institute of Aerospace preprint, 20 November 2026.",
+      "consulted_copy_sha256": "a79eaf265b72c06e15fde2846aa489a2df5ea540ddb4ca5be34e4c9ca9cacbdf",
+      "consulted_copy_bytes": 1237942,
+      "included_in_package": false
+    },
+    {
+      "bib_key": "ArellanoMethods14",
+      "bibliography": "references/Finite_Slab_Response_references.bib",
+      "title": "Conservative Discrete Source-to-Readout Maps in Four Dimensions",
+      "edition_note": "V10.14, 3 December 2026, Section 5.4 and Appendix B.5.",
+      "consulted_copy_sha256": "98824146bd4fc0938aa18747ea916252fcf8a0b95fd7171089dfb520475fa2b4",
+      "consulted_copy_bytes": 2884679,
+      "included_in_package": false
     }
   ]
 }

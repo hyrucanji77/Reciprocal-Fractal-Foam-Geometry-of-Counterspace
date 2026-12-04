@@ -1,0 +1,10 @@
+{
+  "speed": 1.0,
+  "diffusivity": 0.01,
+  "space_sizes": [6, 10, 14],
+  "window_edges": [0.25, 0.75],
+  "clock_nx": 6,
+  "clock_N": 10,
+  "affine_factor": 1.75,
+  "clock_curvature": 0.6
+}

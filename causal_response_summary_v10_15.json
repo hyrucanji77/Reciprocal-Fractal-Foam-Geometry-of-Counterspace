@@ -1,0 +1,42 @@
+{
+  "revision": "V10.15",
+  "reference_scheme": "Nishikawa (2026), linear periodic finite-volume advection–diffusion",
+  "verification_note": "Finite-Slab Response of a Coupled Space–Time Finite-Volume Scheme",
+  "mode_scope": "spatially uniform",
+  "T": 1,
+  "spatial_length": 1,
+  "time_intervals": "N=4m+2, m>=1",
+  "dt": "1/N",
+  "windows": [
+    [
+      0,
+      0.25
+    ],
+    [
+      0.75,
+      1
+    ]
+  ],
+  "time_weights": "1/N inside, 1/(2N) at 0 and 1",
+  "input_norm": "weighted forcing-density L2",
+  "output_norm": "weighted state L2",
+  "upwind": {
+    "asymptotic": "((5+sqrt(5))/40) N^-1 p^(N/2)",
+    "p": "sqrt(5)-2",
+    "meaning_of_p": "inverse absolute value of the uniform exterior root",
+    "exterior_root": "-(2+sqrt(5))"
+  },
+  "central": {
+    "leading_limit": "1/8",
+    "asymptotic": "1/8+7/(16 sqrt(2) N)+O(N^-2)"
+  },
+  "full_block": {
+    "complete_grids_sampled": 6,
+    "both_fluxes": true,
+    "uniform_mode_maximizes_on_sampled_grids": true,
+    "central_liminf_lower_bound": "1/8 for the fixed windows where the full block is defined",
+    "central_limit_determined": false,
+    "all_mode_upwind_upper_bound_established": false
+  },
+  "carrier_response_calculation_performed": false
+}

@@ -1,0 +1,41 @@
+{
+  "revision": "V10.14",
+  "scheme_source": "Nishikawa (2026), Eqs. (2.2)–(2.10)",
+  "test_object": "periodic linear advection–diffusion with initial incoming flux and terminal outflow",
+  "framework_requirements": [
+    "fixed constitutive specification and independently fixed source assignment",
+    "registered physical clock, observable, frame, units and preparation",
+    "admissible independently variable later controls",
+    "earlier and later observation and control windows at fixed positive operational gap",
+    "regular gauge-fixed admissible branch with boundary, interface and constraint residuals",
+    "declared input and observation mass matrices and paths"
+  ],
+  "measure": "total earlier derivative through the solved system plus any direct observable dependence on the later control",
+  "complete_block_series": "Causal_readout_benchmark/data/response_operator.csv",
+  "clock_checks": "Causal_readout_benchmark/data/response_clocks.csv",
+  "configuration_files": [
+    "Causal_readout_benchmark/examples_config.json",
+    "Causal_readout_benchmark/fv_response_config.json"
+  ],
+  "point_responses": "Causal_readout_benchmark/data/fv_sources.csv",
+  "central_witness": "Causal_readout_benchmark/data/central_witness.csv",
+  "reference_problems_completed": true,
+  "vortex_application": {
+    "status": "intervention test inapplicable under supplied registration",
+    "missing": [
+      "source-grounded sheet and coupling",
+      "registered motion law and independently accessible later forcing at fixed preparation"
+    ],
+    "regularity": "transverse intervals; critical and reconnecting sections require separate treatment"
+  },
+  "liquid_lens_application": {
+    "status": "intervention test inapplicable under supplied registration",
+    "missing": [
+      "registered neck dynamics and boundary parameters",
+      "independent later control compatible with the earlier preparation"
+    ]
+  },
+  "scalar_readout": "direct Fourier heat multiplier in the original two- and three-dimensional controls; selector and regularization scales separate from carrier clock",
+  "gate_T": "singular-orbit topology",
+  "registered_4D_production_or_helium_reduction_completed": false
+}

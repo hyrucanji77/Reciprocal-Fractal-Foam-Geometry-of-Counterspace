@@ -1,13 +1,13 @@
 {
   "repository": "https://github.com/hyrucanji77/Reciprocal-Fractal-Foam-Geometry-of-Counterspace",
-  "version": "10.0.12-predeposit",
-  "manuscript_revision": "V10.12 adopted foundations and application scope, 30 November 2026",
-  "publication_update_date": "2026-11-30",
-  "previous_repository_commit": "3d33b1c2771ff381bef022577b9201c0bed10e22",
-  "numerical_record_scope": "V10.12 revises application scope and framework wording. Numerical records retain their original execution scope.",
+  "version": "10.0.15-predeposit",
+  "manuscript_revision": "V10.15 geometry and methods, with quantized-vortex and finite-slab notes, 3 December 2026",
+  "publication_update_date": "2026-12-03",
+  "previous_repository_commit": "dc83264858f78b8220949b0cad3fd6cc41166392",
+  "numerical_record_scope": "The two vortex scripts and the scalar benchmark, including the uniform-mode driver, reproduced 20 data files and two figures. Historical geometry controls retain their original execution dates and scope.",
   "new_numerical_execution_in_V10_9": false,
-  "numerical_controls_rerun_for_repository_push": false,
-  "mathematical_record_frozen_for_this_release": true,
+  "numerical_controls_rerun_for_repository_push": true,
+  "mathematical_record_frozen_for_this_release": false,
   "stable_mathematical_record": "stable_mathematical_record_v10_9.json",
   "gate0_handoff": "GATE0_HANDOFF_V10_9.md",
   "density_feedback_solved": false,
@@ -34,20 +34,20 @@
   "excluded": "LaTeX source documents, source-bearing archives, baseline source trees, source diffs, build auxiliaries and logs, and third-party publication PDFs.",
   "source_documents_and_archives_excluded": true,
   "integrity_note": "This manifest lists all publication files other than manifest.json and SHA256SUMS. SHA256SUMS also includes this manifest.",
-  "provenance_path_convention": "Source filenames, baseline paths and build paths in frozen records identify the separately maintained manuscript packages; those source documents are not distributed here. Earlier dated records remain historical evidence. This manifest and SHA256SUMS bind the current V10.11 repository files.",
+  "provenance_path_convention": "Paths in this manifest are relative to the repository root. Earlier dated records preserve their original source and build paths.",
   "source_inventory": {
     "path": "reference_papers/reference_inventory.json",
-    "bytes": 3810,
-    "sha256": "08aa190a2db3884e69da59baf118956c71831164b7df3602e02cda9c475dbb9c",
+    "bytes": 11641,
+    "sha256": "2b12f1fd48416690d01e5bd31ff9529a635e3e3cc10d7acc0e1f2cb2d9ecea87",
     "third_party_publication_pdfs_included": false
   },
-  "new_numerical_execution_for_repository_push": false,
+  "new_numerical_execution_for_repository_push": true,
   "new_control_suite_execution_in_V10_11": false,
-  "accepted_scientific_revision": "V10.12",
+  "accepted_scientific_revision": "V10.15",
   "github_release_created_by_this_update": false,
   "doi_work_deferred": true,
   "repository_visibility_changed": false,
-  "current_scope_record": "appendix_scope_registration_v10_11.json",
+  "current_scope_record": "causal_response_summary_v10_15.json",
   "previous_release_metadata": {
     "repository": "https://github.com/hyrucanji77/Reciprocal-Fractal-Foam-Geometry-of-Counterspace",
     "version": "10.0.9-predeposit",
@@ -658,29 +658,36 @@
     ]
   },
   "publication_adaptations": [
-    "README gains the V10.11 overview, current citation guidance and an explicitly historical preceding guide.",
-    "Selected final build and visual/preservation summaries are included without LaTeX sources, source diffs or build logs.",
-    "The submitted V10.10 evidence guide gains a repository-location notice; its original text follows unchanged.",
-    "Repository-specific manifest and SHA256SUMS are regenerated."
+    "The six works are available individually and as a single 245-page reading copy.",
+    "Numerical_controls contains the vortex controls. Causal_readout_benchmark contains the scalar experiments and uniform-mode verification.",
+    "The file manifest and checksums cover the complete repository publication."
   ],
   "documents": [
     {
-      "role": "methods",
-      "path": "papers/TCGS_conservative_discrete_source_to_readout_FINAL_AMENDED_V9B.pdf",
-      "bytes": 3042501,
-      "sha256": "939d76ee11fbec3622bafb3c76643cacae457ab9a1bfd4169ed9025596747090",
-      "pages": 116,
-      "revision": "V10.12",
-      "numbered_references": 53
-    },
-    {
       "role": "companion",
       "path": "papers/reciprocal_fractal_foam_core_companion_FINAL_AMENDED_V9B.pdf",
-      "bytes": 3835823,
-      "sha256": "3eb1eab126d9746f99cbca3bce45e7b58e45cca670a76339e221ebf27dd18d73",
-      "pages": 53,
-      "revision": "V10.12",
-      "numbered_references": 62
+      "bytes": 3772114,
+      "sha256": "e800d811b544a93013742945c8e86096cc54a07683eefb8cc78735ea9085c898",
+      "pages": 60,
+      "revision": "V10.15",
+      "numbered_references": 67
+    },
+    {
+      "role": "methods",
+      "path": "papers/TCGS_conservative_discrete_source_to_readout_FINAL_AMENDED_V9B.pdf",
+      "bytes": 2840104,
+      "sha256": "2d6169e93613d678edb23990dc2fa7ea762cc81f05a46fad978fa1bba87d05a4",
+      "pages": 125,
+      "revision": "V10.15",
+      "numbered_references": 57
+    },
+    {
+      "role": "arithmetic_supplement",
+      "path": "papers/reciprocal_fractal_foam_arithmetic_supplement.pdf",
+      "bytes": 281536,
+      "sha256": "d1f28701dac773d874acc6c0b51cfacef804f8e3c1ae45b25c1f3f82f378de5f",
+      "pages": 9,
+      "revision": "V10 revised, 28 November 2026, unchanged"
     },
     {
       "role": "supplement_II",
@@ -692,12 +699,28 @@
       "numbered_references": 12
     },
     {
-      "role": "arithmetic_supplement",
-      "path": "papers/reciprocal_fractal_foam_arithmetic_supplement.pdf",
-      "bytes": 281536,
-      "sha256": "d1f28701dac773d874acc6c0b51cfacef804f8e3c1ae45b25c1f3f82f378de5f",
-      "pages": 9,
-      "revision": "V10 revised, 28 November 2026, unchanged"
+      "role": "vortex",
+      "path": "papers/Quantized_Vortex_Filaments.pdf",
+      "bytes": 333255,
+      "sha256": "eb66d36a82d704f16192dfd533fff74bc38c386a7ca962da8f0d5ad62e33b8c3",
+      "pages": 10,
+      "revision": "Version 2"
+    },
+    {
+      "role": "finite_slab",
+      "path": "papers/Finite_Slab_Response.pdf",
+      "bytes": 333650,
+      "sha256": "4ec523ded9538c5249a51497d1dccda112e18057ec9d1b428dbbbb263599c088",
+      "pages": 7,
+      "revision": "Version 1"
+    },
+    {
+      "role": "complete_reading_copy",
+      "path": "papers/TCGS_Geometry_and_Vortex_V10_15.pdf",
+      "bytes": 8510581,
+      "sha256": "ea841c24009137544415fa2d58c1c1a527f2c19d2b8cdb63ae88ad10d63a63e1",
+      "pages": 245,
+      "revision": "V10.15"
     }
   ],
   "files": [
@@ -717,14 +740,19 @@
       "sha256": "71ccc04c767f69b0f3fca684ea03834b564f68d084fb208fe3b5e3e397535969"
     },
     {
+      "path": "CHANGELOG_V10_15.md",
+      "bytes": 2321,
+      "sha256": "0eada0e45b0d1c00bce660d3b1957d9a4a1fd7dd816ce23e579412c4d8203213"
+    },
+    {
       "path": "CITATION.cff",
-      "bytes": 3239,
-      "sha256": "57bb467d52653cdfa56445c57b91774fba396cb6e0d03de4704438290d39e922"
+      "bytes": 3099,
+      "sha256": "217834da5f3d84e0d3c36ac9ee11d82c06932f57213b4a81be0ac10022558ef7"
     },
     {
       "path": "CLAIM_STATUS_LEDGER.csv",
-      "bytes": 63107,
-      "sha256": "ac17fc3f24ba01647d9a9b988d1623d7aa4211ae0e79dfc3957de8a28a1cdff0"
+      "bytes": 68298,
+      "sha256": "b6a6a209c7014391587b6f117754ee59b0899fa189487b693ffef13f8dafe205"
     },
     {
       "path": "CLAIM_STATUS_VOCABULARY.csv",
@@ -740,6 +768,186 @@
       "path": "CONSTITUTIVE_METRIC_READOUT_SUMMARY.md",
       "bytes": 8283,
       "sha256": "4d359f349c98df02f51e0b9dadb33f5a9c2f67d8a5d63a5a2f918b1f0c44dd5d"
+    },
+    {
+      "path": "Causal_readout_benchmark/CENTRAL_WITNESS.md",
+      "bytes": 3532,
+      "sha256": "a496f79064d3dc1a23252c5f6bde7305524717be2361c94959cf570b9ab221e6"
+    },
+    {
+      "path": "Causal_readout_benchmark/CORE.md",
+      "bytes": 3362,
+      "sha256": "205455109d97bbeeefda2943e0a19c79379fdcf80bad8259e90c89114b24bb62"
+    },
+    {
+      "path": "Causal_readout_benchmark/EXAMPLES.md",
+      "bytes": 8091,
+      "sha256": "ae450943d3c4eb942561d502cc8fd6c1b36635a30d529545989f46e4ad27bc41"
+    },
+    {
+      "path": "Causal_readout_benchmark/README.md",
+      "bytes": 4227,
+      "sha256": "461cf95877b1d79df6b1a53f40138fa269bca3581c45e6d4d5f0629ddb85d566"
+    },
+    {
+      "path": "Causal_readout_benchmark/RESPONSE.md",
+      "bytes": 4825,
+      "sha256": "8bcd91a2e8ac69b6639d6f8b56ab99c01acedd13053d37850b39717c92057bfc"
+    },
+    {
+      "path": "Causal_readout_benchmark/causal_readout_response_control.py",
+      "bytes": 772,
+      "sha256": "bff58988580ccbe1d2a1b28bbeb99e452e868172f80ef786c9e67e1ed09512a8"
+    },
+    {
+      "path": "Causal_readout_benchmark/central_witness.py",
+      "bytes": 4670,
+      "sha256": "0d812f84978f906b8c616ab39b47565d2d6ee9f5f945d92ea41e59afdafa8986"
+    },
+    {
+      "path": "Causal_readout_benchmark/data/central_witness.csv",
+      "bytes": 4270,
+      "sha256": "51d0e2992fcd0293a9c6441a5042cf40cd0a66a334caa689d0da4974b02ad157"
+    },
+    {
+      "path": "Causal_readout_benchmark/data/fv_accuracy.csv",
+      "bytes": 5353,
+      "sha256": "fa04953192edecc6c8056f24b2b420beb558761e71cb18a25d6d8908a1111875"
+    },
+    {
+      "path": "Causal_readout_benchmark/data/fv_figure3.csv",
+      "bytes": 18043,
+      "sha256": "9372d7e3c49e74e6daaa2d6329e21556fd1ebe5fb243a679fe65276e2fdaa46a"
+    },
+    {
+      "path": "Causal_readout_benchmark/data/fv_sources.csv",
+      "bytes": 41579,
+      "sha256": "4f398b7c3fe769397529517d67b59cf2ba48d44ed2122f9dd66b25b088b816a1"
+    },
+    {
+      "path": "Causal_readout_benchmark/data/fv_uniform_coefficients.csv",
+      "bytes": 2399,
+      "sha256": "4e8234c6d76645b92d0ef0914ccf9c7725bb1e0fb5ddb8bb6cfbd968ad0127a6"
+    },
+    {
+      "path": "Causal_readout_benchmark/data/response_clocks.csv",
+      "bytes": 1356,
+      "sha256": "a1d73e9111893f1536a8dad1a2722f1d5ea04e77e50a9e0dcb3e68f1ecf19921"
+    },
+    {
+      "path": "Causal_readout_benchmark/data/response_operator.csv",
+      "bytes": 2178,
+      "sha256": "8bf0e2e8362fb929622961880c3d8a9e5cb311772eacae1aa92217887f32072f"
+    },
+    {
+      "path": "Causal_readout_benchmark/data/response_precision.csv",
+      "bytes": 262,
+      "sha256": "f8e14bc3cc0922edabc45cfd6df8167c670b7243d7b53695f63224e39ede5260"
+    },
+    {
+      "path": "Causal_readout_benchmark/examples_config.json",
+      "bytes": 387,
+      "sha256": "75b798e17e16972d301662edcbb2f918b133a538ef4e0b3612f77f2d2178e30a"
+    },
+    {
+      "path": "Causal_readout_benchmark/experiments.py",
+      "bytes": 12892,
+      "sha256": "5518596174d4ba67bd84cc5889621d3188b4064acb4ddbdad705916ef7925b10"
+    },
+    {
+      "path": "Causal_readout_benchmark/figures/refinement_response.pdf",
+      "bytes": 21344,
+      "sha256": "33f7cd37c75272c307dfd08d1b3d1857340e1cc3f44ae76874c7ea0b31a7653f"
+    },
+    {
+      "path": "Causal_readout_benchmark/figures/weighted_operator_response.pdf",
+      "bytes": 21023,
+      "sha256": "042267b76bc0082c49e2b2ea46ad41de83f77153474445a919895a07762bd01d"
+    },
+    {
+      "path": "Causal_readout_benchmark/fourier_verification.py",
+      "bytes": 7623,
+      "sha256": "4d4914400fa96d73d224ef894e428a713f66ea07e7ff507cd1bc4d97b18f90d9"
+    },
+    {
+      "path": "Causal_readout_benchmark/fv_response.py",
+      "bytes": 10780,
+      "sha256": "6ee6ffd4af25592e97381aca0b4ad3489db4e1461256452bae1579b592c39f3b"
+    },
+    {
+      "path": "Causal_readout_benchmark/fv_response_config.json",
+      "bytes": 189,
+      "sha256": "30cc70b9fd52a0fcd0ca6a8d91146bbc83a587c19b6117850285104e7c375461"
+    },
+    {
+      "path": "Causal_readout_benchmark/fv_response_precision.py",
+      "bytes": 4394,
+      "sha256": "e0d586881e59c9348b47c76a9a02f1e5721a10e11c4c995cac225114b0d3df4f"
+    },
+    {
+      "path": "Causal_readout_benchmark/fv_system.py",
+      "bytes": 6559,
+      "sha256": "da919204bb5633f305d3e1507c27603b34e9d30415b403b819ad87647fd440e4"
+    },
+    {
+      "path": "Causal_readout_benchmark/literal_lsq_check.py",
+      "bytes": 5759,
+      "sha256": "96790beb2d33676d1d18ff93fed65652db650f7757f1fb67e42650c132bd0ee5"
+    },
+    {
+      "path": "Causal_readout_benchmark/plot_response.py",
+      "bytes": 3397,
+      "sha256": "c02596e52891eeae0af775ec9e160347e744ab2c6ef04273a6815498aa2b3721"
+    },
+    {
+      "path": "Causal_readout_benchmark/requirements.txt",
+      "bytes": 74,
+      "sha256": "35569a3d6c1090d3577448d2af0e30a50fa5ee95695d9b73875ea416fda8e58b"
+    },
+    {
+      "path": "Causal_readout_benchmark/results/fourier_checks.json",
+      "bytes": 1124,
+      "sha256": "f05745a9e97307ef4f8dcdb25721a973c9bc8098d6ddc24ab9d3cc68494eb5f2"
+    },
+    {
+      "path": "Causal_readout_benchmark/results/fourier_root_sample.csv",
+      "bytes": 1348767,
+      "sha256": "ae52d05901619c36701aaa094aff1db135b6b85f68fafcd9d121cb285d2e7913"
+    },
+    {
+      "path": "Causal_readout_benchmark/results/literal_lsq.json",
+      "bytes": 998,
+      "sha256": "de8d0f474aa4053c5037cc61d3be1e02b8b41bc38008b32d0cc076bbe2fe6937"
+    },
+    {
+      "path": "Causal_readout_benchmark/uniform_mode/README.md",
+      "bytes": 3849,
+      "sha256": "790c4d8d0b432bf6d4569482f99ad7832cb8079bfe6468c986a0393020a117f5"
+    },
+    {
+      "path": "Causal_readout_benchmark/uniform_mode/data/central_large_blocks.csv",
+      "bytes": 984,
+      "sha256": "7acc8cd9214985437fc95faee0df5e09577d66e93668d59728919a7bdce30ba2"
+    },
+    {
+      "path": "Causal_readout_benchmark/uniform_mode/data/signed_root_check.json",
+      "bytes": 439,
+      "sha256": "344512112a923eec870b710515260282936ef152f5bc6ba696f7658f646ecf26"
+    },
+    {
+      "path": "Causal_readout_benchmark/uniform_mode/data/spatial_modal_gains.csv",
+      "bytes": 10007,
+      "sha256": "df7a10f5d23e8e01a7e92ee00e1b4bb9233cf68e29be6e621d7262d5f36f3ca9"
+    },
+    {
+      "path": "Causal_readout_benchmark/uniform_mode/data/upwind_exact_blocks.csv",
+      "bytes": 949,
+      "sha256": "2af6ed752a65f722483078e93e00675526987deddc72594df9f95642812caec0"
+    },
+    {
+      "path": "Causal_readout_benchmark/uniform_mode/uniform_verification.py",
+      "bytes": 11268,
+      "sha256": "bf4f4284ef90114737730ac80d53b4d34c507960810c8692d2ef93e4148ae053"
     },
     {
       "path": "DUALITY_MORPHOLOGY_CONTROL_SUMMARY.md",
@@ -823,13 +1031,58 @@
     },
     {
       "path": "NUMERICAL_RESULTS_SUMMARY.json",
-      "bytes": 1332101,
-      "sha256": "21f4858a108484526f14f2d404c0d1c3d5dc73e8422f66e6690f34f2ca470bfe"
+      "bytes": 1336216,
+      "sha256": "3ba289b6b8d2fd0d0fc27f9dc4091e8089da714342f4450da8c8a3df23990afe"
+    },
+    {
+      "path": "Numerical_controls/README.md",
+      "bytes": 8285,
+      "sha256": "5038a346d511a0be6d9603505db5fe5fa620857c0a9df21da42a90b88acb3195"
+    },
+    {
+      "path": "Numerical_controls/data/circle_production.csv",
+      "bytes": 1002,
+      "sha256": "96d9e6b9d341ff7b647ca0acbf1cb9131c80e66ca4076fb074a1ebc21cccb4ef"
+    },
+    {
+      "path": "Numerical_controls/data/orientation_moments.csv",
+      "bytes": 216,
+      "sha256": "ed546a79bc19abdfbd26d9ff84186b5ba388f5727c9cd163cbedb1228cca7ebc"
+    },
+    {
+      "path": "Numerical_controls/data/phase_periods.csv",
+      "bytes": 1356,
+      "sha256": "d2640973bb39db639a92991b4c04bc8f1474cb0e8accb3f3f38d19e6cb50dfa5"
+    },
+    {
+      "path": "Numerical_controls/data/shell_exchange.csv",
+      "bytes": 666,
+      "sha256": "573455fde0bc2863557ff9facb2ff3da71b19f7ce437619c6a858d004aacffd1"
+    },
+    {
+      "path": "Numerical_controls/data/wire_energy.csv",
+      "bytes": 1118,
+      "sha256": "70358b475990089dd47a8d9e85c7ea0b88d3f0841142f4161985a174186cf85a"
+    },
+    {
+      "path": "Numerical_controls/phase_shell_controls.py",
+      "bytes": 5500,
+      "sha256": "e9009bc810f89448bf77cb5a48ef54f08e1cd03c7e66fba16a45a1d9c231887d"
+    },
+    {
+      "path": "Numerical_controls/phase_shell_notes.md",
+      "bytes": 2635,
+      "sha256": "d7957c56c47cb5ec74135df4ea95b8643bc075359ca7ebd7efe286037b4458e0"
+    },
+    {
+      "path": "Numerical_controls/vortex_geometry_controls.py",
+      "bytes": 10062,
+      "sha256": "ab48df05e1833ce00adb0325e81adb87c00302205246615fd91a42ebfa4fe24d"
     },
     {
       "path": "README.md",
-      "bytes": 46758,
-      "sha256": "eddcb3789b6b939f3924e8a7bbdee4093d51f639205ba267b0f0747722fb8be6"
+      "bytes": 47575,
+      "sha256": "6028fd03f5cdf4c0816193a107cb31413fb608a2015df55f87c00b86ae7c5e38"
     },
     {
       "path": "README_V10_10_CLOSURE.md",
@@ -858,13 +1111,23 @@
     },
     {
       "path": "VERSION",
-      "bytes": 98,
-      "sha256": "799fdb4ce69c966f2a644560b955f04b8ecbd164ff75cbd7c1536d5d013ed5ec"
+      "bytes": 23,
+      "sha256": "fbe37575d69f19b9f321301bab26b7f4aac2f49b861390724c6d39f80b42d0e9"
     },
     {
       "path": "appendix_scope_registration_v10_11.json",
       "bytes": 6728,
       "sha256": "a955d9806842d6ca661b19949cae06aea4d3a2a9c5e961074b361a333ce59a55"
+    },
+    {
+      "path": "causal_response_registration_v10_14.json",
+      "bytes": 2206,
+      "sha256": "49fba204fc88cee54835592544768910c16644f05edff805429e71ee61e3f1d8"
+    },
+    {
+      "path": "causal_response_summary_v10_15.json",
+      "bytes": 1230,
+      "sha256": "e37ccc5c672844fcdfe150ab3e3da2334bafa9961973eae9b152f2c69e8e5122"
     },
     {
       "path": "code/consistency_recipe_audit.py",
@@ -1117,29 +1380,49 @@
       "sha256": "edbd9850ac192ec06a389cbf215e7635a57d6e363275bf768f2b17444bd9db34"
     },
     {
+      "path": "metadata/finite_slab/CITATION.cff",
+      "bytes": 660,
+      "sha256": "28ea9e58a5280f1d72bfd244a774cd472ae32a904c377cc61800c3a62390c697"
+    },
+    {
       "path": "metadata/methods/CITATION.cff",
-      "bytes": 3340,
-      "sha256": "8d945ce8b8ddded299e263dac4f5dd0405475fc58c820d9780da4155dc23f405"
+      "bytes": 3252,
+      "sha256": "fa6856f7b0a74be876a8a8b1a77b878a7198b8e09849161575532cfad90aa408"
     },
     {
       "path": "metadata/methods/CLAIM_STATUS_LEDGER.csv",
-      "bytes": 63182,
-      "sha256": "ce8218f3d1b2e9595154626eb1a1b4de2ccbf85aaf84998b5a7581e37073013b"
+      "bytes": 67952,
+      "sha256": "38621da5f131a270c2617dbd7dfd071138866faab9b46928673e52ee241c06e7"
     },
     {
       "path": "metadata/methods/NUMERICAL_RESULTS_SUMMARY.json",
-      "bytes": 1336039,
-      "sha256": "23861da84d4c947ed4b029e05135e8e4fb5a1ab2df4169535ec55f9565d67497"
+      "bytes": 1340154,
+      "sha256": "66a28881b2c5e5b8921ed2eccc643794756e22824b2f3441955223e53ed44da0"
     },
     {
       "path": "metadata/methods/zenodo.json",
-      "bytes": 3863,
-      "sha256": "36a30fbaeb3e21ae7dc9b8d066a4c93fe558e6f05cec32b2ccd9dc2d25b82bfd"
+      "bytes": 3101,
+      "sha256": "1112eecf3155c1ac956785eeb61b618ddde3f7197d5036dab786cfa7a9776c36"
+    },
+    {
+      "path": "papers/Finite_Slab_Response.pdf",
+      "bytes": 333650,
+      "sha256": "4ec523ded9538c5249a51497d1dccda112e18057ec9d1b428dbbbb263599c088"
+    },
+    {
+      "path": "papers/Quantized_Vortex_Filaments.pdf",
+      "bytes": 333255,
+      "sha256": "eb66d36a82d704f16192dfd533fff74bc38c386a7ca962da8f0d5ad62e33b8c3"
+    },
+    {
+      "path": "papers/TCGS_Geometry_and_Vortex_V10_15.pdf",
+      "bytes": 8510581,
+      "sha256": "ea841c24009137544415fa2d58c1c1a527f2c19d2b8cdb63ae88ad10d63a63e1"
     },
     {
       "path": "papers/TCGS_conservative_discrete_source_to_readout_FINAL_AMENDED_V9B.pdf",
-      "bytes": 3042501,
-      "sha256": "939d76ee11fbec3622bafb3c76643cacae457ab9a1bfd4169ed9025596747090"
+      "bytes": 2840104,
+      "sha256": "2d6169e93613d678edb23990dc2fa7ea762cc81f05a46fad978fa1bba87d05a4"
     },
     {
       "path": "papers/TCGS_periodic_feedback_bifurcation_supplement.pdf",
@@ -1153,28 +1436,38 @@
     },
     {
       "path": "papers/reciprocal_fractal_foam_core_companion_FINAL_AMENDED_V9B.pdf",
-      "bytes": 3835823,
-      "sha256": "3eb1eab126d9746f99cbca3bce45e7b58e45cca670a76339e221ebf27dd18d73"
+      "bytes": 3772114,
+      "sha256": "e800d811b544a93013742945c8e86096cc54a07683eefb8cc78735ea9085c898"
     },
     {
       "path": "reference_papers/README.txt",
-      "bytes": 500,
-      "sha256": "0f2fbf399e4fd8c982a06e7017746bfcac07967fe257c154228c514f69c374a4"
+      "bytes": 741,
+      "sha256": "fc48a2e0568f3584e94f4d6d9dc53a6455fff1dca54b30a4942803aa8c4d5565"
     },
     {
       "path": "reference_papers/reference_inventory.json",
-      "bytes": 3810,
-      "sha256": "08aa190a2db3884e69da59baf118956c71831164b7df3602e02cda9c475dbb9c"
+      "bytes": 11641,
+      "sha256": "2b12f1fd48416690d01e5bd31ff9529a635e3e3cc10d7acc0e1f2cb2d9ecea87"
+    },
+    {
+      "path": "references/Finite_Slab_Response_references.bib",
+      "bytes": 723,
+      "sha256": "98371b3b173f09e92f052119638f1a6b5a3110e05545aad15e6f713a9f1a6104"
+    },
+    {
+      "path": "references/Quantized_Vortex_Filaments_references.bib",
+      "bytes": 4411,
+      "sha256": "545ab04a00171ebd5d755cf51f6508971abbe92c3ad9093892eca312bbfde078"
     },
     {
       "path": "references/README.md",
-      "bytes": 573,
-      "sha256": "00cd64e6754b9727b261c1fb6bbe1dba0e5ebdea0602adb3c6b93f513c660c38"
+      "bytes": 828,
+      "sha256": "95911725fbc2663c196135ad9642b833dcf91109ee3b6868fd45a22697079515"
     },
     {
       "path": "references/TCGS_conservative_discrete_source_to_readout_FINAL_AMENDED_V9B_references.bib",
-      "bytes": 25889,
-      "sha256": "b81ddb461e9aeedc1284208cebd3b7496efbc4ef506edd7c20b9907ddd72eb5e"
+      "bytes": 27564,
+      "sha256": "32d5d4730f15643883e6a8ec959a1769b557d5760bd31fb407bf257e4ba5a901"
     },
     {
       "path": "references/TCGS_periodic_feedback_bifurcation_supplement_references.bib",
@@ -1182,9 +1475,14 @@
       "sha256": "9d9a211e9a0ab4413fdd1d1f996fc65ddc60c92381e26fe96d9747820fd70836"
     },
     {
+      "path": "references/reciprocal_fractal_foam_arithmetic_supplement_references.bib",
+      "bytes": 39048,
+      "sha256": "beb7dae7b53e87bb94a13a7eeea2969bfec8451ba34496e1b72cf68f86b3ca44"
+    },
+    {
       "path": "references/reciprocal_fractal_foam_core_companion_FINAL_AMENDED_V9B_references.bib",
-      "bytes": 47764,
-      "sha256": "942a48aeb0a67486a40908dbff0f11f25cbf719f2f4cfbf3241ef4ddce09161f"
+      "bytes": 50288,
+      "sha256": "b739e8a59624608a843c3a42737718110f3c85386bdd4c82f85c64abd5dd83ae"
     },
     {
       "path": "requirements-arithmetic.txt",
@@ -1437,6 +1735,21 @@
       "sha256": "59c499943a37a8e6bbfd1c3bdb1536c5917d15a15bd98e5fc46952bb0afbff46"
     },
     {
+      "path": "verification/v10_15/V10_15_reading_copy.json",
+      "bytes": 861,
+      "sha256": "560d64d40cd8b1c0ff8843241552c77367287714d133beb138a12af5bf7c8874"
+    },
+    {
+      "path": "verification/v10_15/V10_15_uniform_clean_reproduction.json",
+      "bytes": 1195,
+      "sha256": "f57bb7eb6dc95bfe3b4b1bf3f92417503383ce25bb8a90f436013f99def7bacd"
+    },
+    {
+      "path": "verification/v10_15/pair_builds.json",
+      "bytes": 931,
+      "sha256": "b1110a0b735d3f4a174944575d36b16b625cfe4d69e68f6d9609fecac752a09e"
+    },
+    {
       "path": "verification/v10_9/FINAL_BUILD_QA_V10_9.md",
       "bytes": 3906,
       "sha256": "56564fb21ff9b088a8bbe533b1e25348f679d91a2185384a235814ba99beb5b6"
@@ -1468,15 +1781,25 @@
     },
     {
       "path": "zenodo.json",
-      "bytes": 3809,
-      "sha256": "cf796727a6c24f0a6b9a8851ad0d8a907efc45f17e81e05f1d4b129ad18a5227"
+      "bytes": 3018,
+      "sha256": "e31b03769dd9363f3e2d765dd984183678e63026daafaa766467b2568f4ea47b"
     }
   ],
   "bibliographies": [
     {
+      "path": "references/Finite_Slab_Response_references.bib",
+      "bytes": 723,
+      "sha256": "98371b3b173f09e92f052119638f1a6b5a3110e05545aad15e6f713a9f1a6104"
+    },
+    {
+      "path": "references/Quantized_Vortex_Filaments_references.bib",
+      "bytes": 4411,
+      "sha256": "545ab04a00171ebd5d755cf51f6508971abbe92c3ad9093892eca312bbfde078"
+    },
+    {
       "path": "references/TCGS_conservative_discrete_source_to_readout_FINAL_AMENDED_V9B_references.bib",
-      "bytes": 25889,
-      "sha256": "b81ddb461e9aeedc1284208cebd3b7496efbc4ef506edd7c20b9907ddd72eb5e"
+      "bytes": 27564,
+      "sha256": "32d5d4730f15643883e6a8ec959a1769b557d5760bd31fb407bf257e4ba5a901"
     },
     {
       "path": "references/TCGS_periodic_feedback_bifurcation_supplement_references.bib",
@@ -1484,9 +1807,14 @@
       "sha256": "9d9a211e9a0ab4413fdd1d1f996fc65ddc60c92381e26fe96d9747820fd70836"
     },
     {
+      "path": "references/reciprocal_fractal_foam_arithmetic_supplement_references.bib",
+      "bytes": 39048,
+      "sha256": "beb7dae7b53e87bb94a13a7eeea2969bfec8451ba34496e1b72cf68f86b3ca44"
+    },
+    {
       "path": "references/reciprocal_fractal_foam_core_companion_FINAL_AMENDED_V9B_references.bib",
-      "bytes": 47764,
-      "sha256": "942a48aeb0a67486a40908dbff0f11f25cbf719f2f4cfbf3241ef4ddce09161f"
+      "bytes": 50288,
+      "sha256": "b739e8a59624608a843c3a42737718110f3c85386bdd4c82f85c64abd5dd83ae"
     }
   ],
   "new_control_suite_execution_in_V10_12": false,
@@ -1556,5 +1884,7 @@
       "bytes": 4976,
       "sha256": "59c499943a37a8e6bbfd1c3bdb1536c5917d15a15bd98e5fc46952bb0afbff46"
     }
-  }
+  },
+  "mathematical_record_scope": "The established geometry and feedback results retain their previous status. V10.15 adds the finite-slab theorems for the spatially uniform mode in a standalone verification note.",
+  "v10_14_registration": "causal_response_registration_v10_14.json"
 }

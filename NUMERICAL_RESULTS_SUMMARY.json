@@ -42535,10 +42535,10 @@
       "arithmetic_execution_added": false
     }
   },
-  "current_release": "V10.11",
-  "current_version": "10.0.11-predeposit",
-  "current_revision_date": "2026-11-30",
-  "legacy_top_level_metadata_scope": "Existing release/version/scope fields and all previous result blocks are retained as historical records. Current V10.10 execution and interpretation are specified by current_* fields and the v10_10 block.",
+  "current_release": "V10.15",
+  "current_version": "10.0.15-predeposit",
+  "current_revision_date": "2026-12-03",
+  "legacy_top_level_metadata_scope": "Existing release/version/scope fields and all previous result blocks are retained as historical records. The current_* fields identify the release. Each versioned result block records its own execution and interpretation.",
   "v10_10": {
     "registration": "duality_morphology_registration_v10_10.json",
     "program": "tcgs_v10_10_duality_morphology_and_torus_em.py",
@@ -43146,5 +43146,139 @@
     "source_data_modified": false,
     "scope_record": "appendix_scope_registration_v10_11.json",
     "heat_minimum_verification": "verification/v10_11_review/heat_minimum_review.json"
+  },
+  "v10_12": {
+    "scope": "Editorial correction of adopted foundations and application scope; document compilation and preservation checks.",
+    "new_numerical_execution": false,
+    "scientific_control_suite_rerun": false,
+    "source_inputs_modified": false,
+    "all_prior_numerical_records_inherited": true,
+    "framework_scope_record": "CHANGELOG_V10_12.md"
+  },
+  "v10_13": {
+    "scope": "Prescribed filament kinematics, orientation, circulation, variational work and shell-transfer tests.",
+    "measurement_files": [
+      "Numerical_controls/data/circle_production.csv",
+      "Numerical_controls/data/orientation_moments.csv",
+      "Numerical_controls/data/phase_periods.csv",
+      "Numerical_controls/data/shell_exchange.csv",
+      "Numerical_controls/data/wire_energy.csv"
+    ],
+    "independent_csv_regeneration": "byte-identical",
+    "rerun_of_Bes_et_al_forced_simulations": false,
+    "prior_scientific_datasets_recomputed": false,
+    "physical_helium_calibration_performed": false
+  },
+  "v10_14": {
+    "scheme_reference": "Nishikawa2026Acausality",
+    "registration": "causal_response_registration_v10_14.json",
+    "reference_benchmark_executed": true,
+    "prior_scientific_datasets_recomputed": false,
+    "configuration": "Causal_readout_benchmark/README.md",
+    "pure_diffusion_observed_order_fine_pair": {
+      "terminal_L2": 3.9998163,
+      "space_time_L2": 2.99739236,
+      "maximum_time_spatial_L2": 1.99809
+    },
+    "complete_operator_cases": 12,
+    "whole_block_norms": [
+      {
+        "scheme": "upwind",
+        "path": "dt=h",
+        "spatial_nodes": 6,
+        "time_intervals": 6,
+        "norm": 0.0003939592170356267
+      },
+      {
+        "scheme": "central",
+        "path": "dt=h",
+        "spatial_nodes": 6,
+        "time_intervals": 6,
+        "norm": 0.16729122740885807
+      },
+      {
+        "scheme": "upwind",
+        "path": "dt=2h^2",
+        "spatial_nodes": 6,
+        "time_intervals": 18,
+        "norm": 2.288312406427119e-08
+      },
+      {
+        "scheme": "central",
+        "path": "dt=2h^2",
+        "spatial_nodes": 6,
+        "time_intervals": 18,
+        "norm": 0.1411472174597714
+      },
+      {
+        "scheme": "upwind",
+        "path": "dt=h",
+        "spatial_nodes": 10,
+        "time_intervals": 10,
+        "norm": 1.3374744122405375e-05
+      },
+      {
+        "scheme": "central",
+        "path": "dt=h",
+        "spatial_nodes": 10,
+        "time_intervals": 10,
+        "norm": 0.1530122608129449
+      },
+      {
+        "scheme": "upwind",
+        "path": "dt=2h^2",
+        "spatial_nodes": 10,
+        "time_intervals": 50,
+        "norm": 7.663014082483222e-19
+      },
+      {
+        "scheme": "central",
+        "path": "dt=2h^2",
+        "spatial_nodes": 10,
+        "time_intervals": 50,
+        "norm": 0.13104119994903823
+      },
+      {
+        "scheme": "upwind",
+        "path": "dt=h",
+        "spatial_nodes": 14,
+        "time_intervals": 14,
+        "norm": 5.279185080649256e-07
+      },
+      {
+        "scheme": "central",
+        "path": "dt=h",
+        "spatial_nodes": 14,
+        "time_intervals": 14,
+        "norm": 0.14540517515091778
+      },
+      {
+        "scheme": "upwind",
+        "path": "dt=2h^2",
+        "spatial_nodes": 14,
+        "time_intervals": 98,
+        "norm": 3.5077889390331837e-34
+      },
+      {
+        "scheme": "central",
+        "path": "dt=2h^2",
+        "spatial_nodes": 14,
+        "time_intervals": 98,
+        "norm": 0.1281178429237373
+      }
+    ],
+    "central_complete_block_analytical_liminf_lower_bound": 0.125,
+    "operator_window_gap": 0.5,
+    "targeted_precision_decimal_digits": 90,
+    "model_specific_intervention_executed": false
+  },
+  "v10_15": {
+    "reference": "causal_response_summary_v10_15.json",
+    "functional_paper": "papers/Finite_Slab_Response.pdf",
+    "full_geometry_calculation_performed": false,
+    "uniform_upwind_scaled_limit": "(5+sqrt(5))/40",
+    "uniform_central_limit": 0.125,
+    "uniform_central_first_correction": "7/(16 sqrt(2) N)",
+    "all_mode_upper_estimate_proved": false
   }
 }

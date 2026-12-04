@@ -2,21 +2,36 @@
 
 **Research papers, numerical experiments, data, and claim-status records for the TCGS–SEQUENTION geometry programme.**
 
-**[V10 Python calculation](tcgs_v10_complete_geometry_verification.py)** · **[V9-B Python calculation](convex_hull_shadow_foam_v9.py)** · **[Companion paper](papers/reciprocal_fractal_foam_core_companion_FINAL_AMENDED_V9B.pdf)** · **[Methods paper](papers/TCGS_conservative_discrete_source_to_readout_FINAL_AMENDED_V9B.pdf)** · **[Arithmetic supplement](papers/reciprocal_fractal_foam_arithmetic_supplement.pdf)** · **[Supplement II](papers/TCGS_periodic_feedback_bifurcation_supplement.pdf)**
-
 **Henry Arellano-Peña**  
 NUEVO ESTANDAR BIOTROPICAL NEBIOT, Colombia  
 [harellano@unal.edu.co](mailto:harellano@unal.edu.co)
 
-**Version:** `10.0.12-predeposit` · **Accepted mathematical record:** V10.12, 30 November 2026 · **Supplements:** previously accepted versions, retained unchanged · **License:** [CC BY 4.0](LICENSE.txt)
+**V10.15 · 3 December 2026** · Repository version `10.0.15-predeposit` · [CC BY 4.0](LICENSE.txt)
 
-This repository accompanies two papers on reciprocal-foam geometry, conservative four-dimensional discretization, and conditional convex scalar readouts, together with a separate arithmetic supplement and Supplement II on scalar feedback and isolated-domain compatibility. It contains the compiled PDFs, Python programs, numerical records, figures, bibliographies, and the claim-status ledger. **LaTeX source documents are not included.**
+[**Read the complete six-paper collection (245-page PDF)**](papers/TCGS_Geometry_and_Vortex_V10_15.pdf)
 
-## V10.12 update
+The companion and methods papers develop reciprocal-foam geometry, conservative four-dimensional discretization, and conditional convex scalar readouts. Two supplements give the arithmetic and scalar-feedback results. The vortex paper studies when a filament section admits a global superfluid phase. The finite-slab note computes how later forcing affects an earlier observable in a coupled scalar discretization.
+
+## Papers
+
+| Document | Title and scope | Pages in collection |
+|---|---|---:|
+| [Companion paper — PDF](papers/reciprocal_fractal_foam_core_companion_FINAL_AMENDED_V9B.pdf) | **Reciprocal Fractal-Foam Geometry of Counterspace: Core Geometry, Conservative Discretization, Domain-Merger Benchmark, and Falsification Guide — Convex-Hull and Hopf–Cole Shadow Readouts.** Geometry, model interpretation, numerical examples, and explicit falsification conditions. | 1–60 |
+| [Methods paper — PDF](papers/TCGS_conservative_discrete_source_to_readout_FINAL_AMENDED_V9B.pdf) | **Conservative Discrete Source-to-Readout Maps in Four Dimensions: Accountability Conditions, Median-Dual Geometry, Convex-Hull Cellular Readouts, Singular-Orbit Topology, and Boundary Completion, with a TCGS–SEQUENTION Application.** Conservative geometry, source-to-readout registration, exact scalar comparisons, transport, and boundary obligations. | 61–185 |
+| [Arithmetic supplement — PDF](papers/reciprocal_fractal_foam_arithmetic_supplement.pdf) | **Reciprocal Fractal-Foam Geometry of Counterspace: Supplementary Material: Primitive-Scale and Spectral Readouts.** Standalone context in Sections S1–S3 and arithmetic material in Appendix SA. Finite algebraic checks are distinguished from open source-selected continuum constructions. | 186–194 |
+| [Supplement II — PDF](papers/TCGS_periodic_feedback_bifurcation_supplement.pdf) | **Periodic Scalar Feedback, Local Bifurcations, and Lattice-Conditioned Patterns.** Periodic branch proofs and controls, the whole-space linear scale limit, isolated finite-excess compatibility, and the separately registered constant-metric readout candidate. | 195–228 |
+| [Vortex paper, version 2](papers/Quantized_Vortex_Filaments.pdf) | **Quantized Vortex Filaments as Sections of a Reciprocal Two-Current.** Integral phase criteria, sectional transport and the helium-4 interscale transfer test. | 229–238 |
+| [Finite-slab note, version 1](papers/Finite_Slab_Response.pdf) | **Finite-Slab Response of a Coupled Space–Time Finite-Volume Scheme.** Exact spatially uniform response for upwind and central temporal fluxes. | 239–245 |
+
+The [filament controls](Numerical_controls/README.md) reproduce the geometric, phase and shell-transfer examples. The [finite-volume benchmark](Causal_readout_benchmark/README.md) gives the reference scheme and experiments. The [uniform-mode verification](Causal_readout_benchmark/uniform_mode/README.md) reproduces the two theorems’ numerical tables and gives finite-grid comparisons over the spatial modes. A uniform upper bound over nonzero spatial frequencies remains open.
+
+The [V10.15 changelog](CHANGELOG_V10_15.md) locates the additions in the manuscripts. The [V10 geometry program](tcgs_v10_complete_geometry_verification.py) and [V9-B convex-hull program](convex_hull_shadow_foam_v9.py) retain their original numerical records.
+
+## Historical V10.12 update
 
 The methods and companion papers adopt the foundational logical derivation and A1–A4 source–Shadow architecture of TCGS–SEQUENTION as their starting point. They develop conservative source-to-readout constructions and state the mathematical and physical registration requirements specific to those constructions. The papers retain their established filenames.
 
-| Document | Current extent |
+| Document | Extent at V10.12 |
 |---|---|
 | [Methods paper](papers/TCGS_conservative_discrete_source_to_readout_FINAL_AMENDED_V9B.pdf) | **116 pages; 53 numbered references** |
 | [Companion paper](papers/reciprocal_fractal_foam_core_companion_FINAL_AMENDED_V9B.pdf) | **53 pages; 62 numbered references** |
@@ -27,18 +42,9 @@ The methods and companion papers adopt the foundational logical derivation and A
 
 **V10.11 corrects attribution and contains the auxiliary discussion.** The mass involution is identified as an exact normalization of the established Compton–Schwarzschild/BHUP correspondence. Its dimensional scope concerns the stipulated ordinary Compton law and the three-dimensional carrier radius; it does not assign a Lorentzian black-hole model from four source coordinates. Rounded heat minima near $e^{-4}$ are reported as sampled diagnostics, without a continuum equality claim. The detailed comparison and morphology discussion are in **companion Appendix A and methods Appendix F**, with a concise registration summary in methods §14.10. Previous reference numbers and recorded numerical outputs are preserved. See the [V10.11 review](V10_11_SCOPE_REVIEW.md), [scope registration](appendix_scope_registration_v10_11.json), and [changelog](CHANGELOG_V10_11.md).
 
-**No numerical suite or physical calculation was rerun for this repository update.** Physical Gate 0 still requires an independent channel for $\xi$, the complete registered source reduction, the reference measure and background/excess formulation, physical scales, and the external-field background fixing the matched readout metric. Isolated nonlinear self-source existence remains open; the [Gate-0 handoff](GATE0_HANDOFF_V10_9.md) and Supplement II retain these qualifications.
+**V10.12 involved no numerical or physical rerun.** Physical Gate 0 still requires an independent channel for $\xi$, the complete registered source reduction, the reference measure and background/excess formulation, physical scales, and the external-field background fixing the matched readout metric. Isolated nonlinear self-source existence remains open; the [Gate-0 handoff](GATE0_HANDOFF_V10_9.md) and Supplement II retain these qualifications.
 
 The [manifest](manifest.json), [SHA-256 list](SHA256SUMS) and [bibliographies](references/README.md) identify the current files. LaTeX documents, Overleaf/source archives, build logs and third-party publication PDFs are excluded. Earlier revision descriptions below are retained as history; their page counts and statements about new computations refer to those named revisions.
-
-## Papers
-
-| Document | Title and scope |
-|---|---|
-| [Companion paper — PDF](papers/reciprocal_fractal_foam_core_companion_FINAL_AMENDED_V9B.pdf) | **Reciprocal Fractal-Foam Geometry of Counterspace: Core Geometry, Conservative Discretization, Domain-Merger Benchmark, and Falsification Guide — Convex-Hull and Hopf–Cole Shadow Readouts.** Geometry, model interpretation, numerical examples, and explicit falsification conditions. |
-| [Methods paper — PDF](papers/TCGS_conservative_discrete_source_to_readout_FINAL_AMENDED_V9B.pdf) | **Conservative Discrete Source-to-Readout Maps in Four Dimensions: Accountability Conditions, Median-Dual Geometry, Convex-Hull Cellular Readouts, Singular-Orbit Topology, and Boundary Completion, with a TCGS–SEQUENTION Application.** Conservative geometry, source-to-readout registration, exact scalar comparisons, transport, and boundary obligations. |
-| [Arithmetic supplement — PDF](papers/reciprocal_fractal_foam_arithmetic_supplement.pdf) | **Reciprocal Fractal-Foam Geometry of Counterspace: Supplementary Material: Primitive-Scale and Spectral Readouts.** Standalone context in Sections S1–S3 and arithmetic material in Appendix SA. Finite algebraic checks are distinguished from open source-selected continuum constructions. |
-| [Supplement II — PDF](papers/TCGS_periodic_feedback_bifurcation_supplement.pdf) | **Periodic Scalar Feedback, Local Bifurcations, and Lattice-Conditioned Patterns.** Periodic branch proofs and controls, the whole-space linear scale limit, isolated finite-excess compatibility, and the separately registered constant-metric readout candidate. |
 
 The preceding **V9-B revised / 9.0.2-predeposit** release fixed the sign of the gravitational candidate to $s_U=-1$, supplied its local sign checks, and made the arithmetic supplement self-contained. No numerical program or physical experiment was rerun for that release. **V10 adds separately executed cochain and three-dimensional scalar calculations**, while preserving the V9-B numerical files and the arithmetic mathematics. The established paper filenames are retained for compatibility; the PDFs and citation metadata identify their respective revisions.
 
@@ -300,7 +306,7 @@ The manuscripts state the correspondence between the adhesion growth factor and 
 
 ## Citation and license
 
-Please cite the relevant main manuscript as **V10.12, 30 November 2026**, and repository/package version **10.0.12-predeposit** when using its code or numerical records. Supplement II and the arithmetic supplement retain their separately recorded revisions. The [CITATION.cff](CITATION.cff) file provides machine-readable citation metadata. **DOI deposition remains pending.**
+Cite the geometry companion or the methods paper as **V10.15, 3 December 2026**, and the repository as **10.0.15-predeposit**. The vortex paper is version 2 and the finite-slab note is version 1, both dated 3 December 2026. Each supplement carries its own revision and date. Machine-readable records are available for the [companion](CITATION.cff), [methods paper](metadata/methods/CITATION.cff) and [finite-slab note](metadata/finite_slab/CITATION.cff).
 
 Copyright © 2026 Henry Arellano-Peña. The authored manuscript material and supporting material are distributed under the [Creative Commons Attribution 4.0 International License](LICENSE.txt). Cited third-party works retain their own authorship and rights.
 

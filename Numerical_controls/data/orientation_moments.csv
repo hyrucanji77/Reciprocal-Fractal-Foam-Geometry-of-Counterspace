@@ -1,0 +1,3 @@
+ensemble,weighted_pairs,mean_strain,max_abs_conditional_mean,max_conditional_moment_error_from_I_over_3,max_marginal_moment_error_from_I_over_3
+independent,36,0.0,0.0,0.0,0.0
+aligned,6,1.0,1.0,0.6666666666666667,0.0
