@@ -1,0 +1,61 @@
+V10.16 | Matched spherical slopes and external-field response
+mpmath 1.3.0  decimal working precision=80
+beta=0.45  diagnostic delta=0.0001  primary delta=0
+All comparisons below use unrounded numbers. Errors are absolute unless specified.
+Diagnostic at fixed total y_e, distinct from a Newtonian-reference proxy
+  mu_e       0.9880198001564250650361249   |difference from rounded target|=4.35749e-11
+  L_e        0.1172920513420091825418502   |difference from rounded target|=4.20092e-11
+  R_e        0.9460555665883752614970066   |difference from rounded target|=1.16247e-11
+  S_b        0.8950211350728517384180827   |difference from rounded target|=2.71483e-11
+  S_*        0.1049788649271482615819173   |difference from rounded target|=2.71483e-11
+  kappa(A_e) 0.9751250008219875696795461   |difference from rounded target|=2.19876e-11
+Primary and regularized controls (no Galactic calibration)
+  delta=0.0  y=1.8  y mu(y)=1.778433483629928  L=0.11730392397087  R=0.94605054011517  S_b=0.89501162445221  S_*=0.10498837554779
+  delta=0.0  y=1.819603130553856  y mu(y)=1.8  L=0.10839275507419  R=0.9498459183033  S_b=0.90220726851743  S_*=0.097792731482568
+  delta=0.0001  y=1.8  y mu(y)=1.778435640281565  L=0.11729205134201  R=0.94605556658838  S_b=0.89502113507285  S_*=0.10497886492715
+  delta=0.0001  y=1.819601342668724  y mu(y)=1.8  L=0.10838258867289  R=0.94985027442217  S_b=0.90221554381988  S_*=0.09778445618012
+Log slopes by bisection and fourth-order centered differences
+  fixed base scale=1.37  h=0.0000000001  grid y=0.01,0.5,1,1.8,3
+  fixture h=0.0000000001  FD_b=0.89502113507285173842  FD_*=0.10497886492714826158  errors=(5.41679e-41, 5.41679e-41)
+  10 cases h=0.0000000001  max |S_b error|=5.42098e-41  max |S_* error|=5.42098e-41
+  fixture h=0.00000000005  FD_b=0.89502113507285173842  FD_*=0.10497886492714826158  errors=(3.3855e-42, 3.3855e-42)
+  10 cases h=0.00000000005  max |S_b error|=3.38811e-42  max |S_* error|=3.38811e-42
+Decreasing test law 1/(1+y) at y=1 (elliptic, mu'<0)
+  FD_b=2.0  FD_*=-1.0  R=sqrt(2)>1
+Conditional log-redshift slope at fixed baryonic acceleration
+  p=0.73, d ln beta/dt=0.0  FD=0.076634571396818230955  |error|=1.12294e-41
+  p=0.73, d ln beta/dt=-0.4  FD=0.088027141926314484426  |error|=4.20378e-41
+Paired AQUAL and QUMOND backgrounds | y=1.8, x=y mu(y), R_A=1/R_e^2
+  Each model has its own x. The gap is 100*(1-R_Q/R_A) percent.
+  standard y/sqrt(1+y^2)  x=1.573483097018768  L=0.23584905660377358  K=-0.19083969465648855  |K_FD-K|=2.89292e-44
+    R_A=1.2358490566037736  R_Q=1.2220975983193577  gap=1.11271341843366%
+    eta_M=0.0  s_g=1.6183206106870229  s_g(FD)*R_A=2.0  |T_A(FD)|=1.14407e-42  T_Q=-0.0222542683686731  |T_Q(FD)-T_Q|=1.06809e-42
+    eta_M=0.7  s_g=1.0519083969465649  s_g(FD)*R_A=1.3  |T_A(FD)|=1.32745e-43  T_Q=-0.0144652744396375  |T_Q(FD)-T_Q|=9.01557e-44
+  beta, no floor  x=1.7784334836299281  L=0.11730392397087272  K=-0.1049883755477894  |K_FD-K|=5.42098e-41
+    R_A=1.1173039239708727  R_Q=1.1138744303498208  gap=0.306943665682615%
+    eta_M=0.0  s_g=1.7900232489044212  s_g(FD)*R_A=2.0  |T_A(FD)|=1.9382e-39  T_Q=-0.0061388733136523  |T_Q(FD)-T_Q|=1.81818e-39
+    eta_M=0.7  s_g=1.1635151117878738  s_g(FD)*R_A=1.3  |T_A(FD)|=2.24888e-40  T_Q=-0.00399026765387399  |T_Q(FD)-T_Q|=1.50049e-40
+  beta, diagnostic floor  x=1.7784356402815651  L=0.11729205134200918  K=-0.10497886492714826  |K_FD-K|=5.41679e-41
+    R_A=1.1172920513420092  R_Q=1.1138632498828915  gap=0.306884977387899%
+    eta_M=0.0  s_g=1.7900422701457035  s_g(FD)*R_A=2.0  |T_A(FD)|=1.93668e-39  T_Q=-0.00613769954775797  |T_Q(FD)-T_Q|=1.81675e-39
+    eta_M=0.7  s_g=1.1635274755947073  s_g(FD)*R_A=1.3  |T_A(FD)|=2.24712e-40  T_Q=-0.00398950470604268  |T_Q(FD)-T_Q|=1.49931e-40
+Matrix and angular Green functions  GM=2.3  r=113.0  theta=j*pi/16, 0<=j<=16
+External axis (0,0,-1)
+  FD Jacobian Frobenius error=1.73306e-41  eigenvalue error=1.73306e-41
+  max relative errors: u=2.10844e-81  vector g=3.27821e-81  matrix gradient=2.82355e-81
+  measured R=0.9460555665883752615  |R error|=1.05422e-81  max |g_int|/|p_e|=7.39286e-5
+  kappa_quad=0.97512500082198756968  |kappa error|=0.0  |A-weighted flux - 1|=1.05422e-81
+Rotated external axis (2,-3,5)/sqrt(38)
+  FD Jacobian Frobenius error=8.35504e-42  eigenvalue error=5.38305e-42
+  max relative errors: u=2.10844e-81  vector g=5.17899e-81  matrix gradient=1.67511e-81
+  measured R=0.9460555665883752615  |R error|=2.10844e-81  max |g_int|/|p_e|=7.39286e-5
+  kappa_quad=0.97512500082198756968  |kappa error|=0.0  |A-weighted flux - 1|=0.0
+Limit checks for the tangent, with no finite-radius continuation to p_e=0
+  max error covers L, R, S_b, S_* and mu (relative to its leading form at small y)
+  deep, no floor     y=1.0e-20  delta=0.0  L=1.0  R=0.7071067812  max error=5.0e-21
+  fixed floor        y=1.0e-20  delta=0.0001  L=9.999e-17  R=1.0  max error=9.999e-17
+  floor/y -> 0       y=1.0e-20  delta=1.0e-40  L=1.0  R=0.7071067812  max error=1.5e-20
+  y/floor -> 0       y=1.0e-40  delta=1.0e-20  L=1.0e-20  R=1.0  max error=1.0e-20
+  high, no floor     y=6.0  delta=0.0  L=4.51276163e-43  R=1.0  max error=4.5128e-43
+  high, fixed floor  y=6.0  delta=0.0001  L=4.51231036e-43  R=1.0  max error=4.5123e-43
+PASS | Scalar, matched AQUAL/QUMOND, tangent, rotation, flux, chain-rule and limit checks

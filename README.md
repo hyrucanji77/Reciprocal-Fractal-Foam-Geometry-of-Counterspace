@@ -6,13 +6,17 @@
 NUEVO ESTANDAR BIOTROPICAL NEBIOT, Colombia  
 [harellano@unal.edu.co](mailto:harellano@unal.edu.co)
 
-**V10.15 · 3 December 2026** · Repository version `10.0.15-predeposit` · [CC BY 4.0](LICENSE.txt)
+**Code V10.16 · 11 December 2026** · Repository version `10.0.16-predeposit` · [CC BY 4.0](LICENSE.txt)
 
-[**Read the complete six-paper collection (245-page PDF)**](papers/TCGS_Geometry_and_Vortex_V10_15.pdf)
+The [V10.16 control](Numerical_controls/tcgs_slope_anisotropy.py) checks the relation between spherical acceleration slopes and the angular response to an external field. It compares AQUAL and QUMOND for each of three matched spherical laws. The calculation uses 80 decimal digits and prescribed inputs. It fits no galaxy or binary data.
+
+[Reproduce the calculation](Numerical_controls/README.md#matched-acceleration-responses-in-v1016) · [Recorded output](Numerical_controls/tcgs_slope_anisotropy.txt) · [Optional volume assembly utilities](Rebuild_complete/README.md)
+
+[**Read the V10.15 six-paper collection (245-page PDF)**](papers/TCGS_Geometry_and_Vortex_V10_15.pdf)
 
 The companion and methods papers develop reciprocal-foam geometry, conservative four-dimensional discretization, and conditional convex scalar readouts. Two supplements give the arithmetic and scalar-feedback results. The vortex paper studies when a filament section admits a global superfluid phase. The finite-slab note computes how later forcing affects an earlier observable in a coupled scalar discretization.
 
-## Papers
+## Papers in the V10.15 collection
 
 | Document | Title and scope | Pages in collection |
 |---|---|---:|
@@ -306,7 +310,7 @@ The manuscripts state the correspondence between the adhesion growth factor and 
 
 ## Citation and license
 
-Cite the geometry companion or the methods paper as **V10.15, 3 December 2026**, and the repository as **10.0.15-predeposit**. The vortex paper is version 2 and the finite-slab note is version 1, both dated 3 December 2026. Each supplement carries its own revision and date. Machine-readable records are available for the [companion](CITATION.cff), [methods paper](metadata/methods/CITATION.cff) and [finite-slab note](metadata/finite_slab/CITATION.cff).
+Cite the software as **10.0.16-predeposit, 11 December 2026**. The companion and methods citation files identify the V10.16 manuscripts for the new calculation. When citing the companion or methods PDFs in this repository, use **V10.15, 3 December 2026**. The vortex paper is version 2 and the finite-slab note is version 1, both dated 3 December 2026. Each supplement carries its own revision and date. Machine-readable records are available for the [companion](CITATION.cff), [methods paper](metadata/methods/CITATION.cff) and [finite-slab note](metadata/finite_slab/CITATION.cff).
 
 Copyright © 2026 Henry Arellano-Peña. The authored manuscript material and supporting material are distributed under the [Creative Commons Attribution 4.0 International License](LICENSE.txt). Cited third-party works retain their own authorship and rights.
 

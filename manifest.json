@@ -1,10 +1,10 @@
 {
   "repository": "https://github.com/hyrucanji77/Reciprocal-Fractal-Foam-Geometry-of-Counterspace",
-  "version": "10.0.15-predeposit",
+  "version": "10.0.16-predeposit",
   "manuscript_revision": "V10.15 geometry and methods, with quantized-vortex and finite-slab notes, 3 December 2026",
-  "publication_update_date": "2026-12-03",
-  "previous_repository_commit": "dc83264858f78b8220949b0cad3fd6cc41166392",
-  "numerical_record_scope": "The two vortex scripts and the scalar benchmark, including the uniform-mode driver, reproduced 20 data files and two figures. Historical geometry controls retain their original execution dates and scope.",
+  "publication_update_date": "2026-12-11",
+  "previous_repository_commit": "8f37de3b6ebd809e76f514a43e2112c0fd2daace",
+  "numerical_record_scope": "V10.16 adds the matched slope and anisotropy control. The run with mpmath 1.3.0 at 80 decimal digits reproduced the recorded output byte for byte. Earlier numerical records retain their original scope.",
   "new_numerical_execution_in_V10_9": false,
   "numerical_controls_rerun_for_repository_push": true,
   "mathematical_record_frozen_for_this_release": false,
@@ -43,11 +43,11 @@
   },
   "new_numerical_execution_for_repository_push": true,
   "new_control_suite_execution_in_V10_11": false,
-  "accepted_scientific_revision": "V10.15",
+  "accepted_scientific_revision": "V10.16",
   "github_release_created_by_this_update": false,
   "doi_work_deferred": true,
   "repository_visibility_changed": false,
-  "current_scope_record": "causal_response_summary_v10_15.json",
+  "current_scope_record": "NUMERICAL_RESULTS_SUMMARY.json",
   "previous_release_metadata": {
     "repository": "https://github.com/hyrucanji77/Reciprocal-Fractal-Foam-Geometry-of-Counterspace",
     "version": "10.0.9-predeposit",
@@ -658,8 +658,8 @@
     ]
   },
   "publication_adaptations": [
-    "The six works are available individually and as a single 245-page reading copy.",
-    "Numerical_controls contains the vortex controls. Causal_readout_benchmark contains the scalar experiments and uniform-mode verification.",
+    "The software is at V10.16. The six individual PDFs and 245-page combined reading copy retain the V10.15 collection and corresponding bibliographies.",
+    "Numerical_controls contains the matched response and vortex controls. Causal_readout_benchmark contains the scalar experiments and uniform-mode verification. Rebuild_complete contains Python utilities for the separate V10.16 manuscript package.",
     "The file manifest and checksums cover the complete repository publication."
   ],
   "documents": [
@@ -746,13 +746,13 @@
     },
     {
       "path": "CITATION.cff",
-      "bytes": 3099,
-      "sha256": "217834da5f3d84e0d3c36ac9ee11d82c06932f57213b4a81be0ac10022558ef7"
+      "bytes": 3399,
+      "sha256": "3b4ac6272b8d9cfb95ccfb200f8433847ae2040fe94438c092f2d3f1f0e57d34"
     },
     {
       "path": "CLAIM_STATUS_LEDGER.csv",
-      "bytes": 68298,
-      "sha256": "b6a6a209c7014391587b6f117754ee59b0899fa189487b693ffef13f8dafe205"
+      "bytes": 68917,
+      "sha256": "6d637418e8f5790ee51dad82f6c5fe55bc77d1aaa271e01a7f5713280197601c"
     },
     {
       "path": "CLAIM_STATUS_VOCABULARY.csv",
@@ -1031,13 +1031,13 @@
     },
     {
       "path": "NUMERICAL_RESULTS_SUMMARY.json",
-      "bytes": 1336216,
-      "sha256": "3ba289b6b8d2fd0d0fc27f9dc4091e8089da714342f4450da8c8a3df23990afe"
+      "bytes": 1336792,
+      "sha256": "28801a44d21a90a11c7911f3183d6fde0696501cb5904797e607c93d0b099bf8"
     },
     {
       "path": "Numerical_controls/README.md",
-      "bytes": 8285,
-      "sha256": "5038a346d511a0be6d9603505db5fe5fa620857c0a9df21da42a90b88acb3195"
+      "bytes": 9956,
+      "sha256": "6aff9eafb60c295153b2ec96fc3928e239d4c808cb6a06e537322c72e858c298"
     },
     {
       "path": "Numerical_controls/data/circle_production.csv",
@@ -1075,19 +1075,49 @@
       "sha256": "d7957c56c47cb5ec74135df4ea95b8643bc075359ca7ebd7efe286037b4458e0"
     },
     {
+      "path": "Numerical_controls/tcgs_slope_anisotropy.py",
+      "bytes": 13944,
+      "sha256": "545633bda094bbf003d06e340670305f53e3177ed845a75c51fe90d147295d11"
+    },
+    {
+      "path": "Numerical_controls/tcgs_slope_anisotropy.txt",
+      "bytes": 5305,
+      "sha256": "227e38e79958dfc59f430a8d8aa12d5e8a79f45355928427c725a897453b1b6d"
+    },
+    {
       "path": "Numerical_controls/vortex_geometry_controls.py",
       "bytes": 10062,
       "sha256": "ab48df05e1833ce00adb0325e81adb87c00302205246615fd91a42ebfa4fe24d"
     },
     {
       "path": "README.md",
-      "bytes": 47575,
-      "sha256": "6028fd03f5cdf4c0816193a107cb31413fb608a2015df55f87c00b86ae7c5e38"
+      "bytes": 48306,
+      "sha256": "d2bab5d597fa7555a88970f7a1ca54d79b0a6e4a88d31cca1bafdce497b311e9"
     },
     {
       "path": "README_V10_10_CLOSURE.md",
       "bytes": 5972,
       "sha256": "c66bbfbc3091fbcf593434661a6400d06d5ba07a22299953ff6c0acb689bd8f7"
+    },
+    {
+      "path": "Rebuild_complete/README.md",
+      "bytes": 1345,
+      "sha256": "fc2890d9bf9a163d01eb07a13455f5f13f1a002ae7ef98a18a796afedb2abf77"
+    },
+    {
+      "path": "Rebuild_complete/build_complete.py",
+      "bytes": 4536,
+      "sha256": "9da3876bce3e22fc8bf3f5a14d2c3149e234a344719756bfa48b84e3d9f656c5"
+    },
+    {
+      "path": "Rebuild_complete/merge_volume.py",
+      "bytes": 7514,
+      "sha256": "abf051f0f235f6386a63209d16b07c9ae452922bd0c78d6e8bffc6c9ee228e81"
+    },
+    {
+      "path": "Rebuild_complete/requirements.txt",
+      "bytes": 30,
+      "sha256": "6f55f93d14e690cac53cc53802e6ff6a2540986a491a7c4be075b8f583452ac6"
     },
     {
       "path": "SPECTRAL_EXTERNAL_FIELD_CONTROL_SUMMARY.md",
@@ -1111,8 +1141,8 @@
     },
     {
       "path": "VERSION",
-      "bytes": 23,
-      "sha256": "fbe37575d69f19b9f321301bab26b7f4aac2f49b861390724c6d39f80b42d0e9"
+      "bytes": 24,
+      "sha256": "f28e93bcafa0c46767ef72b4086be519838af3676598b98cd9b6bbad95871199"
     },
     {
       "path": "appendix_scope_registration_v10_11.json",
@@ -1331,8 +1361,8 @@
     },
     {
       "path": "environment.yml",
-      "bytes": 150,
-      "sha256": "e6355945f8b99e6723dd64902c712fa5766cae9157e9913ed702af7363aba4fc"
+      "bytes": 167,
+      "sha256": "cfb2229c0aaaa6e09fb3eff2cd0862356d28c7974375ea4fd3fb2176af49ddc6"
     },
     {
       "path": "feedback_boundary_background_registration_v10_3.json",
@@ -1386,18 +1416,18 @@
     },
     {
       "path": "metadata/methods/CITATION.cff",
-      "bytes": 3252,
-      "sha256": "fa6856f7b0a74be876a8a8b1a77b878a7198b8e09849161575532cfad90aa408"
+      "bytes": 3842,
+      "sha256": "86d7bab8252bf225a4b0e98d66b6bac62f65d118528b069678b33679c269f8f2"
     },
     {
       "path": "metadata/methods/CLAIM_STATUS_LEDGER.csv",
-      "bytes": 67952,
-      "sha256": "38621da5f131a270c2617dbd7dfd071138866faab9b46928673e52ee241c06e7"
+      "bytes": 68571,
+      "sha256": "536e75be5772a9f18266c46e53392107061ccca113fcff27e7e3e94e54f838b6"
     },
     {
       "path": "metadata/methods/NUMERICAL_RESULTS_SUMMARY.json",
-      "bytes": 1340154,
-      "sha256": "66a28881b2c5e5b8921ed2eccc643794756e22824b2f3441955223e53ed44da0"
+      "bytes": 1340730,
+      "sha256": "696738b62dfcabfbe59114d1c0887646841b1c9e50a07b7a6484140ed9644929"
     },
     {
       "path": "metadata/methods/zenodo.json",
@@ -1496,8 +1526,8 @@
     },
     {
       "path": "requirements.txt",
-      "bytes": 46,
-      "sha256": "815360a00e0e1d7a128cade3de11b66d3fe997cbd6e2c69f8081eb9bc8b88197"
+      "bytes": 60,
+      "sha256": "0237ec785288e2f6d4b6f0bdd5aca64bcec4b28162061aead2a24a1a946d29f4"
     },
     {
       "path": "stable_mathematical_record_v10_9.json",
@@ -1885,6 +1915,6 @@
       "sha256": "59c499943a37a8e6bbfd1c3bdb1536c5917d15a15bd98e5fc46952bb0afbff46"
     }
   },
-  "mathematical_record_scope": "The established geometry and feedback results retain their previous status. V10.15 adds the finite-slab theorems for the spatially uniform mode in a standalone verification note.",
+  "mathematical_record_scope": "V10.16 compares spherical derivatives and external-field response at a matched total field. The checks use prescribed inputs without observational calibration. Earlier results retain their stated scope.",
   "v10_14_registration": "causal_response_registration_v10_14.json"
 }

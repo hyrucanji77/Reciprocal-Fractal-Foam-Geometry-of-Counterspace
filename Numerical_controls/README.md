@@ -1,4 +1,28 @@
-# Filament geometry and conservative work controls
+# Numerical controls for geometry and vortex filaments
+
+## Matched acceleration responses in V10.16
+
+Use Python 3 and mpmath 1.3.0. Run the following in this directory.
+
+```bash
+python3 -m pip install mpmath==1.3.0
+python3 tcgs_slope_anisotropy.py > repeated.txt
+diff -u tcgs_slope_anisotropy.txt repeated.txt
+```
+
+The [script](tcgs_slope_anisotropy.py) uses 80 decimal digits. It inverts the spherical relation by bisection and differentiates with respect to baryonic acceleration and the acceleration scale separately. It also checks a decreasing elliptic law, redshift dependence, a rotated field axis and two flux integrals. A failed tolerance stops the run. A successful comparison with the [recorded output](tcgs_slope_anisotropy.txt) produces no diff.
+
+For each law, the AQUAL and QUMOND calculations use the same spherical curve at total field $y_e=1.8$. The paired Newtonian field $x_e=y_e\mu(y_e)$ changes across rows. The statistic $R_A=R_e^{-2}$ squares the ratio of parallel to transverse internal force, while $R_e$ uses the transverse-to-parallel ratio.
+
+| Law | $x_e$ | $R_A$ | $R_Q$ | $100(1-R_Q/R_A)$ |
+|---|---:|---:|---:|---:|
+| Standard | 1.57348310 | 1.23584906 | 1.22209760 | 1.112713% |
+| Exponential, $\beta=0.45$ | 1.77843348 | 1.11730392 | 1.11387443 | 0.306944% |
+| Exponential with diagnostic floor $10^{-4}$ | 1.77843564 | 1.11729205 | 1.11386325 | 0.306885% |
+
+These are dimensionless checks of the linear response at nonzero fields. They use no observational data. The V10.16 methods manuscript gives the derivation in §14.7, Proposition 14.3 and Corollary 14.4. The PDF collection in this repository predates that addition.
+
+## Filament geometry and conservative work controls
 
 Run the following command from the directory containing the script. It recomputes the three CSV tables described below, checks the stated identities and exits with a nonzero status if a tolerance fails.
 
@@ -6,7 +30,7 @@ Run the following command from the directory containing the script. It recompute
 OPENBLAS_NUM_THREADS=1 python3 vortex_geometry_controls.py --output data
 ```
 
-The recorded run used CPython 3.12.16, NumPy 2.3.5, double precision, and a single BLAS thread. NumPy is the only script dependency. All data are generated from formulas below, with equal weights wherever discrete ensemble averages are taken. The script uses no random numbers, solver archives, downloads, or user data. Regenerating into a fresh directory is supported by replacing `data` with the desired output directory. Last-place differences in reductions can depend on platform and NumPy build.
+The recorded run used CPython 3.12.16, NumPy 2.3.5, double precision, and a single BLAS thread. The vortex geometry script requires only NumPy. All data are generated from formulas below, with equal weights wherever discrete ensemble averages are taken. The script uses no random numbers, solver archives, downloads, or user data. Regenerating into a fresh directory is supported by replacing `data` with the desired output directory. Last-place differences in reductions can depend on platform and NumPy build.
 
 For the phase and Fourier-shell controls, run `python3 phase_shell_controls.py` from the same directory. The two additional CSV tables, boundary conventions, input fields and refinement errors are documented in [phase_shell_notes.md](phase_shell_notes.md).
 

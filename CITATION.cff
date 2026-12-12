@@ -1,18 +1,18 @@
 cff-version: 1.2.0
-message: Please cite the relevant manuscript, V10.15, dated 3 December 2026. Attribution
+message: Please cite the relevant manuscript, V10.16, dated 11 December 2026. Attribution
   and licensing terms from the preceding edition apply.
 title: 'Reciprocal Fractal-Foam Geometry of Counterspace: Core Geometry, Conservative
   Discretization, Domain-Merger Benchmark, and Falsification Guide — Convex-Hull and
   Hopf–Cole Shadow Readouts'
 type: software
-version: 10.0.15-predeposit
-date-released: '2026-12-03'
+version: 10.0.16-predeposit
+date-released: '2026-12-11'
 authors:
 - family-names: Arellano-Peña
   given-names: Henry
   email: harellano@unal.edu.co
 license: CC-BY-4.0
-abstract: Scalar comparisons, operational-clock registration and falsification criteria for the geometry and its carrier models.
+abstract: The matched-field interpretation in the acceleration-scale discussion points to the methods result. The earlier scale prescriptions are conditional. Scalar comparisons, operational-clock registration and falsification criteria for the geometry and its carrier models.
 keywords:
 - TCGS-SEQUENTION
 - 4D-Counterduction
@@ -91,7 +91,7 @@ preferred-citation:
     email: harellano@unal.edu.co
   year: 2026
   month: 12
-  version: 'V10.15'
-  notes: '3 December 2026. Scalar comparisons, operational-clock registration and falsification criteria for the geometry and its carrier models.'
+  version: 'V10.16'
+  notes: '11 December 2026. The matched-field interpretation in the acceleration-scale discussion points to the methods result. The earlier scale prescriptions are conditional. Scalar comparisons, operational-clock registration and falsification criteria for the geometry and its carrier models.'
 repository-code: https://github.com/hyrucanji77/Reciprocal-Fractal-Foam-Geometry-of-Counterspace
 url: https://github.com/hyrucanji77/Reciprocal-Fractal-Foam-Geometry-of-Counterspace

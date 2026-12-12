@@ -1,18 +1,18 @@
 cff-version: 1.2.0
-message: Please cite the relevant manuscript, V10.15, dated 3 December 2026. Attribution
+message: Please cite the relevant manuscript, V10.16, dated 11 December 2026. Attribution
   and licensing terms from the preceding edition apply.
 title: 'Conservative Discrete Source-to-Readout Maps in Four Dimensions: Accountability
   Conditions, Median-Dual Geometry, Convex-Hull Cellular Readouts, Singular-Orbit
   Topology, and Boundary Completion, with a TCGS–SEQUENTION Application'
 type: software
-version: 10.0.15-predeposit
-date-released: '2026-12-03'
+version: 10.0.16-predeposit
+date-released: '2026-12-11'
 authors:
 - family-names: Arellano-Peña
   given-names: Henry
   email: harellano@unal.edu.co
 license: CC-BY-4.0
-abstract: Registration and falsification criteria for operationally timed carrier response, with a scalar verification note deriving spatially uniform gains.
+abstract: Section 14.7, Proposition 14.3 and Corollary 14.4 connect the two spherical slopes and the angular contrast. Equations (182a)–(182f) preserve the earlier numbering. The comparison with Proposition 8.5 of Gravitational Constitution v5 uses the inverse square of the transverse-to-axial ratio. Registration and falsification criteria for operationally timed carrier response, with a scalar verification note deriving spatially uniform gains.
 keywords:
 - TCGS-SEQUENTION
 - 4D-Counterduction
@@ -91,7 +91,7 @@ preferred-citation:
     email: harellano@unal.edu.co
   year: 2026
   month: 12
-  version: 'V10.15'
-  notes: '3 December 2026. Registration and falsification criteria for operationally timed carrier response, with a scalar verification note deriving spatially uniform gains.'
+  version: 'V10.16'
+  notes: '11 December 2026. Section 14.7, Proposition 14.3 and Corollary 14.4 connect the two spherical slopes and the angular contrast. Equations (182a)–(182f) preserve the earlier numbering. The comparison with Proposition 8.5 of Gravitational Constitution v5 uses the inverse square of the transverse-to-axial ratio. Registration and falsification criteria for operationally timed carrier response, with a scalar verification note deriving spatially uniform gains.'
 repository-code: https://github.com/hyrucanji77/Reciprocal-Fractal-Foam-Geometry-of-Counterspace
 url: https://github.com/hyrucanji77/Reciprocal-Fractal-Foam-Geometry-of-Counterspace

@@ -229,3 +229,7 @@ v10_15_uniform_upwind_green_block,MD,Finite-interval uniform-mode Green block gi
 v10_15_uniform_central_green_limit,MD,Central uniform-mode separated-window gain equals 1/8+7/(16 sqrt(2) N)+O(N^-2) on registered grids.,MD,"Methods §5.4, Appendix B.5, verification note"
 v10_15_all_mode_finite_slab_limits,OQ,Proofs concern spatially uniform mode. Uniform upper control of the remaining modal blocks is open.,OQ,"Methods §5.4, Appendix B.5, verification note"
 v10_15_extended_uniform_gains,NR,Extended uniform-mode calculations and finite-grid modal checks reported in the separate verification note.,NR,"Methods §5.4, Appendix B.5, verification note"
+matched_spherical_slopes,MD,The same fixed scalar law and total argument give S_b=R_e^2 and S_*=1-R_e^2,MD,Methods V10.16 §14.7 Proposition 14.3
+conditional_redshift_response,CR,Scale-only redshift dependence at fixed baryonic acceleration gives p(z) S_*,CR,Methods V10.16 §14.7 Corollary 14.4
+axis_response_control,NR,Paired-background comparison for the fixed exponential law and the standard law at total y=1.8,NR,Methods V10.16 §14.7 Equation (182f)
+wide_binary_population_inference,OQ,Nonlinear orbits and the full observation model with independent scale registration remain necessary,OQ,Methods V10.16 §14.7
